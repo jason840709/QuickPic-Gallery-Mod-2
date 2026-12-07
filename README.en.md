@@ -1,17 +1,44 @@
-# 快圖 · QuickPic Gallery Mod II
+<p align="right">
+  <strong>English</strong> · <a href="README.md">繁體中文</a>
+</p>
 
-[繁體中文](README.md)
+<p align="center">
+  <img src="assets/QuickPic-icon.png" width="132" alt="QuickPic app icon">
+</p>
 
-QuickPic Gallery Mod II is an Android gallery maintained by Jason Chen. It builds on [WSTxda’s QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases), adding viewing controls for e-readers, E-Ink screens and modern Android devices. It works on phones and tablets; its installed name is **快圖**.
+<h1 align="center">快圖 · QuickPic Gallery Mod II</h1>
 
-> **Version 12: Fully Rust-based development build (currently 12.2.7)**
->
-> Starting with version 12, QuickPic's core has been rewritten in Rust and the source code is public: the reading core (album scanning, image caching, prefetching, decoding, and page turns) is written in Rust, and the Android shell is compilable Java. The source code is in [`source-12/`](source-12/). Version 12 is an **unstable development build**. It isn't perfect yet, but it is generally usable, and anyone interested is welcome to try it. For stable use, please stay on [11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29).
->
-> Version 12 also introduces three changes to appearance and installation:
-> - The app icon has changed.
-> - The app name has changed from "快圖" to "快圖Eink".
-> - The package name is now `io.quickpic.eink`, so it **cannot be installed over 11.x**. It installs alongside 11.x as a separate app, and settings will not be carried over.
+<p align="center"><strong>An Android gallery tuned for e-readers, E-Ink screens and modern Android</strong></p>
+
+<p align="center">
+  Stable <strong>11.0.29</strong> · Development <strong>12.2.7 (fully Rust-based)</strong> · Jason Chen
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <strong>Version 12 is the fully Rust-based version</strong><br><br>
+      Starting with version 12, QuickPic's reading core (album scanning, image caching, prefetching, decoding and page turns) is rewritten in <strong>Rust</strong>, and the <strong>source code is public</strong> in <a href="source-12/"><code>source-12/</code></a>.<br><br>
+      <sub>Version 12 is currently an <strong>unstable development build</strong>: not perfect yet, but it basically works, and anyone interested is welcome to try it. For stable use, stay on 11.0.29.</sub>
+    </td>
+  </tr>
+</table>
+
+## Which version should I download?
+
+| | 11.0.29 (stable) | 12.2.7 (development) |
+| --- | --- | --- |
+| Status | Stable; recommended for everyday use | Unstable; feedback welcome |
+| Core | Historical app code plus this repository's patches | Reading core rewritten in Rust, source public |
+| App name | 快圖 | 快圖Eink |
+| App icon | Original icon | New icon |
+| Package name | `io.github.jason840709.quickpic` | `io.quickpic.eink` |
+| Installing | Updates 11.x in place | **Cannot be installed over 11.x**; installs as a separate app, settings are not carried over |
+| Download | [Latest release](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/latest) | [v12.2.7](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7) |
+
+> The feature descriptions below mostly cover 11.x. For the detailed differences between 12.2.7 and 11.0.29, see the [release notes](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7).
+
+QuickPic Gallery Mod II is an Android gallery maintained by Jason Chen. It builds on [WSTxda’s QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases), adding viewing controls for e-readers, E-Ink screens and modern Android devices. It works on phones and tablets.
 
 ## Project features
 

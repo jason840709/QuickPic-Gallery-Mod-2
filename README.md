@@ -1,17 +1,44 @@
-# 快圖 · QuickPic Gallery Mod II
+<p align="right">
+  <a href="README.en.md">English</a> · <strong>繁體中文</strong>
+</p>
 
-[English](README.en.md)
+<p align="center">
+  <img src="assets/QuickPic-icon.png" width="132" alt="快圖 App 圖示">
+</p>
 
-快圖是由 Jason Chen 維護的 Android 圖片瀏覽器，延續 [WSTxda 的 QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases)，加入適合閱讀器、電子墨水螢幕和新版 Android 裝置的看圖操作。手機和平板都可以使用，安裝後的名稱為「快圖」。
+<h1 align="center">快圖 · QuickPic Gallery Mod II</h1>
 
-> **第 12 版：全面 Rust 化的開發版（目前為 12.2.7）**
->
-> 從第 12 版開始，快圖的核心改以 Rust 重寫並公開原始碼：閱讀核心（相簿掃描、圖片快取、預讀、解碼、翻頁）以 Rust 實作，Android 外殼則是可編譯的 Java，原始碼放在 [`source-12/`](source-12/)。第 12 版目前是**非穩定版（開發版）**，還不夠完善，但基本上已經可以使用，歡迎有興趣的使用者試用；如果需要穩定使用，請繼續使用 [11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29)。
->
-> 從第 12 版開始，外觀與安裝方式有以下三項變更：
-> - 應用程式圖示已更換。
-> - 應用程式名稱由「快圖」改為「快圖Eink」。
-> - 套件名稱改為 `io.quickpic.eink`，**無法覆蓋安裝 11.x**，安裝後會與 11.x 並存為兩個獨立的 App，原本的設定也不會自動帶過來。
+<p align="center"><strong>為閱讀器、電子墨水螢幕與新版 Android 調整的圖片瀏覽器</strong></p>
+
+<p align="center">
+  穩定版 <strong>11.0.29</strong> · 開發版 <strong>12.2.7（徹底 Rust 化）</strong> · Jason Chen
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <strong>第 12 版是徹底 Rust 化的版本</strong><br><br>
+      從第 12 版開始，快圖的閱讀核心（相簿掃描、圖片快取、預讀、解碼、翻頁）改以 <strong>Rust</strong> 重寫，並<strong>公開原始碼</strong>，放在 <a href="source-12/"><code>source-12/</code></a>。<br><br>
+      <sub>第 12 版目前是<strong>非穩定版（開發版）</strong>：還不夠完善，但基本上可以使用，有興趣的人歡迎試用。需要穩定使用請繼續用 11.0.29。</sub>
+    </td>
+  </tr>
+</table>
+
+## 該下載哪一版？
+
+| | 11.0.29（穩定版） | 12.2.7（開發版） |
+| --- | --- | --- |
+| 狀態 | 穩定，建議一般使用 | 非穩定版，歡迎試用與回報 |
+| 核心 | 歷史 App 程式加本倉庫的補丁 | 閱讀核心以 Rust 重寫，原始碼公開 |
+| 應用程式名稱 | 快圖 | 快圖Eink |
+| 應用程式圖示 | 原圖示 | 新圖示 |
+| 套件名稱 | `io.github.jason840709.quickpic` | `io.quickpic.eink` |
+| 安裝方式 | 可覆蓋更新 11.x | **無法覆蓋安裝**，會與 11.x 並存為另一個 App，設定不會自動帶過來 |
+| 下載 | [Latest Release](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/latest) | [v12.2.7](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7) |
+
+> 下方的功能說明以 11.x 為主；12.2.7 與 11.0.29 的詳細差別見 [Release 說明](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7)。
+
+快圖是由 Jason Chen 維護的 Android 圖片瀏覽器，延續 [WSTxda 的 QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases)，加入適合閱讀器、電子墨水螢幕和新版 Android 裝置的看圖操作。手機和平板都可以使用。
 
 ## 本專案的功能
 
