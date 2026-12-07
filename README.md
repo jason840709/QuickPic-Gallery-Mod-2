@@ -34,7 +34,7 @@
 | 應用程式圖示 | 原圖示 | 新圖示 |
 | 套件名稱 | `io.github.jason840709.quickpic` | `io.quickpic.eink` |
 | 安裝方式 | 可覆蓋更新 11.x | **無法覆蓋安裝**，會與 11.x 並存為另一個 App，設定不會自動帶過來 |
-| 下載 | [Latest Release](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/latest) | [v12.2.7](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7) |
+| 下載 | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.2.7](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7) |
 
 > 下方的功能說明以 11.x 為主；12.2.7 與 11.0.29 的詳細差別見 [Release 說明](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7)。
 
@@ -96,7 +96,7 @@
 
 ## 安裝與使用
 
-到 [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/latest) 下載正式 APK，用手機或平板的檔案管理員點選安裝。首次開啟時，依 Android 提示授予圖片或檔案存取權限，再選擇資料夾開始看圖。
+到 [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases)（穩定版請選 11.0.29，12.2.7 為開發版） 下載正式 APK，用手機或平板的檔案管理員點選安裝。首次開啟時，依 Android 提示授予圖片或檔案存取權限，再選擇資料夾開始看圖。
 
 更新本專案的同套件 App 可保留設定。更早的分身使用不同套件，需各自設定。編輯資料夾路徑時，末尾不要加 `/`。
 
