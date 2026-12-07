@@ -1,0 +1,4130 @@
+[
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 36,
+    "old": "bf",
+    "new": "ThumbnailGridController",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 37,
+    "old": "l",
+    "new": "savedScrollPositions",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 38,
+    "old": "m",
+    "new": "RENAME_DATE_TOKENS",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 41,
+    "old": "f",
+    "new": "imageGrid",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 42,
+    "old": "g",
+    "new": "currentAlbum",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 43,
+    "old": "h",
+    "new": "pickMode",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 44,
+    "old": "i",
+    "new": "browseMode",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 45,
+    "old": "j",
+    "new": "sortOrder",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 46,
+    "old": "k",
+    "new": "selectedImages",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 48,
+    "old": "n",
+    "new": "transitionTopOffset",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 49,
+    "old": "o",
+    "new": "contentInsets",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 50,
+    "old": "p",
+    "new": "thumbnailCallback",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 51,
+    "old": "q",
+    "new": "gridAdapter",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 53,
+    "old": "a",
+    "new": "requestThumbnail",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 62,
+    "old": "a",
+    "new": "animateTransition",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 67,
+    "old": "a",
+    "new": "onResume",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 83,
+    "old": "a",
+    "new": "onContentInsetsChanged",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 90,
+    "old": "a",
+    "new": "onActivityResult",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 99,
+    "old": "a",
+    "new": "performImageAction",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 130,
+    "old": "a",
+    "new": "openImageViewer",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 150,
+    "old": "a",
+    "new": "onCreate",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 176,
+    "old": "a",
+    "new": "shareSelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 194,
+    "old": "a",
+    "new": "removeImages",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 203,
+    "old": "a",
+    "new": "releaseGridResources",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 216,
+    "old": "a",
+    "new": "onCreateOptionsMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 245,
+    "old": "a",
+    "new": "onOptionsItemSelected",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 444,
+    "old": "b",
+    "new": "onPause",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 462,
+    "old": "b",
+    "new": "applyBrowseMode",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 490,
+    "old": "b",
+    "new": "onViewerResult",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 506,
+    "old": "b",
+    "new": "onSaveInstanceState",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 511,
+    "old": "b",
+    "new": "onPrepareOptionsMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 522,
+    "old": "c",
+    "new": "getAnalyticsScreenName",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 526,
+    "old": "c",
+    "new": "promptRenameImage",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 532,
+    "old": "c",
+    "new": "onCreateSelectionMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 553,
+    "old": "d",
+    "new": "rotateSelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 564,
+    "old": "d",
+    "new": "onPrepareSelectionMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 576,
+    "old": "f",
+    "new": "renameAlbum",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 588,
+    "old": "g",
+    "new": "renameSelectionByPattern",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 600,
+    "old": "h",
+    "new": "getTransitionBounds",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 612,
+    "old": "i",
+    "new": "clearTransitionHighlight",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 618,
+    "old": "j",
+    "new": "getSelectionUris",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 623,
+    "old": "k",
+    "new": "onSelectionModeFinished",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 629,
+    "old": "l",
+    "new": "updateSelectionMode",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 636,
+    "old": "m",
+    "new": "updateTitleAndCount",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 658,
+    "old": "n",
+    "new": "repairImageDates",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 667,
+    "old": "o",
+    "new": "reloadAlbum",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 680,
+    "old": "p",
+    "new": "deleteSelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 692,
+    "old": "q",
+    "new": "collectSelectionUris",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 705,
+    "old": "r",
+    "new": "createSelectionShareIntent",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 741,
+    "old": "s",
+    "new": "copySelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bf.java",
+    "line": 747,
+    "old": "t",
+    "new": "retainVisibleThumbnails",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 4,
+    "old": "z",
+    "new": "AlbumListController",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 5,
+    "old": "B",
+    "new": "rootDocumentId",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 6,
+    "old": "L",
+    "new": "folderPlaceholder",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 7,
+    "old": "M",
+    "new": "folderLoadFuture",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 8,
+    "old": "N",
+    "new": "excludedEntries",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 9,
+    "old": "O",
+    "new": "thumbnailCache",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 10,
+    "old": "P",
+    "new": "transitionTopOffset",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 11,
+    "old": "f",
+    "new": "imageGrid",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 12,
+    "old": "g",
+    "new": "messageBar",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 13,
+    "old": "h",
+    "new": "messageText",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 14,
+    "old": "i",
+    "new": "pickMode",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 15,
+    "old": "j",
+    "new": "browseMode",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 16,
+    "old": "k",
+    "new": "sortOrder",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 17,
+    "old": "l",
+    "new": "useWideThumbnails",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 18,
+    "old": "m",
+    "new": "isLocalFolder",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 19,
+    "old": "n",
+    "new": "isRootFolder",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 20,
+    "old": "o",
+    "new": "supportsSorting",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 21,
+    "old": "p",
+    "new": "showDateTiles",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 22,
+    "old": "r",
+    "new": "viewerOpen",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 23,
+    "old": "v",
+    "new": "placeholderStyle",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 24,
+    "old": "w",
+    "new": "thumbnailWidth",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 25,
+    "old": "x",
+    "new": "thumbnailHeight",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 26,
+    "old": "y",
+    "new": "currentFolder",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 27,
+    "old": "z",
+    "new": "savedScrollPositions",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 28,
+    "old": "A",
+    "new": "folderLoadExecutor",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 29,
+    "old": "q",
+    "new": "refreshOnResume",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 30,
+    "old": "s",
+    "new": "selectedFiles",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 31,
+    "old": "t",
+    "new": "dayLabelPaint",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 32,
+    "old": "u",
+    "new": "monthLabelPaint",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 33,
+    "old": "Q",
+    "new": "contentInsets",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 34,
+    "old": "R",
+    "new": "thumbnailCallback",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 35,
+    "old": "S",
+    "new": "gridAdapter",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 36,
+    "old": "T",
+    "new": "refreshRunnable",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 37,
+    "old": "U",
+    "new": "folderObserver",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 38,
+    "old": "V",
+    "new": "folderLoadCallback",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 40,
+    "old": "a",
+    "new": "createFolderIntent",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 76,
+    "old": "f",
+    "new": "createChildFolder",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 80,
+    "old": "w",
+    "new": "promptNewFolder",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 84,
+    "old": "x",
+    "new": "pickFilesForUpload",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 90,
+    "old": "y",
+    "new": "invalidateFolderThumbnail",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 101,
+    "old": "a",
+    "new": "animateTransition",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 106,
+    "old": "a",
+    "new": "onResume",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 130,
+    "old": "a",
+    "new": "onContentInsetsChanged",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 140,
+    "old": "a",
+    "new": "onActivityResult",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 143,
+    "old": "a",
+    "new": "performFileAction",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 167,
+    "old": "a",
+    "new": "onCreate",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 223,
+    "old": "a",
+    "new": "shareSelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 240,
+    "old": "a",
+    "new": "requestThumbnail",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 244,
+    "old": "a",
+    "new": "openFolder",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 248,
+    "old": "a",
+    "new": "showMessage",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 265,
+    "old": "a",
+    "new": "removeFiles",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 275,
+    "old": "a",
+    "new": "moveSelectionToFolder",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 289,
+    "old": "a",
+    "new": "releaseGridResources",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 302,
+    "old": "a",
+    "new": "onCreateOptionsMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 328,
+    "old": "a",
+    "new": "onOptionsItemSelected",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 523,
+    "old": "b",
+    "new": "onPause",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 528,
+    "old": "b",
+    "new": "applyBrowseMode",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 554,
+    "old": "b",
+    "new": "onViewerResult",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 570,
+    "old": "b",
+    "new": "onSaveInstanceState",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 573,
+    "old": "b",
+    "new": "openFolderViewer",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 619,
+    "old": "b",
+    "new": "onPrepareOptionsMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 624,
+    "old": "c",
+    "new": "getAnalyticsScreenName",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 629,
+    "old": "c",
+    "new": "rotateSelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 641,
+    "old": "c",
+    "new": "onCreateSelectionMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 670,
+    "old": "d",
+    "new": "onPrepareSelectionMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 686,
+    "old": "g",
+    "new": "onDestroy",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 703,
+    "old": "h",
+    "new": "getTransitionBounds",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 717,
+    "old": "i",
+    "new": "clearTransitionHighlight",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 723,
+    "old": "j",
+    "new": "getSelectionUris",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 728,
+    "old": "k",
+    "new": "onSelectionModeFinished",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 734,
+    "old": "l",
+    "new": "updateSelectionMode",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 741,
+    "old": "m",
+    "new": "updateTitleAndCount",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 760,
+    "old": "n",
+    "new": "reloadFolder",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 772,
+    "old": "o",
+    "new": "deleteSelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 783,
+    "old": "p",
+    "new": "downloadSelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 786,
+    "old": "q",
+    "new": "moveRemoteSelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 789,
+    "old": "r",
+    "new": "collectSelectionUris",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 804,
+    "old": "s",
+    "new": "createSelectionShareIntent",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 836,
+    "old": "t",
+    "new": "getFolderPlaceholder",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 843,
+    "old": "u",
+    "new": "copySelection",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 849,
+    "old": "v",
+    "new": "retainVisibleThumbnails",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 40,
+    "old": "commonFolder",
+    "new": "folder",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 40,
+    "old": "z2",
+    "new": "isRoot",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 40,
+    "old": "str",
+    "new": "rootId",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 76,
+    "old": "str",
+    "new": "name",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 101,
+    "old": "z2",
+    "new": "entering",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 101,
+    "old": "rectF",
+    "new": "anchor",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 130,
+    "old": "i",
+    "new": "left",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 130,
+    "old": "i2",
+    "new": "top",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 130,
+    "old": "i3",
+    "new": "right",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 130,
+    "old": "i4",
+    "new": "bottom",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 140,
+    "old": "i",
+    "new": "requestCode",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 140,
+    "old": "i2",
+    "new": "resultCode",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 140,
+    "old": "intent",
+    "new": "result",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 143,
+    "old": "i",
+    "new": "actionId",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 143,
+    "old": "commonFile",
+    "new": "file",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 167,
+    "old": "bundle",
+    "new": "state",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 223,
+    "old": "view",
+    "new": "anchor",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 240,
+    "old": "commonFile",
+    "new": "file",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 244,
+    "old": "commonFolder",
+    "new": "folder",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 248,
+    "old": "charSequence",
+    "new": "message",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 265,
+    "old": "collection",
+    "new": "removedFiles",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 275,
+    "old": "hashSet",
+    "new": "selection",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 275,
+    "old": "uri",
+    "new": "destination",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 289,
+    "old": "z2",
+    "new": "clearCache",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 328,
+    "old": "menuItem",
+    "new": "item",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 528,
+    "old": "i",
+    "new": "browseMode",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 570,
+    "old": "bundle",
+    "new": "state",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 573,
+    "old": "z2",
+    "new": "slideshow",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 629,
+    "old": "i",
+    "new": "degrees",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 149,
+    "old": "viewC",
+    "new": "anchor",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 182,
+    "old": "iC",
+    "new": "folderFlags",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 190,
+    "old": "typefaceCreate",
+    "new": "monthTypeface",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 194,
+    "old": "typefaceCreate2",
+    "new": "dayTypeface",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 205,
+    "old": "strG",
+    "new": "subtitle",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 224,
+    "old": "intentS",
+    "new": "shareIntent",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 229,
+    "old": "cxVar",
+    "new": "activity",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 253,
+    "old": "imageView",
+    "new": "closeButton",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 266,
+    "old": "it",
+    "new": "removedIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 276,
+    "old": "size",
+    "new": "selectionCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 280,
+    "old": "uriI",
+    "new": "sourceFolderUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 285,
+    "old": "bcVar",
+    "new": "diskCache",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 311,
+    "old": "uriI",
+    "new": "folderUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 329,
+    "old": "z2",
+    "new": "reverseSort",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 330,
+    "old": "i",
+    "new": "selectedSortItem",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 332,
+    "old": "viewC",
+    "new": "anchor",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 333,
+    "old": "size",
+    "new": "selectionCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 334,
+    "old": "i2",
+    "new": "previousViewFlags",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 335,
+    "old": "iCreationModeForItem",
+    "new": "creationSortMode",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 441,
+    "old": "i3",
+    "new": "currentSortOrder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 445,
+    "old": "iO",
+    "new": "fileCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 446,
+    "old": "i4",
+    "new": "fileIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 449,
+    "old": "commonFileA",
+    "new": "candidate",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 495,
+    "old": "iA",
+    "new": "updatedViewFlags",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 499,
+    "old": "iK",
+    "new": "previousBrowseMode",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 500,
+    "old": "iL",
+    "new": "previousSortOrder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 529,
+    "old": "i2",
+    "new": "textMode",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 532,
+    "old": "iArrE",
+    "new": "listThumbnailSize",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 555,
+    "old": "data",
+    "new": "viewerUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 562,
+    "old": "commonFileA",
+    "new": "currentFile",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 577,
+    "old": "commonFolderA",
+    "new": "viewerFolder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 583,
+    "old": "i",
+    "new": "folderIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 584,
+    "old": "commonFolder",
+    "new": "lastEmptyFolder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 590,
+    "old": "commonFileA",
+    "new": "candidate",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 608,
+    "old": "iArr",
+    "new": "screenLocation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 609,
+    "old": "view",
+    "new": "rootView",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 625,
+    "old": "iLastIndexOf",
+    "new": "accountSeparator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 630,
+    "old": "hashSetU",
+    "new": "selection",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 631,
+    "old": "size",
+    "new": "selectionCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 645,
+    "old": "size",
+    "new": "itemIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 659,
+    "old": "iC",
+    "new": "folderFlags",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 671,
+    "old": "size",
+    "new": "selectionCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 673,
+    "old": "cH",
+    "new": "selectedMediaType",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 674,
+    "old": "z2",
+    "new": "singleImage",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 704,
+    "old": "rectF",
+    "new": "bounds",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 742,
+    "old": "iO",
+    "new": "fileCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 744,
+    "old": "charSequence",
+    "new": "selectionTitle",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 751,
+    "old": "strA",
+    "new": "folderTitle",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 761,
+    "old": "f",
+    "new": "savedPosition",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 773,
+    "old": "hashSetU",
+    "new": "selection",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 774,
+    "old": "size",
+    "new": "selectionCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 779,
+    "old": "bcVar",
+    "new": "diskCache",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 790,
+    "old": "size",
+    "new": "selectionCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 794,
+    "old": "uriArr",
+    "new": "selectedUris",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 795,
+    "old": "it",
+    "new": "selectionIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 796,
+    "old": "i",
+    "new": "selectionIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 805,
+    "old": "intent",
+    "new": "shareIntent",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 806,
+    "old": "size",
+    "new": "selectionCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 810,
+    "old": "arrayList",
+    "new": "streams",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 811,
+    "old": "it",
+    "new": "selectionIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 812,
+    "old": "i",
+    "new": "mediaKinds",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 814,
+    "old": "commonFile",
+    "new": "selectedFile",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 822,
+    "old": "str",
+    "new": "mimeType",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 827,
+    "old": "intent2",
+    "new": "singleShareIntent",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 844,
+    "old": "linkedHashSet",
+    "new": "selection",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/z.java",
+    "line": 852,
+    "old": "i",
+    "new": "visibleIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aa.java",
+    "line": 3,
+    "old": "aa",
+    "new": "AlbumBrowseModeMenu",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ab.java",
+    "line": 3,
+    "old": "ab",
+    "new": "AlbumShareTargetCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ac.java",
+    "line": 3,
+    "old": "ac",
+    "new": "AlbumMessageDismissListener",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ad.java",
+    "line": 3,
+    "old": "ad",
+    "new": "AlbumThumbnailCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 3,
+    "old": "ae",
+    "new": "AlbumGridAdapter",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/af.java",
+    "line": 3,
+    "old": "af",
+    "new": "AlbumNewFolderInput",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 3,
+    "old": "ag",
+    "new": "AlbumCreateFolderTask",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ah.java",
+    "line": 3,
+    "old": "ah",
+    "new": "AlbumRefreshRunnable",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ai.java",
+    "line": 3,
+    "old": "ai",
+    "new": "AlbumContentObserver",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 3,
+    "old": "aj",
+    "new": "AlbumLoadCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ak.java",
+    "line": 3,
+    "old": "ak",
+    "new": "AlbumDeleteConfirmation",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/al.java",
+    "line": 3,
+    "old": "al",
+    "new": "AlbumTransferCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/am.java",
+    "line": 3,
+    "old": "am",
+    "new": "AlbumDateEditCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 3,
+    "old": "an",
+    "new": "AlbumDeleteTask",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 3,
+    "old": "aq",
+    "new": "AlbumMoveTask",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 3,
+    "old": "ar",
+    "new": "AlbumRotateTask",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aa.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aa.java",
+    "line": 6,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ab.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ab.java",
+    "line": 6,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ac.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ac.java",
+    "line": 6,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ad.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ad.java",
+    "line": 6,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/af.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/af.java",
+    "line": 6,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ah.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ah.java",
+    "line": 6,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ai.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ai.java",
+    "line": 6,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ak.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ak.java",
+    "line": 6,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/al.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/al.java",
+    "line": 6,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 5,
+    "old": "b",
+    "new": "dateCalendar",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 6,
+    "old": "c",
+    "new": "dateBuffer",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 7,
+    "old": "d",
+    "new": "lastScrollDirection",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 9,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 4,
+    "old": "a",
+    "new": "resolver",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 5,
+    "old": "b",
+    "new": "parentUri",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 6,
+    "old": "c",
+    "new": "folderName",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 7,
+    "old": "e",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 8,
+    "old": "f",
+    "new": "created",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 4,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 5,
+    "old": "b",
+    "new": "previousCurrentFile",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 7,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/am.java",
+    "line": 4,
+    "old": "a",
+    "new": "file",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/am.java",
+    "line": 5,
+    "old": "b",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/am.java",
+    "line": 7,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/am.java",
+    "line": 7,
+    "old": "commonFile",
+    "new": "file",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 4,
+    "old": "a",
+    "new": "selection",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 5,
+    "old": "b",
+    "new": "resolver",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 6,
+    "old": "c",
+    "new": "diskCache",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 7,
+    "old": "e",
+    "new": "removedFiles",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 8,
+    "old": "f",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 4,
+    "old": "a",
+    "new": "selection",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 5,
+    "old": "b",
+    "new": "resolver",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 6,
+    "old": "c",
+    "new": "sourceFolderUri",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 7,
+    "old": "e",
+    "new": "targetFolderUri",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 8,
+    "old": "f",
+    "new": "diskCache",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 9,
+    "old": "g",
+    "new": "movedFiles",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 10,
+    "old": "h",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 4,
+    "old": "a",
+    "new": "selection",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 5,
+    "old": "b",
+    "new": "degrees",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 6,
+    "old": "c",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aa.java",
+    "line": 11,
+    "old": "a",
+    "new": "populateMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aa.java",
+    "line": 17,
+    "old": "i",
+    "new": "checkedItemId",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ab.java",
+    "line": 11,
+    "old": "a",
+    "new": "onShareTargetSelected",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ad.java",
+    "line": 11,
+    "old": "a",
+    "new": "onThumbnailDecoded",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ad.java",
+    "line": 11,
+    "old": "obj",
+    "new": "key",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ad.java",
+    "line": 11,
+    "old": "hVar",
+    "new": "decoded",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 13,
+    "old": "a",
+    "new": "formatYearMonth",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 19,
+    "old": "b",
+    "new": "formatDecimal",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 72,
+    "old": "a",
+    "new": "getCount",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 77,
+    "old": "a",
+    "new": "getSectionLabel",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 86,
+    "old": "a",
+    "new": "onViewportChanged",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 99,
+    "old": "a",
+    "new": "setRangeSelected",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 116,
+    "old": "a",
+    "new": "drawTileOverlay",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 143,
+    "old": "a",
+    "new": "bindTile",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 186,
+    "old": "b",
+    "new": "onItemClick",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 230,
+    "old": "c",
+    "new": "onItemLongClick",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 13,
+    "old": "cArr",
+    "new": "buffer",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 13,
+    "old": "i",
+    "new": "year",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 13,
+    "old": "i2",
+    "new": "month",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 19,
+    "old": "cArr",
+    "new": "buffer",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 19,
+    "old": "i",
+    "new": "value",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 19,
+    "old": "i2",
+    "new": "minimumDigits",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 35,
+    "old": "i",
+    "new": "first",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 35,
+    "old": "i2",
+    "new": "end",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 35,
+    "old": "i3",
+    "new": "direction",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 63,
+    "old": "i",
+    "new": "index",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 77,
+    "old": "i",
+    "new": "index",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 86,
+    "old": "i",
+    "new": "first",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 86,
+    "old": "i2",
+    "new": "end",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 86,
+    "old": "i3",
+    "new": "direction",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 99,
+    "old": "i",
+    "new": "first",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 99,
+    "old": "i2",
+    "new": "end",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 99,
+    "old": "z",
+    "new": "select",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 116,
+    "old": "i",
+    "new": "index",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 116,
+    "old": "rectF",
+    "new": "bounds",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 143,
+    "old": "i",
+    "new": "index",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 143,
+    "old": "akVar",
+    "new": "tile",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 186,
+    "old": "i",
+    "new": "index",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 230,
+    "old": "i",
+    "new": "index",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 14,
+    "old": "iB",
+    "new": "textOffset",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 21,
+    "old": "i3",
+    "new": "writeOffset",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 23,
+    "old": "i4",
+    "new": "remainingDigits",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 36,
+    "old": "z",
+    "new": "forward",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 51,
+    "old": "i4",
+    "new": "visibleCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 52,
+    "old": "i5",
+    "new": "offset",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 53,
+    "old": "commonFolder",
+    "new": "folder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 54,
+    "old": "i6",
+    "new": "index",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 56,
+    "old": "commonFileA",
+    "new": "file",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 64,
+    "old": "zVar",
+    "new": "currentController",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 78,
+    "old": "commonFileA",
+    "new": "file",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 101,
+    "old": "commonFileA",
+    "new": "file",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 117,
+    "old": "commonFileA",
+    "new": "file",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 122,
+    "old": "i2",
+    "new": "year",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 123,
+    "old": "i3",
+    "new": "month",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 124,
+    "old": "i4",
+    "new": "day",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 125,
+    "old": "cArr",
+    "new": "buffer",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 126,
+    "old": "fHeight",
+    "new": "tileHeight",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 127,
+    "old": "f",
+    "new": "dayTextSize",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 128,
+    "old": "f2",
+    "new": "monthTextSize",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 129,
+    "old": "f3",
+    "new": "labelGap",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 132,
+    "old": "iB",
+    "new": "dayTextOffset",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 133,
+    "old": "f4",
+    "new": "dayBaseline",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 137,
+    "old": "iA",
+    "new": "monthTextOffset",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 144,
+    "old": "commonFileA",
+    "new": "file",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 146,
+    "old": "iC",
+    "new": "fileFlags",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 147,
+    "old": "cH",
+    "new": "mediaType",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 158,
+    "old": "z",
+    "new": "listMode",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 161,
+    "old": "strG",
+    "new": "subtitle",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 191,
+    "old": "commonFileA",
+    "new": "file",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 192,
+    "old": "cH",
+    "new": "mediaType",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 214,
+    "old": "intent2",
+    "new": "cropIntent",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ae.java",
+    "line": 231,
+    "old": "commonFileA",
+    "new": "file",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/af.java",
+    "line": 11,
+    "old": "a",
+    "new": "onTextConfirmed",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/af.java",
+    "line": 11,
+    "old": "str",
+    "new": "requestedName",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/af.java",
+    "line": 12,
+    "old": "strA",
+    "new": "folderName",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 10,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 10,
+    "old": "str",
+    "new": "title",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 10,
+    "old": "i",
+    "new": "count",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 10,
+    "old": "contentResolver",
+    "new": "resolver",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 10,
+    "old": "uri",
+    "new": "parentUri",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 10,
+    "old": "str2",
+    "new": "folderName",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 19,
+    "old": "a",
+    "new": "runInBackground",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ag.java",
+    "line": 24,
+    "old": "b",
+    "new": "onTaskCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ai.java",
+    "line": 12,
+    "old": "z",
+    "new": "selfChange",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 13,
+    "old": "a",
+    "new": "onFolderLoadChanged",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 23,
+    "old": "b",
+    "new": "onFolderLoadCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 13,
+    "old": "commonFolder",
+    "new": "folder",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 13,
+    "old": "z",
+    "new": "changed",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 23,
+    "old": "commonFolder",
+    "new": "folder",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 23,
+    "old": "z",
+    "new": "finished",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aj.java",
+    "line": 31,
+    "old": "f",
+    "new": "savedPosition",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/al.java",
+    "line": 11,
+    "old": "a",
+    "new": "onTransferStarted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/al.java",
+    "line": 16,
+    "old": "a",
+    "new": "onTransferCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/al.java",
+    "line": 11,
+    "old": "z",
+    "new": "copy",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/al.java",
+    "line": 16,
+    "old": "z",
+    "new": "copy",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/al.java",
+    "line": 16,
+    "old": "hashSet",
+    "new": "movedFiles",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/am.java",
+    "line": 13,
+    "old": "a",
+    "new": "onDatesEdited",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/am.java",
+    "line": 13,
+    "old": "j",
+    "new": "modified",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/am.java",
+    "line": 13,
+    "old": "j2",
+    "new": "taken",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 12,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 12,
+    "old": "str",
+    "new": "title",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 12,
+    "old": "i",
+    "new": "count",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 12,
+    "old": "hashSet",
+    "new": "selection",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 12,
+    "old": "contentResolver",
+    "new": "resolver",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 12,
+    "old": "bcVar",
+    "new": "diskCache",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 12,
+    "old": "arrayList",
+    "new": "removedFiles",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 36,
+    "old": "a",
+    "new": "runInBackground",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/an.java",
+    "line": 67,
+    "old": "b",
+    "new": "onTaskCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 12,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 12,
+    "old": "str",
+    "new": "title",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 12,
+    "old": "i",
+    "new": "count",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 12,
+    "old": "hashSet",
+    "new": "selection",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 12,
+    "old": "contentResolver",
+    "new": "resolver",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 12,
+    "old": "uri",
+    "new": "sourceFolderUri",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 12,
+    "old": "uri2",
+    "new": "targetFolderUri",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 12,
+    "old": "bcVar",
+    "new": "diskCache",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 12,
+    "old": "arrayList",
+    "new": "movedFiles",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 24,
+    "old": "a",
+    "new": "runInBackground",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 40,
+    "old": "b",
+    "new": "onTaskCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 25,
+    "old": "it",
+    "new": "selectionIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 27,
+    "old": "commonFile",
+    "new": "file",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/aq.java",
+    "line": 28,
+    "old": "uriI",
+    "new": "fileUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 8,
+    "old": "zVar",
+    "new": "controller",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 8,
+    "old": "str",
+    "new": "title",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 8,
+    "old": "i",
+    "new": "count",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 8,
+    "old": "hashSet",
+    "new": "selection",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 8,
+    "old": "i2",
+    "new": "degrees",
+    "kind": "PARAMETER",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 16,
+    "old": "a",
+    "new": "runInBackground",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 33,
+    "old": "b",
+    "new": "onTaskCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 17,
+    "old": "iA",
+    "new": "orientation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 18,
+    "old": "it",
+    "new": "selectionIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 20,
+    "old": "commonFile",
+    "new": "file",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 21,
+    "old": "strJ",
+    "new": "path",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/ar.java",
+    "line": 34,
+    "old": "it",
+    "new": "selectionIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bg.java",
+    "line": 9,
+    "old": "bg",
+    "new": "GridBrowseModeMenu",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bh.java",
+    "line": 16,
+    "old": "bh",
+    "new": "GridRepairDatesTask",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bi.java",
+    "line": 4,
+    "old": "bi",
+    "new": "GridRenameCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bj.java",
+    "line": 6,
+    "old": "bj",
+    "new": "GridRestoreScrollRunnable",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bk.java",
+    "line": 8,
+    "old": "bk",
+    "new": "GridAlbumRenameCleanupTask",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bl.java",
+    "line": 18,
+    "old": "bl",
+    "new": "GridDeleteTask",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 17,
+    "old": "bm",
+    "new": "GridBatchRenameTask",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bn.java",
+    "line": 12,
+    "old": "bn",
+    "new": "GridRotateTask",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bo.java",
+    "line": 7,
+    "old": "bo",
+    "new": "GridShareTargetCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bp.java",
+    "line": 6,
+    "old": "bp",
+    "new": "GridThumbnailCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 19,
+    "old": "bq",
+    "new": "ThumbnailGridAdapter",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/br.java",
+    "line": 6,
+    "old": "br",
+    "new": "GridHideAlbumConfirmation",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bs.java",
+    "line": 9,
+    "old": "bs",
+    "new": "GridExcludeFolderInput",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bt.java",
+    "line": 4,
+    "old": "bt",
+    "new": "GridRepairDatesConfirmation",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bu.java",
+    "line": 4,
+    "old": "bu",
+    "new": "GridDeleteConfirmation",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bv.java",
+    "line": 6,
+    "old": "bv",
+    "new": "GridTransferCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bw.java",
+    "line": 7,
+    "old": "bw",
+    "new": "GridRenamePatternInput",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bx.java",
+    "line": 6,
+    "old": "bx",
+    "new": "GridAlbumNameInput",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/by.java",
+    "line": 6,
+    "old": "by",
+    "new": "GridDateEditCallback",
+    "kind": "CLASS",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bg.java",
+    "line": 10,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bi.java",
+    "line": 5,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bo.java",
+    "line": 8,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bp.java",
+    "line": 7,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/br.java",
+    "line": 7,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bs.java",
+    "line": 10,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bt.java",
+    "line": 5,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bu.java",
+    "line": 5,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bv.java",
+    "line": 7,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bx.java",
+    "line": 7,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bh.java",
+    "line": 17,
+    "old": "a",
+    "new": "imagesToRepair",
+    "kind": "FIELD",
+    "reason": "Use a role-specific field name to preserve unqualified field assignments when constructor parameters retain descriptive names."
+  },
+  {
+    "file": "com/alensw/ui/c/bh.java",
+    "line": 18,
+    "old": "b",
+    "new": "mediaStore",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bh.java",
+    "line": 19,
+    "old": "c",
+    "new": "dateColumnsToRepair",
+    "kind": "FIELD",
+    "reason": "Use a role-specific field name to preserve unqualified field assignments when constructor parameters retain descriptive names."
+  },
+  {
+    "file": "com/alensw/ui/c/bh.java",
+    "line": 20,
+    "old": "e",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bh.java",
+    "line": 32,
+    "old": "a",
+    "new": "runInBackground",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bh.java",
+    "line": 76,
+    "old": "b",
+    "new": "onTaskCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bh.java",
+    "line": 38,
+    "old": "id",
+    "new": "mediaId",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bg.java",
+    "line": 17,
+    "old": "a",
+    "new": "populateMenu",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bi.java",
+    "line": 12,
+    "old": "a",
+    "new": "onImageRenamed",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bj.java",
+    "line": 7,
+    "old": "a",
+    "new": "savedPosition",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bj.java",
+    "line": 8,
+    "old": "b",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bk.java",
+    "line": 9,
+    "old": "a",
+    "new": "oldAlbum",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bk.java",
+    "line": 10,
+    "old": "b",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bk.java",
+    "line": 19,
+    "old": "a",
+    "new": "runInBackground",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bk.java",
+    "line": 24,
+    "old": "b",
+    "new": "onTaskCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bl.java",
+    "line": 19,
+    "old": "a",
+    "new": "selection",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bl.java",
+    "line": 20,
+    "old": "b",
+    "new": "mediaStore",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bl.java",
+    "line": 21,
+    "old": "c",
+    "new": "diskCache",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bl.java",
+    "line": 22,
+    "old": "e",
+    "new": "removedFiles",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bl.java",
+    "line": 23,
+    "old": "f",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bl.java",
+    "line": 37,
+    "old": "a",
+    "new": "runInBackground",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bl.java",
+    "line": 70,
+    "old": "b",
+    "new": "onTaskCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 18,
+    "old": "a",
+    "new": "renamePattern",
+    "kind": "FIELD",
+    "reason": "Use a role-specific field name to preserve unqualified field assignments when constructor parameters retain descriptive names."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 19,
+    "old": "b",
+    "new": "selection",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 20,
+    "old": "c",
+    "new": "diskCache",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 21,
+    "old": "e",
+    "new": "renamedFiles",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 22,
+    "old": "f",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 23,
+    "old": "g",
+    "new": "dateCalendar",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 24,
+    "old": "h",
+    "new": "dateComponents",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 38,
+    "old": "a",
+    "new": "formatTimestampName",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 60,
+    "old": "a",
+    "new": "runInBackground",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 91,
+    "old": "b",
+    "new": "onTaskCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bm.java",
+    "line": 49,
+    "old": "i",
+    "new": "tokenIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bn.java",
+    "line": 13,
+    "old": "a",
+    "new": "selection",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bn.java",
+    "line": 14,
+    "old": "b",
+    "new": "rotationDegrees",
+    "kind": "FIELD",
+    "reason": "Use a role-specific field name to preserve unqualified field assignments when constructor parameters retain descriptive names."
+  },
+  {
+    "file": "com/alensw/ui/c/bn.java",
+    "line": 15,
+    "old": "c",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bn.java",
+    "line": 25,
+    "old": "a",
+    "new": "runInBackground",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bn.java",
+    "line": 43,
+    "old": "b",
+    "new": "onTaskCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bo.java",
+    "line": 15,
+    "old": "a",
+    "new": "onShareTargetSelected",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bp.java",
+    "line": 14,
+    "old": "a",
+    "new": "onThumbnailDecoded",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 20,
+    "old": "a",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 21,
+    "old": "b",
+    "new": "lastScrollDirection",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 48,
+    "old": "a",
+    "new": "getCount",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 53,
+    "old": "a",
+    "new": "getSectionLabel",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 71,
+    "old": "a",
+    "new": "onViewportChanged",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 84,
+    "old": "a",
+    "new": "setRangeSelected",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 100,
+    "old": "a",
+    "new": "drawTileOverlay",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 105,
+    "old": "a",
+    "new": "bindTile",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 130,
+    "old": "b",
+    "new": "onItemClick",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bq.java",
+    "line": 176,
+    "old": "c",
+    "new": "onItemLongClick",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bs.java",
+    "line": 17,
+    "old": "a",
+    "new": "onTextConfirmed",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bv.java",
+    "line": 14,
+    "old": "a",
+    "new": "onTransferStarted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bv.java",
+    "line": 19,
+    "old": "a",
+    "new": "onTransferCompleted",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bw.java",
+    "line": 8,
+    "old": "a",
+    "new": "preferences",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bw.java",
+    "line": 9,
+    "old": "b",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bw.java",
+    "line": 17,
+    "old": "a",
+    "new": "onTextConfirmed",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/bx.java",
+    "line": 14,
+    "old": "a",
+    "new": "onTextConfirmed",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/by.java",
+    "line": 7,
+    "old": "a",
+    "new": "image",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/by.java",
+    "line": 8,
+    "old": "b",
+    "new": "controller",
+    "kind": "FIELD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  },
+  {
+    "file": "com/alensw/ui/c/by.java",
+    "line": 16,
+    "old": "a",
+    "new": "onDatesEdited",
+    "kind": "METHOD",
+    "reason": "Name describes the declaration role and existing implementation; symbol resolution must update its complete override/reference family."
+  }
+]

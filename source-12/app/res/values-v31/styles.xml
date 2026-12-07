@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Dark" parent="@style/Theme.Monet.Base.Dark">
+        <item name="android:colorAccent">@color/monet_accent_dark</item>
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/monet_background_dark</item>
+        <item name="colorBackground">@color/monet_background_dark</item>
+        <item name="colorMask">@color/monet_foreground_dark</item>
+        <item name="colorNavigateBar">@color/monet_background_dark</item>
+        <item name="colorStatusBar">@color/monet_background_dark</item>
+    </style>
+    <style name="Theme.Black" parent="@style/Theme.Monet.Base.Dark">
+        <item name="android:colorAccent">@color/monet_accent_black</item>
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/theme_material_black</item>
+        <item name="colorBackground">@color/theme_material_black</item>
+        <item name="colorMask">@color/monet_foreground_black</item>
+        <item name="colorNavigateBar">@color/theme_material_black</item>
+        <item name="colorStatusBar">@color/theme_material_black</item>
+        <item name="icoInterface">?android:colorAccent</item>
+        <item name="icoAlbum">?android:colorAccent</item>
+        <item name="icoView">?android:colorAccent</item>
+        <item name="icoSecurity">?android:colorAccent</item>
+        <item name="icoSlideshow">?android:colorAccent</item>
+        <item name="icoUpdate">?android:colorAccent</item>
+        <item name="icoCache">?android:colorAccent</item>
+        <item name="icoAbout">?android:colorAccent</item>
+    </style>
+    <style name="Theme.Blue" parent="@style/Theme.Monet.Base.Color">
+        <item name="android:colorAccent">@color/monet_accent_light</item>
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/monet_bar_light_color</item>
+        <item name="colorBackground">@color/monet_background_light_color</item>
+        <item name="colorMask">@color/monet_foreground_light_color</item>
+        <item name="colorNavigateBar">@color/monet_bar_light_color</item>
+        <item name="colorStatusBar">@color/monet_bar_light_color</item>
+    </style>
+    <style name="Theme.DarkColor" parent="@style/Theme.Base.Dark">
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/theme_material_dark_color</item>
+        <item name="colorBackground">@color/theme_material_dark_color</item>
+        <item name="colorMask">@color/dialog_dark_color</item>
+        <item name="icoInterface">?android:textColorSecondary</item>
+        <item name="icoAlbum">?android:textColorSecondary</item>
+        <item name="icoView">?android:textColorSecondary</item>
+        <item name="icoSecurity">?android:textColorSecondary</item>
+        <item name="icoSlideshow">?android:textColorSecondary</item>
+        <item name="icoUpdate">?android:textColorSecondary</item>
+        <item name="icoCache">?android:textColorSecondary</item>
+        <item name="icoAbout">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:textColorPrimary</item>
+    </style>
+    <style name="Theme.LightColor" parent="@style/Theme.Base.Color">
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/accent_theme_light</item>
+        <item name="colorBackground">@color/theme_material_light</item>
+        <item name="colorMask">@color/dialog_light</item>
+        <item name="icoInterface">?android:textColorSecondary</item>
+        <item name="icoAlbum">?android:textColorSecondary</item>
+        <item name="icoView">?android:textColorSecondary</item>
+        <item name="icoSecurity">?android:textColorSecondary</item>
+        <item name="icoSlideshow">?android:textColorSecondary</item>
+        <item name="icoUpdate">?android:textColorSecondary</item>
+        <item name="icoCache">?android:textColorSecondary</item>
+        <item name="icoAbout">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:textColorPrimary</item>
+    </style>
+    <style name="Theme.Player" parent="@style/Theme.Monet.Base.Dark">
+        <item name="android:seekBarStyle">@style/SeekBar.Video</item>
+        <item name="android:colorAccent">@android:color/white</item>
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorActionBar">@color/bar_translucid</item>
+        <item name="colorBackground">@android:color/black</item>
+        <item name="colorStatusBar">@color/bar_translucid</item>
+    </style>
+    <style name="LaunchScreen" parent="@style/Theme.Monet.Base.Color">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground">@color/monet_background_light</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowSplashScreenAnimationDuration">1000</item>
+    </style>
+    <style name="Theme.Monet.Base.Color" parent="@style/Theme.Inherit.Color">
+        <item name="android:textColorPrimary">@color/monet_primary_text_light</item>
+        <item name="android:textColorSecondary">@color/monet_secondary_text_light</item>
+        <item name="android:windowBackground">?colorBackground</item>
+        <item name="android:dropDownListViewStyle">@style/ListView.DropDown</item>
+        <item name="android:listDivider">@null</item>
+        <item name="android:actionBarSize">64.0dip</item>
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="colorActionIcon">@color/monet_primary_text_inverse</item>
+        <item name="colorDialog">?colorMask</item>
+        <item name="colorMenuIcon">?android:colorAccent</item>
+        <item name="icoPass">@color/monet_tertiary_text</item>
+        <item name="icoInterface">?android:textColorSecondary</item>
+        <item name="icoAlbum">?android:textColorSecondary</item>
+        <item name="icoView">?android:textColorSecondary</item>
+        <item name="icoSecurity">?android:textColorSecondary</item>
+        <item name="icoSlideshow">?android:textColorSecondary</item>
+        <item name="icoUpdate">?android:textColorSecondary</item>
+        <item name="icoCache">?android:textColorSecondary</item>
+        <item name="icoAbout">?android:textColorSecondary</item>
+        <item name="colorWarning">@color/icon_warning_light</item>
+        <item name="menuIconColor">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:colorAccent</item>
+        <item name="pathBarColor">?colorBackground</item>
+        <item name="colorDivider">@color/divider_light</item>
+    </style>
+    <style name="Theme.Monet.Base.Dark" parent="@style/Theme.Inherit.Material.Dark">
+        <item name="android:textColorPrimary">@color/monet_primary_text_dark</item>
+        <item name="android:textColorSecondary">@color/monet_secondary_text_dark</item>
+        <item name="android:windowBackground">?colorBackground</item>
+        <item name="android:dropDownListViewStyle">@style/ListView.DropDown</item>
+        <item name="android:listDivider">@null</item>
+        <item name="android:actionBarSize">64.0dip</item>
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="colorActionIcon">@color/monet_primary_text_dark</item>
+        <item name="colorDialog">?colorMask</item>
+        <item name="colorMenuIcon">?android:colorAccent</item>
+        <item name="icoPass">@color/monet_tertiary_text</item>
+        <item name="icoInterface">?android:textColorSecondary</item>
+        <item name="icoAlbum">?android:textColorSecondary</item>
+        <item name="icoView">?android:textColorSecondary</item>
+        <item name="icoSecurity">?android:textColorSecondary</item>
+        <item name="icoSlideshow">?android:textColorSecondary</item>
+        <item name="icoUpdate">?android:textColorSecondary</item>
+        <item name="icoCache">?android:textColorSecondary</item>
+        <item name="icoAbout">?android:textColorSecondary</item>
+        <item name="colorWarning">@color/icon_warning_light</item>
+        <item name="menuIconColor">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:colorAccent</item>
+        <item name="pathBarColor">?colorBackground</item>
+        <item name="colorDivider">@color/divider_dark</item>
+    </style>
+</resources>

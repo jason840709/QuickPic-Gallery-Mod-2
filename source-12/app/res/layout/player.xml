@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <io.github.jason840709.quickpic.PlayerView android:id="@id/player" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:id="@id/volume_bar" android:visibility="invisible" style="@style/ToolBar.Left">
+        <ImageView android:id="@id/vol_icon" android:padding="4.0dip" android:layout_width="40.0dip" android:layout_height="40.0dip" android:scaleType="center" />
+        <io.github.jason840709.quickpic.VolumeBar android:layout_gravity="center_horizontal" android:id="@id/volume" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="120.0dip" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/bottom_bar" android:background="@drawable/shadow_up_strong" style="@style/ToolBar.Bottom">
+        <TextView android:textSize="@dimen/detail2_text_size" android:textStyle="bold" android:id="@id/time" android:layout_marginLeft="16.0dip" android:text="00:00" style="@style/ActionText" />
+        <SeekBar android:layout_gravity="center_vertical" android:id="@id/seek" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/detail2_text_size" android:textStyle="bold" android:id="@id/duration" android:layout_marginRight="16.0dip" android:text="00:00" style="@style/ActionText" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/play_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/bottom_bar">
+        <ImageView android:id="@id/replay" android:visibility="gone" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/ActionButton" />
+        <LinearLayout android:orientation="horizontal" android:focusable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/rewind" style="@style/VideoButton.Small" />
+            <ImageView android:id="@id/play" style="@style/VideoButton" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/forward" style="@style/VideoButton.Small" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

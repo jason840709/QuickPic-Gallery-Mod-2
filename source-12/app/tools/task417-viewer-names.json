@@ -1,0 +1,2322 @@
+[
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 49,
+    "old": "dp",
+    "new": "PictureViewerController",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 51,
+    "old": "B",
+    "new": "observedFileTimestamp",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 53,
+    "old": "M",
+    "new": "displayRequest",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 54,
+    "old": "N",
+    "new": "qualityUpgradeRequest",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 55,
+    "old": "O",
+    "new": "neighborPreviewRequest",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 57,
+    "old": "Q",
+    "new": "slideshowAnimation",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 58,
+    "old": "S",
+    "new": "slideshowIntervalMillis",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 59,
+    "old": "T",
+    "new": "slideshowTargetIndex",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 60,
+    "old": "U",
+    "new": "slideshowTransitionCount",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 61,
+    "old": "V",
+    "new": "slideshowPanAndZoom",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 62,
+    "old": "W",
+    "new": "slideshowShuffle",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 63,
+    "old": "X",
+    "new": "slideStartedAtMillis",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 64,
+    "old": "Y",
+    "new": "slideshowFrameTask",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 65,
+    "old": "Z",
+    "new": "shuffledPageIndices",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 66,
+    "old": "aa",
+    "new": "shuffledAnimations",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 68,
+    "old": "f",
+    "new": "pictureView",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 69,
+    "old": "g",
+    "new": "outgoingFrameOverlay",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 70,
+    "old": "h",
+    "new": "playButton",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 71,
+    "old": "i",
+    "new": "detailsText",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 72,
+    "old": "j",
+    "new": "stereoButton",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 73,
+    "old": "k",
+    "new": "zoomInButton",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 74,
+    "old": "l",
+    "new": "zoomOutButton",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 76,
+    "old": "m",
+    "new": "album",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 77,
+    "old": "p",
+    "new": "pictureActions",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 78,
+    "old": "q",
+    "new": "retainedNeighborPreview",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 79,
+    "old": "quickpicReaderSlide",
+    "new": "retainedReaderSlide",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 80,
+    "old": "t",
+    "new": "singleTapZoomEnabled",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 81,
+    "old": "u",
+    "new": "delayFullDecode",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 82,
+    "old": "v",
+    "new": "upgradeOnZoomPending",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 83,
+    "old": "w",
+    "new": "showPictureDetails",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 84,
+    "old": "x",
+    "new": "hasPlaybackAction",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 85,
+    "old": "y",
+    "new": "restoredTransform",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 86,
+    "old": "n",
+    "new": "mediaKind",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 87,
+    "old": "o",
+    "new": "currentUri",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 88,
+    "old": "r",
+    "new": "requestedOrientation",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 89,
+    "old": "s",
+    "new": "lastTurnForward",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 90,
+    "old": "z",
+    "new": "playButtonDrawable",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 91,
+    "old": "A",
+    "new": "contentInsets",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 92,
+    "old": "L",
+    "new": "previousDisplayedUri",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 93,
+    "old": "P",
+    "new": "pictureGestures",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 94,
+    "old": "R",
+    "new": "slideshowAnimationMillis",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 95,
+    "old": "ab",
+    "new": "slideshowInterpolator",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 96,
+    "old": "ac",
+    "new": "slideshowAnimationListener",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 97,
+    "old": "ad",
+    "new": "albumRefreshTask",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 100,
+    "old": "H",
+    "new": "prepareShuffledPages",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 115,
+    "old": "I",
+    "new": "commitSlideshowFrame",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 164,
+    "old": "J",
+    "new": "isSlideshowRunning",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 168,
+    "old": "K",
+    "new": "stopSlideshowIfRunning",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 174,
+    "old": "L",
+    "new": "toggleSlideshow",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 221,
+    "old": "a",
+    "new": "requestPreview",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 258,
+    "old": "a",
+    "new": "setPlayButtonVisible",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 274,
+    "old": "b",
+    "new": "createSlideshowAnimation",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 284,
+    "old": "b",
+    "new": "receiveSlideshowFrame",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 309,
+    "old": "b",
+    "new": "requestNextSlideshowFrame",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 366,
+    "old": "d",
+    "new": "retainOutgoingFrame",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 445,
+    "old": "q",
+    "new": "removeCurrentRecordAndNavigate",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 500,
+    "old": "quickpicReaderClearSlide",
+    "new": "releaseReaderSlide",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 509,
+    "old": "r",
+    "new": "cancelDecodeRequests",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 530,
+    "old": "s",
+    "new": "schedulePictureLoads",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 541,
+    "old": "t",
+    "new": "ensureDisplayPreview",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 559,
+    "old": "u",
+    "new": "prefetchNeighbor",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 583,
+    "old": "v",
+    "new": "needsQualityUpgrade",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 587,
+    "old": "w",
+    "new": "requestQualityUpgrade",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 597,
+    "old": "x",
+    "new": "updateDetailsText",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 605,
+    "old": "y",
+    "new": "synchronizeAlbumCursor",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 624,
+    "old": "z",
+    "new": "animateSlideshowTransition",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 654,
+    "old": "a",
+    "new": "adjacentPageIndex",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 668,
+    "old": "a",
+    "new": "animateControllerTransition",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 691,
+    "old": "a",
+    "new": "onResume",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 763,
+    "old": "a",
+    "new": "onContentBoundsChanged",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 775,
+    "old": "a",
+    "new": "onActivityResult",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 786,
+    "old": "a",
+    "new": "onCreate",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 838,
+    "old": "a",
+    "new": "receiveDecodedPicture",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 860,
+    "old": "a",
+    "new": "displayDecodedPicture",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 905,
+    "old": "a",
+    "new": "onMenuOpened",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 911,
+    "old": "a",
+    "new": "onKeyEvent",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 918,
+    "old": "a",
+    "new": "onCreateOptionsMenu",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 940,
+    "old": "a",
+    "new": "onOptionsItemSelected",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1074,
+    "old": "a",
+    "new": "onTouchEvent",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1092,
+    "old": "b",
+    "new": "onPause",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1113,
+    "old": "b",
+    "new": "rotatePicture",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1132,
+    "old": "b",
+    "new": "onSaveInstanceState",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1143,
+    "old": "b",
+    "new": "onPrepareOptionsMenu",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1152,
+    "old": "c",
+    "new": "logTag",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1172,
+    "old": "e",
+    "new": "onOptionsMenuClosed",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1180,
+    "old": "g",
+    "new": "onDestroy",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1219,
+    "old": "j",
+    "new": "selectedUris",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1223,
+    "old": "l",
+    "new": "hasFileTimestampChanged",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1255,
+    "old": "m",
+    "new": "isFileUri",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1259,
+    "old": "n",
+    "new": "currentMimeType",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1264,
+    "old": "o",
+    "new": "deleteCurrentPicture",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1297,
+    "old": "p",
+    "new": "renameCurrentPicture",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 221,
+    "old": "uri",
+    "new": "requestedUri",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 221,
+    "old": "c",
+    "new": "requestedMediaKind",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 221,
+    "old": "z",
+    "new": "primaryRequest",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 258,
+    "old": "z",
+    "new": "visible",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 274,
+    "old": "i",
+    "new": "animationType",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 274,
+    "old": "z",
+    "new": "entering",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 284,
+    "old": "jVar",
+    "new": "decodedSlide",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 309,
+    "old": "z",
+    "new": "advance",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 366,
+    "old": "z",
+    "new": "retain",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 654,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 654,
+    "old": "z",
+    "new": "forward",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 668,
+    "old": "z",
+    "new": "entering",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 668,
+    "old": "rectF",
+    "new": "anchorBounds",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 763,
+    "old": "i",
+    "new": "left",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 763,
+    "old": "i2",
+    "new": "top",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 763,
+    "old": "i3",
+    "new": "right",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 763,
+    "old": "i4",
+    "new": "bottom",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 775,
+    "old": "i",
+    "new": "requestCode",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 775,
+    "old": "i2",
+    "new": "resultCode",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 775,
+    "old": "intent",
+    "new": "resultIntent",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 786,
+    "old": "bundle",
+    "new": "savedState",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 838,
+    "old": "jVar",
+    "new": "decodedPicture",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 860,
+    "old": "jVar",
+    "new": "decodedPicture",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 860,
+    "old": "z",
+    "new": "resetTransform",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 905,
+    "old": "i",
+    "new": "featureId",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 911,
+    "old": "z",
+    "new": "keyDown",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1113,
+    "old": "i",
+    "new": "rotationDegrees",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1132,
+    "old": "bundle",
+    "new": "outState",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1302,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1307,
+    "old": "obj",
+    "new": "prefetchEntry",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1323,
+    "old": "obj",
+    "new": "decodedFrame",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1323,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1358,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1373,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1402,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1407,
+    "old": "obj",
+    "new": "decodedFrame",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1411,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1416,
+    "old": "obj",
+    "new": "prefetchEntry",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1416,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 102,
+    "old": "iJ",
+    "new": "pageCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 104,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 117,
+    "old": "i",
+    "new": "targetIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 122,
+    "old": "jVar",
+    "new": "decodedSlide",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 148,
+    "old": "jVarA",
+    "new": "cachedSlide",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 194,
+    "old": "zJ",
+    "new": "slideshowRunning",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 222,
+    "old": "aoVar",
+    "new": "pictureLoader",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 223,
+    "old": "jVarA",
+    "new": "cachedPreview",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 259,
+    "old": "i",
+    "new": "visibility",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 263,
+    "old": "animationC",
+    "new": "visibilityAnimation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 275,
+    "old": "animationA",
+    "new": "animation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 298,
+    "old": "z",
+    "new": "firstSlide",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 299,
+    "old": "jCurrentTimeMillis",
+    "new": "nowMillis",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 303,
+    "old": "jDelay",
+    "new": "remainingDelayMillis",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 325,
+    "old": "uriD",
+    "new": "targetUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 326,
+    "old": "cF",
+    "new": "targetMediaKind",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 336,
+    "old": "asVarA",
+    "new": "slideshowRequest",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 369,
+    "old": "jVarA",
+    "new": "capturedFrame",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 381,
+    "old": "bitmapDrawable",
+    "new": "frameDrawable",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 446,
+    "old": "eVar",
+    "new": "currentAlbum",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 447,
+    "old": "iJ",
+    "new": "pageCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 448,
+    "old": "iQuickpicCursor",
+    "new": "currentIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 454,
+    "old": "iJ2",
+    "new": "remainingPageCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 459,
+    "old": "iMin",
+    "new": "successorIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 470,
+    "old": "iJ3",
+    "new": "legacyPageCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 471,
+    "old": "iQuickpicCursor2",
+    "new": "legacyCurrentIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 480,
+    "old": "j",
+    "new": "animationMillis",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 481,
+    "old": "animationA",
+    "new": "outgoingAnimation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 490,
+    "old": "animationA2",
+    "new": "incomingAnimation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 501,
+    "old": "jVar",
+    "new": "retainedSlide",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 547,
+    "old": "aoVar",
+    "new": "pictureLoader",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 548,
+    "old": "jVarA",
+    "new": "cachedPreview",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 560,
+    "old": "iA",
+    "new": "neighborIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 564,
+    "old": "iQuickpicCursor",
+    "new": "currentIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 565,
+    "old": "z",
+    "new": "forward",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 569,
+    "old": "uriD",
+    "new": "neighborUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 574,
+    "old": "aoVar",
+    "new": "pictureLoader",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 608,
+    "old": "cA",
+    "new": "detectedMediaKind",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 625,
+    "old": "iIntValue",
+    "new": "animationType",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 633,
+    "old": "i",
+    "new": "animationTypeIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 638,
+    "old": "i2",
+    "new": "transitionCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 640,
+    "old": "i3",
+    "new": "shuffleIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 646,
+    "old": "animationB",
+    "new": "incomingAnimation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 648,
+    "old": "animationB2",
+    "new": "outgoingAnimation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 655,
+    "old": "iJ",
+    "new": "pageCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 657,
+    "old": "i2",
+    "new": "previousIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 660,
+    "old": "i3",
+    "new": "nextIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 669,
+    "old": "animationA",
+    "new": "transitionAnimation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 674,
+    "old": "animationC",
+    "new": "controlsAnimation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 693,
+    "old": "ahVar",
+    "new": "thumbnailLoader",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 702,
+    "old": "i",
+    "new": "controlsMask",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 706,
+    "old": "z2",
+    "new": "showZoomControls",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 822,
+    "old": "f",
+    "new": "displayDensity",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 946,
+    "old": "viewC",
+    "new": "actionView",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 947,
+    "old": "strN",
+    "new": "mimeType",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1038,
+    "old": "bundle",
+    "new": "editExtras",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1115,
+    "old": "iA",
+    "new": "updatedOrientation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1118,
+    "old": "dVarE",
+    "new": "record",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1144,
+    "old": "z",
+    "new": "imageActionsEnabled",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1159,
+    "old": "asVar",
+    "new": "prefetchRequest",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1194,
+    "old": "jVar",
+    "new": "decodedPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1228,
+    "old": "iFuGetFileTime",
+    "new": "fileTimestamp",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1248,
+    "old": "asVar",
+    "new": "prefetchRequest",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1324,
+    "old": "eVar",
+    "new": "currentAlbum",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1330,
+    "old": "jVar",
+    "new": "neighborPreview",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1345,
+    "old": "eVar",
+    "new": "currentAlbum",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1359,
+    "old": "eVar",
+    "new": "currentAlbum",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1365,
+    "old": "eVar",
+    "new": "currentAlbum",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1374,
+    "old": "eVar",
+    "new": "currentAlbum",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1375,
+    "old": "uriD",
+    "new": "targetUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1376,
+    "old": "cF",
+    "new": "targetMediaKind",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dp.java",
+    "line": 1403,
+    "old": "eVar",
+    "new": "currentAlbum",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dq.java",
+    "line": 7,
+    "old": "dq",
+    "new": "ViewerFocusListener",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dq.java",
+    "line": 8,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dq.java",
+    "line": 10,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dr.java",
+    "line": 8,
+    "old": "dr",
+    "new": "SlideshowAnimationListener",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dr.java",
+    "line": 9,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dr.java",
+    "line": 12,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ds.java",
+    "line": 4,
+    "old": "ds",
+    "new": "SlideshowFrameCommitTask",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ds.java",
+    "line": 5,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ds.java",
+    "line": 7,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dt.java",
+    "line": 4,
+    "old": "dt",
+    "new": "ViewerAlbumRefreshTask",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dt.java",
+    "line": 5,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dt.java",
+    "line": 7,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/du.java",
+    "line": 8,
+    "old": "du",
+    "new": "ViewerAlbumReadyTask",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/du.java",
+    "line": 10,
+    "old": "b",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/du.java",
+    "line": 12,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dv.java",
+    "line": 7,
+    "old": "dv",
+    "new": "ViewerExitAnimationListener",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dv.java",
+    "line": 8,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dv.java",
+    "line": 10,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dw.java",
+    "line": 6,
+    "old": "dw",
+    "new": "ViewerGpsCoordinatesCallback",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dw.java",
+    "line": 8,
+    "old": "b",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dw.java",
+    "line": 10,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dx.java",
+    "line": 4,
+    "old": "dx",
+    "new": "ViewerDeleteConfirmedTask",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dx.java",
+    "line": 5,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dx.java",
+    "line": 7,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dy.java",
+    "line": 7,
+    "old": "dy",
+    "new": "ViewerMoveCopyCallback",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dy.java",
+    "line": 8,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dy.java",
+    "line": 10,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dz.java",
+    "line": 7,
+    "old": "dz",
+    "new": "ViewerDeleteAnimationListener",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dz.java",
+    "line": 8,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dz.java",
+    "line": 10,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ea.java",
+    "line": 6,
+    "old": "ea",
+    "new": "ViewerRenameCallback",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ea.java",
+    "line": 7,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ea.java",
+    "line": 9,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 10,
+    "old": "eb",
+    "new": "ViewerPictureGestures",
+    "kind": "CLASS",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 11,
+    "old": "a",
+    "new": "viewer",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 13,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dq.java",
+    "line": 15,
+    "old": "z",
+    "new": "hasFocus",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dr.java",
+    "line": 10,
+    "old": "b",
+    "new": "previousThreadPriority",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/du.java",
+    "line": 9,
+    "old": "a",
+    "new": "startSlideshow",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/du.java",
+    "line": 12,
+    "old": "z",
+    "new": "startSlideshow",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/du.java",
+    "line": 26,
+    "old": "cA",
+    "new": "mediaKind",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/du.java",
+    "line": 27,
+    "old": "eVarA",
+    "new": "album",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dw.java",
+    "line": 7,
+    "old": "a",
+    "new": "record",
+    "kind": "FIELD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dw.java",
+    "line": 16,
+    "old": "a",
+    "new": "onCoordinatesResolved",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dw.java",
+    "line": 10,
+    "old": "dVar",
+    "new": "record",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dw.java",
+    "line": 16,
+    "old": "j",
+    "new": "latitudeMicrounits",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dw.java",
+    "line": 16,
+    "old": "j2",
+    "new": "longitudeMicrounits",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dy.java",
+    "line": 15,
+    "old": "a",
+    "new": "onOperationStarted",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dy.java",
+    "line": 23,
+    "old": "a",
+    "new": "onOperationCompleted",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dy.java",
+    "line": 15,
+    "old": "z",
+    "new": "copyOperation",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dy.java",
+    "line": 23,
+    "old": "z",
+    "new": "copyOperation",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/dy.java",
+    "line": 23,
+    "old": "hashSet",
+    "new": "completedRecords",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ea.java",
+    "line": 14,
+    "old": "a",
+    "new": "onRenameCompleted",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ea.java",
+    "line": 14,
+    "old": "str",
+    "new": "oldPath",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ea.java",
+    "line": 14,
+    "old": "str2",
+    "new": "newPath",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/ea.java",
+    "line": 14,
+    "old": "i",
+    "new": "renamedIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 17,
+    "old": "c",
+    "new": "zoomAt",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 22,
+    "old": "a",
+    "new": "loadDragPreview",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 48,
+    "old": "a",
+    "new": "onSingleTap",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 59,
+    "old": "a",
+    "new": "onScaleChanged",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 73,
+    "old": "a",
+    "new": "canDrag",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 87,
+    "old": "b",
+    "new": "onDoubleTap",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 96,
+    "old": "b",
+    "new": "turnPage",
+    "kind": "METHOD",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 17,
+    "old": "f",
+    "new": "focusX",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 17,
+    "old": "f2",
+    "new": "focusY",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 22,
+    "old": "i",
+    "new": "direction",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 22,
+    "old": "z",
+    "new": "requestDecode",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 48,
+    "old": "f",
+    "new": "tapX",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 48,
+    "old": "f2",
+    "new": "tapY",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 59,
+    "old": "f",
+    "new": "scale",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 59,
+    "old": "z",
+    "new": "userInitiated",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 87,
+    "old": "f",
+    "new": "tapX",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 87,
+    "old": "f2",
+    "new": "tapY",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 96,
+    "old": "i",
+    "new": "direction",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 120,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 120,
+    "old": "z",
+    "new": "forward",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 147,
+    "old": "i",
+    "new": "pageIndex",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 147,
+    "old": "z",
+    "new": "forward",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 147,
+    "old": "z2",
+    "new": "requestDecode",
+    "kind": "PARAMETER",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 23,
+    "old": "objPreview",
+    "new": "readerPreview",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 31,
+    "old": "iA",
+    "new": "neighborIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 32,
+    "old": "uriD",
+    "new": "neighborUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 82,
+    "old": "iA",
+    "new": "neighborIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 104,
+    "old": "jVarA",
+    "new": "decodedPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 121,
+    "old": "dpVar",
+    "new": "viewer",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 126,
+    "old": "jVarA",
+    "new": "decodedPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  },
+  {
+    "file": "com/alensw/ui/c/eb.java",
+    "line": 149,
+    "old": "uriD",
+    "new": "targetUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Reviewed declaration and its uses in the viewer family."
+  }
+]

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:state_checked="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <size android:height="20.0dip" android:width="20.0dip" />
+                    <corners android:radius="10.0dip" />
+                    <solid android:color="#ffeeeeee" />
+                    <stroke android:width="1.0dip" android:color="#ff999999" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/quickpic_switch_tick_disabled" />
+        </layer-list>
+    </item>
+    <item android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <size android:height="20.0dip" android:width="20.0dip" />
+            <corners android:radius="10.0dip" />
+            <solid android:color="#ffeeeeee" />
+            <stroke android:width="1.0dip" android:color="#ff999999" />
+        </shape>
+    </item>
+    <item android:state_checked="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <size android:height="20.0dip" android:width="20.0dip" />
+                    <corners android:radius="10.0dip" />
+                    <solid android:color="#ffffffff" />
+                    <stroke android:width="1.0dip" android:color="#ff405e7b" />
+                </shape>
+            </item>
+            <item android:drawable="@drawable/quickpic_switch_tick" />
+        </layer-list>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <size android:height="20.0dip" android:width="20.0dip" />
+            <corners android:radius="10.0dip" />
+            <solid android:color="#ffffffff" />
+            <stroke android:width="1.0dip" android:color="#ff62676e" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,14 @@
+[package]
+name="quickpic_cache"
+version="0.1.0"
+edition="2024"
+publish=false
+[features]
+default=["verification"]
+verification=["dep:serde_json"]
+[dependencies]
+serde_json={version="=1.0.154",optional=true}
+[[bin]]
+name="cache-replay"
+path="src/bin/replay.rs"
+required-features=["verification"]

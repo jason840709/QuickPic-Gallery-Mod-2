@@ -1,0 +1,380 @@
+[
+  {
+    "file": "com/alensw/ui/c/PictureViewerController.java",
+    "line": 48,
+    "old_line": "/** Local picture controller. Owns the displayed frame and chrome. The indexed-reader bridge handles eligible turns; the legacy loader still handles fallback and failures. */",
+    "new_line": "/** Owns the displayed frame, gestures and controls for local albums and URI viewing; reader bridges select eligible loads while Android retains Bitmap handling and fallback playback. */",
+    "reason": "Document the existing ownership and Android/Rust boundary for PictureViewerController."
+  },
+  {
+    "file": "com/alensw/ui/c/PictureViewerController.java",
+    "line": 114,
+    "old_line": "    /** Commit a decoded slideshow frame, retaining its reference through display. */",
+    "new_line": "    /** Commits a ready reader slide or cached preview after validating the target index, then releases the frame reference acquired for display. */",
+    "reason": "Explain the current data flow and lifetime contract of PictureViewerController.commitSlideshowFrame, without changing code tokens or line numbers."
+  },
+  {
+    "file": "com/alensw/ui/c/PictureViewerController.java",
+    "line": 448,
+    "old_line": "    /** Cancel the upgrade, primary and neighboring decode slots. */",
+    "new_line": "    /** Cancels the upgrade, primary and neighbor requests without interrupting workers, clears their slots and removes deferred load messages. */",
+    "reason": "Explain the current data flow and lifetime contract of PictureViewerController.cancelDecodeRequests, without changing code tokens or line numbers."
+  },
+  {
+    "file": "com/alensw/ui/c/PictureViewerController.java",
+    "line": 797,
+    "old_line": "    /** Display a decoded frame, updating the controls after reader interception. */",
+    "new_line": "    /** Offers the frame to ReaderMode before updating PictureView, current-URI metadata, controls and available actions. */",
+    "reason": "Explain the current data flow and lifetime contract of PictureViewerController.displayDecodedPicture, without changing code tokens or line numbers."
+  },
+  {
+    "file": "com/alensw/ui/c/ThumbnailGridController.java",
+    "line": 35,
+    "old_line": "/** Thumbnail grid controller. Keeps selection, scroll restoration and navigation in Java. It hands viewport and decode work to the thumbnail pipeline without replacing the grid view. */",
+    "new_line": "/** Binds album records to ImageGridView and owns selection, scroll restoration and navigation; thumbnail callbacks connect existing decode work while Android retains drawing and input. */",
+    "reason": "Document the existing ownership and Android/Rust boundary for ThumbnailGridController."
+  },
+  {
+    "file": "com/alensw/ui/c/ThumbnailGridController.java",
+    "line": 200,
+    "old_line": "",
+    "new_line": "    /** Saves the scroll position, removes deferred grid callbacks and clears pending thumbnail work; then clears the cache or preserves its visible entries. */",
+    "reason": "Explain the current data flow and lifetime contract of ThumbnailGridController.releaseGridResources, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/ui/c/ThumbnailGridController.java",
+    "line": 664,
+    "old_line": "",
+    "new_line": "    /** Restores scroll immediately for a populated unchanged album; otherwise clears selection and stale thumbnails before loading the album and running the restore callback. */",
+    "reason": "Explain the current data flow and lifetime contract of ThumbnailGridController.reloadAlbum, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/ui/c/ThumbnailGridController.java",
+    "line": 744,
+    "old_line": "",
+    "new_line": "    /** Promotes cached records in the visible range, then trims the thumbnail cache to that range size for reuse after navigation. */",
+    "reason": "Explain the current data flow and lifetime contract of ThumbnailGridController.retainVisibleThumbnails, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumListController.java",
+    "line": 3,
+    "old_line": "/** Album-list controller. Owns adapter, selection and refresh callbacks. Album order and folder data are supplied by the scanning/model layer. */",
+    "new_line": "/** Binds CommonFolder results to the album grid and owns selection, content observation and load callbacks; folder loading and thumbnail references stay at the existing Java boundaries. */",
+    "reason": "Document the existing ownership and Android/Rust boundary for AlbumListController."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumListController.java",
+    "line": 275,
+    "old_line": "",
+    "new_line": "    /** Saves folder scroll state, removes deferred grid callbacks and clears pending thumbnail work; keeps visible cached entries unless cache clearing was requested. */",
+    "reason": "Explain the current data flow and lifetime contract of AlbumListController.releaseGridResources, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumListController.java",
+    "line": 746,
+    "old_line": "",
+    "new_line": "    /** Restores saved scroll state when available and starts at most one folder-load future; the existing handler callback applies its results to the grid. */",
+    "reason": "Explain the current data flow and lifetime contract of AlbumListController.reloadFolder, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumListController.java",
+    "line": 835,
+    "old_line": "",
+    "new_line": "    /** Promotes visible folder entries in the thumbnail cache and trims older entries to the visible range size. */",
+    "reason": "Explain the current data flow and lifetime contract of AlbumListController.retainVisibleThumbnails, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/PictureLoader.java",
+    "line": 3,
+    "old_line": "/** Picture task scheduler. Keeps worker callbacks and bitmap lifetime in Java, with Rust used for queue decisions. */",
+    "new_line": "/** Owns decode requests, preview and metadata caches, and retained pictures; RustImageScheduler selects queued work while Android Bitmap ownership and Handler delivery remain in Java. */",
+    "reason": "Document the existing ownership and Android/Rust boundary for PictureLoader."
+  },
+  {
+    "file": "com/alensw/a/PictureLoader.java",
+    "line": 216,
+    "old_line": "",
+    "new_line": "    /** Wraps source, request kind and result handler in a decode task and future, then submits through the existing Rust scheduler or Java fallback pool. */",
+    "reason": "Explain the current data flow and lifetime contract of PictureLoader.requestPicture, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/PictureLoader.java",
+    "line": 227,
+    "old_line": "",
+    "new_line": "    /** Returns a retained cached picture, or null on a miss; the caller must release a non-null result after use. */",
+    "reason": "Explain the current data flow and lifetime contract of PictureLoader.acquireCachedPicture, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/PictureLoader.java",
+    "line": 276,
+    "old_line": "",
+    "new_line": "    /** Retains the incoming picture before releasing the previous slot; takeRetainedPicture transfers this slot reference to its caller. */",
+    "reason": "Explain the current data flow and lifetime contract of PictureLoader.retainPicture, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/PictureDecodeTask.java",
+    "line": 3,
+    "old_line": "/** Image decode task state. Coordinates source, priority, cancellation and release around Android bitmap APIs. */",
+    "new_line": "/** Holds source, request kind and Handler identity with reference-counted decode state; publishes retained frames and coordinates Android cancellation, metadata previews and source cleanup. */",
+    "reason": "Document the existing ownership and Android/Rust boundary for PictureDecodeTask."
+  },
+  {
+    "file": "com/alensw/a/PictureDecodeTask.java",
+    "line": 302,
+    "old_line": "",
+    "new_line": "    /** Cancels an active remote source when needed and requests cancellation on the current decode options under the task monitor. */",
+    "reason": "Explain the current data flow and lifetime contract of PictureDecodeTask.onTaskCancelled, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/PictureDecodeTask.java",
+    "line": 337,
+    "old_line": "",
+    "new_line": "    /** Drops one task reference; at zero, releases the metadata preview if decoding completed successfully. */",
+    "reason": "Explain the current data flow and lifetime contract of PictureDecodeTask.releaseTask, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/PictureDecodeTask.java",
+    "line": 356,
+    "old_line": "",
+    "new_line": "    /** Coalesces active preview work and selects preview or full decoding after metadata preparation; normal completion releases source, EXIF, options and task references. */",
+    "reason": "Explain the current data flow and lifetime contract of PictureDecodeTask.decode, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/ThumbnailDiskCache.java",
+    "line": 3,
+    "old_line": "/** Thumbnail database and disk cache adapter. Owns SQLite lifecycle and cache rebuilds, not the native RAM budget. */",
+    "new_line": "/** Stores encoded thumbnails and modification times in SQLite, with pending mutations consumed by its writer; Android owns image decoding and database lifetime. */",
+    "reason": "Document the existing ownership and Android/Rust boundary for ThumbnailDiskCache."
+  },
+  {
+    "file": "com/alensw/a/ThumbnailDiskCache.java",
+    "line": 229,
+    "old_line": "",
+    "new_line": "    /** Checks pending operations before SQLite, validates cached modification time and returns null for a miss, stale entry or cancelled decode. */",
+    "reason": "Explain the current data flow and lifetime contract of ThumbnailDiskCache.acquireThumbnail, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/ThumbnailDiskCache.java",
+    "line": 263,
+    "old_line": "",
+    "new_line": "    /** Encodes the existing thumbnail as JPEG at quality 75 and queues its bytes and modification time for the database writer. */",
+    "reason": "Explain the current data flow and lifetime contract of ThumbnailDiskCache.enqueueThumbnail, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/ThumbnailDiskCache.java",
+    "line": 285,
+    "old_line": "",
+    "new_line": "    /** Requests writer shutdown only when the pending-operation queue is empty, then detaches that writer from the cache. */",
+    "reason": "Explain the current data flow and lifetime contract of ThumbnailDiskCache.stopWriterWhenIdle, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/FolderScanRequest.java",
+    "line": 3,
+    "old_line": "/** Scan coordinator. Applies warm seeds, merges scan batches and handles cancellation in Java; native code owns selected listing and date rules. */",
+    "new_line": "/** Carries scan inputs and cancellation through warm-cache and root traversal; Java merges folder results while existing Rust bridges assist priority, listing and cache work. */",
+    "reason": "Document the existing ownership and Android/Rust boundary for FolderScanRequest."
+  },
+  {
+    "file": "com/alensw/a/FolderScanRequest.java",
+    "line": 23,
+    "old_line": "",
+    "new_line": "    /** Traverses eligible folders in small batches until exhausted or cancelled, and always returns the borrowed pending-folder stack to RustScanPriority. */",
+    "reason": "Explain the current data flow and lifetime contract of FolderScanRequest.scanSubtree, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/FolderScanRequest.java",
+    "line": 86,
+    "old_line": "",
+    "new_line": "    /** Orders non-traversal batches and invokes per-folder tasks to collect their scan counts; skips execution when cancellation is already set. */",
+    "reason": "Explain the current data flow and lifetime contract of FolderScanRequest.scanBatch, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/FolderScanRequest.java",
+    "line": 260,
+    "old_line": "",
+    "new_line": "     /** Builds inclusion and exclusion state, merges warm-cache and root scans, and leaves result delivery to FolderScanWorker. */",
+    "reason": "Explain the current data flow and lifetime contract of FolderScanRequest.scanRoots, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/FolderScanWorker.java",
+    "line": 3,
+    "old_line": "/** Worker that dispatches folder scan and cache invalidation requests. */",
+    "new_line": "/** Dispatches folder-scan and cache-invalidation requests with shared preference state and Handler notifications; cancellation marks both the request and its active scanner. */",
+    "reason": "Document the existing ownership and Android/Rust boundary for FolderScanWorker."
+  },
+  {
+    "file": "com/alensw/a/FolderScanWorker.java",
+    "line": 40,
+    "old_line": "",
+    "new_line": "    /** Captures payload, result handler and the hidden-album setting, and prepares scanner state for scan requests rather than cache invalidation. */",
+    "reason": "Explain the current data flow and lifetime contract of FolderScanWorker.createRequest, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/FolderScanWorker.java",
+    "line": 82,
+    "old_line": "",
+    "new_line": "    /** Marks the request cancelled and forwards cancellation to its scanner when present; scan completion reporting remains in processRequest. */",
+    "reason": "Explain the current data flow and lifetime contract of FolderScanWorker.cancelRequest, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/a/FolderScanWorker.java",
+    "line": 91,
+    "old_line": "",
+    "new_line": "    /** Dispatches refresh, scan or cache invalidation, reports scan start and completion, and removes queued result messages after scan cancellation. */",
+    "reason": "Explain the current data flow and lifetime contract of FolderScanWorker.processRequest, without changing code tokens or line numbers. Uses an existing blank line before annotations/declaration; source line numbering stays unchanged."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumBrowseModeMenu.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Builds the album grid/list chooser, removes unsupported display modes and checks the current browse mode. */",
+    "reason": "Document the reviewed role of AlbumBrowseModeMenu on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumShareTargetCallback.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Prepares single-item or multiple-item share intents and launches the selected Android target. */",
+    "reason": "Document the reviewed role of AlbumShareTargetCallback on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumMessageDismissListener.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Hides the album message bar and starts the host dismissal animation when the bar is tapped. */",
+    "reason": "Document the reviewed role of AlbumMessageDismissListener on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumThumbnailCallback.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Retains a decoded thumbnail in the shared cache and requests a grid redraw only while the album controller is resumed. */",
+    "reason": "Document the reviewed role of AlbumThumbnailCallback on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumGridAdapter.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Supplies tile labels, cached thumbnails and selection overlays; converts viewport changes to existing thumbnail requests and routes item actions through the controller. */",
+    "reason": "Document the reviewed role of AlbumGridAdapter on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumNewFolderInput.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Trims a confirmed folder name, removes boundary dots and submits nonempty names to the album controller. */",
+    "reason": "Document the reviewed role of AlbumNewFolderInput on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumCreateFolderTask.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Creates a child directory through the existing document-provider bridge, then reloads a resumed album controller after success. */",
+    "reason": "Document the reviewed role of AlbumCreateFolderTask on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumRefreshRunnable.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Invalidates the folder thumbnail and either defers refresh or reloads immediately according to viewer and controller lifecycle state. */",
+    "reason": "Document the reviewed role of AlbumRefreshRunnable on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumContentObserver.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Coalesces content changes into a delayed folder refresh on the controller's Handler. */",
+    "reason": "Document the reviewed role of AlbumContentObserver on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumLoadCallback.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Merges completed folder results, restores scroll and the previous current item, and updates grid layout and loading state. */",
+    "reason": "Document the reviewed role of AlbumLoadCallback on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumDeleteConfirmation.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Starts deletion of the selected files after user confirmation. */",
+    "reason": "Document the reviewed role of AlbumDeleteConfirmation on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumTransferCallback.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Releases grid resources before a transfer, removes successful moves from the source selection and reloads the folder when the transfer finishes. */",
+    "reason": "Document the reviewed role of AlbumTransferCallback on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumDateEditCallback.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Applies edited timestamps to the file and refreshes the folder model and grid layout when required. */",
+    "reason": "Document the reviewed role of AlbumDateEditCallback on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumDeleteTask.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Deletes selected local or provider-backed entries, invalidates thumbnails for successes and reconciles selection after background work. */",
+    "reason": "Document the reviewed role of AlbumDeleteTask on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumMoveTask.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Moves selected document URIs between folders, invalidates their thumbnails and removes successful moves from the displayed source list. */",
+    "reason": "Document the reviewed role of AlbumMoveTask on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/ui/c/AlbumRotateTask.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Rotates eligible local images, updates media orientation and disk-cache entries, then refreshes the thumbnail model. */",
+    "reason": "Document the reviewed role of AlbumRotateTask on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/a/ReleasingPictureCache.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Releases the retained picture reference when the shared cache evicts or replaces an entry. */",
+    "reason": "Document the reviewed role of ReleasingPictureCache on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/a/PreviewCacheTrimTask.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Closes the preview-cache database through the loader's maintenance queue. */",
+    "reason": "Document the reviewed role of PreviewCacheTrimTask on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/a/PreviewWriteTask.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Encodes cached pictures for preview storage, optionally queues URI thumbnails and handles pending-write completion and cancellation; normal completion releases its acquired picture. */",
+    "reason": "Document the reviewed role of PreviewWriteTask on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/a/PictureRequest.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Wraps a decode task in a Future and returns retained cached or provisional frames while exposing URI and cancellation matching. */",
+    "reason": "Document the reviewed role of PictureRequest on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/a/PreviewWriteState.java",
+    "line": 2,
+    "old_line": "",
+    "new_line": "/** Tracks an active preview write for a URI so decode requests can avoid reading a cache file still being produced. */",
+    "reason": "Document the reviewed role of PreviewWriteState on the existing blank line before its class; no Java tokens or line count change."
+  },
+  {
+    "file": "com/alensw/a/ReleasingPictureCache.java",
+    "line": 10,
+    "old_line": "",
+    "new_line": "    /** Stable eviction callback consumed by the shared native cache owner protocol; keep name/descriptor. */",
+    "reason": "The opaque cache-owner callback is shared across JNI cache paths outside this rename family; its Java name and descriptor remain a cross-module protocol contract, not a required_export."
+  }
+]

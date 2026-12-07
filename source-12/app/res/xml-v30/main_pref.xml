@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceScreen android:icon="@drawable/ic_interface" android:title="@string/interface_" android:summary="@string/interf_desc">
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/appearance_category">
+            <Preference android:icon="@drawable/ic_theme" android:title="@string/theme" android:key="main_theme" android:summary="@string/system_theme" />
+            <Preference android:icon="@drawable/ic_trans_backgroud" android:title="@string/translucid_img" android:summary="@string/translucid_img_desc">
+                <intent android:targetPackage="io.quickpic.eink" android:action="android.intent.action.VIEW" android:targetClass="io.github.jason840709.quickpic.WallpaperActivity" />
+            </Preference>
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_divider" />
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/behavior_category">
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/hide_status_bar" android:key="hide_status_bar" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:icon="@drawable/ic_albums" android:title="@string/local_albums" android:summary="@string/album_desc">
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/folders">
+            <SwitchPreference android:icon="@drawable/ic_external_files" android:title="@string/external_files" android:key="external_files" android:summary="@string/external_files_summary" android:defaultValue="true" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <Preference android:icon="@drawable/ic_preference_warning" android:selectable="false" android:summary="@string/external_files_warning" />
+            <Preference android:layout="@layout/pref_divider" />
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/scan_category">
+            <Preference android:icon="@drawable/ic_in_folder" android:title="@string/included_folders" android:key="included_folders" android:summary="@string/included_folders_summary" />
+            <Preference android:icon="@drawable/ic_ex_folder" android:title="@string/excluded_folders" android:key="excluded_folders" android:summary="@string/excluded_folders_summary" />
+            <SwitchPreference android:icon="@drawable/ic_video_album" android:title="@string/include_video" android:key="include_video" android:defaultValue="true" android:summaryOn="@string/hidden_video_enable" android:summaryOff="@string/hidden_video_disable" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <Preference android:icon="@drawable/ic_preference_warning" android:selectable="false" android:summary="@string/android_11_warning" />
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_divider" />
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/order_category">
+            <Preference android:icon="@drawable/ic_default_sort" android:title="@string/sort_default_mode" android:key="default_sort" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/sort_numerical" android:key="sort_logical" android:summary="@string/sort_numerical_summary" android:defaultValue="true" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_divider" />
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/navigation_category">
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/horizontal_scroll" android:key="horizontal_scroll" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/crop_thumbnail" android:key="crop_thumbnail" android:defaultValue="true" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:icon="@drawable/ic_view" android:title="@string/view" android:summary="@string/visu_desc">
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/behavior_category">
+            <SwitchPreference android:icon="@drawable/ic_open_last_album" android:title="@string/open_last_album" android:key="open_last_folder" android:summary="@string/open_last_album_summary" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <com.alensw.ui.view.ModernListPreference android:icon="@drawable/ic_rotation_screen" android:entries="@array/screen_orientation" android:title="@string/screen_orientation" android:key="screen_orientation" android:defaultValue="-1" android:dialogTitle="@string/screen_orientation" android:entryValues="@array/screen_orientation_values" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/max_brightness" android:key="auto_max_brightness" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/auto_hide_navbar" android:key="auto_hide_navigate_bar" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/quickpic_page_number_title" android:key="show_page_number" android:summary="@string/quickpic_page_number_summary" android:defaultValue="false" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_divider" />
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/controls_category">
+            <com.alensw.jni.TapPagePreference android:icon="@drawable/ic_tap_zoom" android:key="tap_page_layout" />
+            <SwitchPreference android:icon="@drawable/ic_tap_zoom" android:title="@string/single_tap_zoom" android:key="single_tap_zoom" android:summary="@string/single_tap_zoom_summary" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <com.alensw.ui.view.MultiListPreference android:icon="@drawable/ic_invisible" android:entries="@array/show_controls" android:title="@string/show_controls" android:key="show_controls" android:defaultValue="1" android:dialogTitle="@string/show_controls" />
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_divider" />
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/image_category">
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/reader_mode_title" android:key="reader_mode" android:summary="@string/reader_mode_summary" android:defaultValue="false" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <com.alensw.jni.EinkPreference android:icon="@drawable/ic_invisible" android:key="eink_render_mode" />
+            <SwitchPreference android:icon="@drawable/ic_pattern" android:title="@string/bkgnd_pattern" android:key="bkgnd_pattern" android:summary="@string/bkgnd_pattern_summary" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/auto_black_background" android:key="auto_black_bkgnd" android:defaultValue="false" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/force_true_color" android:key="force_true_color" android:summary="@string/force_true_color_summary" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_divider" android:key="screensaver_separator" />
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/quickpic_screensaver_category" android:key="screensaver_category">
+            <com.alensw.jni.ScreensaverPreference android:icon="@drawable/ic_view" android:title="設定屏保圖尺寸" android:key="screensaver_size" />
+            <com.alensw.jni.ScreensaverOptions android:icon="@drawable/ic_view" android:title="顯示屏保選項" android:key="screensaver_options" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:icon="@drawable/ic_security" android:title="@string/security" android:summary="@string/sec_desc">
+        <SwitchPreference android:icon="@drawable/ic_pass_hidden" android:title="@string/quickpic_startup_hidden_title" android:key="startup_show_hidden" android:summary="@string/quickpic_startup_hidden_summary" android:defaultValue="true" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        <Preference android:layout="@layout/pref_divider" />
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/auth_category">
+            <SwitchPreference android:icon="@drawable/ic_password" android:title="@string/password_protect" android:key="password_protect" android:summaryOff="@string/disable_option" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_divider" />
+        <SwitchPreference android:icon="@drawable/ic_pass_hidden" android:title="@string/protect_hidden" android:key="protect_hidden" android:dependency="password_protect" android:defaultValue="true" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        <SwitchPreference android:icon="@drawable/ic_pass_delete" android:title="@string/delete" android:key="protect_delete" android:dependency="password_protect" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        <Preference android:layout="@layout/pref_divider" />
+        <Preference android:icon="@drawable/ic_preference_warning" android:selectable="false" android:summary="@string/pass_reset" />
+    </PreferenceScreen>
+    <PreferenceScreen android:icon="@drawable/ic_slideshow" android:title="@string/slideshow" android:summary="@string/slide_desc">
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/anim_category">
+            <com.alensw.ui.view.ModernListPreference android:icon="@drawable/ic_animation" android:entries="@array/slideshow_animations" android:title="@string/animation" android:key="slideshow_animation" android:defaultValue="6" android:dialogTitle="@string/animation" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/pan_and_zoom" android:key="pan_and_zoom" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_divider" />
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/tran_category">
+            <com.alensw.ui.view.ModernListPreference android:icon="@drawable/ic_slide_interval" android:title="@string/slideshow_interval" android:key="slideshow_interval" android:defaultValue="3" android:dialogTitle="@string/slideshow_interval" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/slideshow_shuffle" android:key="slideshow_shuffle" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:icon="@drawable/ic_cache" android:title="@string/cache" android:summary="@string/cache_desc">
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/load_category">
+            <SwitchPreference android:icon="@drawable/ic_cache_full" android:title="@string/cache_previews" android:key="cache_to_media_store" android:summary="@string/cache_previews_summary" android:defaultValue="true" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+            <SwitchPreference android:icon="@drawable/ic_invisible" android:title="@string/delay_load" android:key="delay_load" android:summary="@string/delay_load_summary" android:switchTextOn="@string/quickpic_switch_on" android:switchTextOff="@string/quickpic_switch_off" />
+        </PreferenceCategory>
+        <PreferenceCategory android:layout="@layout/pref_divider" />
+        <PreferenceCategory android:layout="@layout/pref_category" android:title="@string/clear_category">
+            <com.alensw.ui.view.MultiListPreference android:icon="@drawable/ic_task_cache" android:entries="@array/task_cache" android:title="@string/clear_cache_exit" android:key="task_cache_mod" android:dialogTitle="@string/clear_cache_type" />
+            <com.alensw.ui.view.ConfirmPreference android:icon="@drawable/ic_invisible" android:title="@string/clear_previews" android:key="clear_preview_cache" android:dialogTitle="@string/clear_previews" android:dialogMessage="@string/clear_previews_confirm" />
+            <com.alensw.ui.view.ConfirmPreference android:icon="@drawable/ic_invisible" android:title="@string/clear_thumbnails" android:key="clear_thumb_cache" android:dialogTitle="@string/clear_thumbnails" android:dialogMessage="@string/clear_thumbnails_confirm" />
+        </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:icon="@drawable/ic_about" android:title="@string/about" android:summary="@string/about_desc">
+        <Preference android:layout="@layout/about_version">
+            <intent android:action="android.settings.APPLICATION_DETAILS_SETTINGS" android:data="package:io.quickpic.eink" />
+        </Preference>
+        <Preference android:icon="@drawable/ic_developer_page" android:title="@string/wstxda" android:selectable="false" android:key="jason_developer" android:summary="@string/developer" />
+        <Preference android:icon="@drawable/ic_github" android:title="@string/github" android:key="jason_github" android:summary="https://github.com/jason840709/QuickPic-Gallery-Mod-2">
+            <intent android:action="android.intent.action.VIEW" android:data="@string/github_url" />
+        </Preference>
+        <PreferenceScreen android:icon="@drawable/ic_contributors_page" android:title="@string/contributors" android:key="jason_contributors" android:summary="@string/contributors_desc">
+            <Preference android:icon="@drawable/ic_github" android:title="Contributors" android:key="jason_contributors_document" android:summary="CONTRIBUTORS.md">
+                <intent android:action="android.intent.action.VIEW" android:data="https://github.com/jason840709/QuickPic-Gallery-Mod-2/blob/main/CONTRIBUTORS.md" />
+            </Preference>
+            <Preference android:icon="@drawable/ic_mod_base" android:title="WSTxda" android:key="jason_upstream" android:summary="QuickPic Gallery Mod / upstream releases">
+                <intent android:action="android.intent.action.VIEW" android:data="https://github.com/WSTxda/QP-Gallery-Releases" />
+            </Preference>
+            <Preference android:icon="@drawable/ic_mod_base" android:title="@string/app_name_alt" android:selectable="false" android:key="jason_quickpic_base" android:summary="@string/mod_base" />
+            <Preference android:icon="@drawable/ic_contributors" android:title="@string/caio_name" android:summary="@string/caio_desc" />
+            <Preference android:icon="@drawable/ic_contributors" android:title="@string/pm_name" android:summary="@string/pm_desc" />
+            <Preference android:icon="@drawable/ic_contributors" android:title="@string/oldosfan_name" android:summary="@string/oldosfan_desc" />
+            <Preference android:icon="@drawable/ic_contributors" android:title="@string/vega_name" android:summary="@string/vega_desc" />
+            <Preference android:icon="@drawable/ic_contributors" android:title="@string/thebear_name" android:summary="@string/thebear_desc" />
+            <Preference android:icon="@drawable/ic_translators" android:title="@string/app_translator" android:summary="@string/app_translator_name" />
+        </PreferenceScreen>
+        <Preference android:icon="@drawable/ic_faq" android:title="@string/faq" android:key="jason_faq" android:summary="@string/faq_desc">
+            <intent android:action="android.intent.action.VIEW" android:data="@string/faq_url" />
+        </Preference>
+    </PreferenceScreen>
+    <PreferenceScreen android:icon="@drawable/ic_updates" android:title="@string/eink_features_title" android:key="jason_version_history">
+        <Preference android:layout="@layout/quickpic_version_history" android:selectable="false" android:key="jason_version_history_content" />
+    </PreferenceScreen>
+</PreferenceScreen>

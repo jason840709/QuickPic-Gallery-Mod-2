@@ -1,0 +1,31 @@
+[package]
+name = "quickpic_android"
+version = "12.0.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[features]
+default = []
+clean-app = []
+entry-test-hooks = []
+prototype-reader-hooks = ["dep:quickpic_loader"]
+scan-phase-trace = []
+reader-verification = []
+dates-verification = ["quickpic_dates/verification"]
+
+[dependencies]
+quickpic_eink = { path = "../units/eink" }
+quickpic_loader = { path = "../units/loader", optional = true }
+quickpic_dates = { path = "../units/dates", default-features = false }
+quickpic_date_sort = { path = "../units/date-sort", default-features = false }
+quickpic_scan_priority = { path = "../units/scan-priority", default-features = false }
+jni = "0.21"
+libc = "=0.2.191"
+sha2 = "=0.10.9"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }

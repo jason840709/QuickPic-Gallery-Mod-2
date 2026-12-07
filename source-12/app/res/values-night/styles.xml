@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Translucid" parent="@style/Theme.Base.Translucid">
+        <item name="android:colorAccent">?android:textColorPrimary</item>
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/bar_translucid</item>
+        <item name="colorBackground">@color/theme_material_translucid_dark</item>
+        <item name="colorMask">@color/theme_material_translucid</item>
+    </style>
+    <style name="Theme.Blue" parent="@style/Theme.Dark">
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/bar_material_blue_dark</item>
+        <item name="colorNavigateBar">@color/bar_material_blue_dark</item>
+        <item name="colorStatusBar">@color/bar_material_blue_dark</item>
+    </style>
+    <style name="Theme.DarkColor" parent="@style/Theme.Base.Dark">
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/theme_material_black</item>
+        <item name="colorBackground">@color/theme_material_black</item>
+        <item name="colorMask">@color/dialog_black_color</item>
+        <item name="themeIconColor">?android:textColorPrimary</item>
+    </style>
+    <style name="Theme.LightColor" parent="@style/Theme.Base.Dark">
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/theme_material_dark_color</item>
+        <item name="colorBackground">@color/theme_material_dark_color</item>
+        <item name="colorMask">@color/dialog_dark_color</item>
+        <item name="themeIconColor">?android:textColorPrimary</item>
+    </style>
+</resources>

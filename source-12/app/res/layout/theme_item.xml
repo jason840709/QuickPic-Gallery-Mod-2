@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_width="fill_parent" android:layout_height="95.0dip" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/title_bar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/home" android:padding="8.0dip" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="48.0dip" android:scaleType="center" />
+        <View android:layout_width="0.0dip" android:layout_height="48.0dip" android:layout_weight="1.0" />
+        <ImageView android:id="@id/menu" android:padding="6.0dip" android:visibility="gone" android:layout_width="36.0dip" android:layout_height="48.0dip" android:scaleType="center" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="bottom" android:id="@id/check" android:layout_width="48.0dip" android:layout_height="48.0dip" />
+</FrameLayout>

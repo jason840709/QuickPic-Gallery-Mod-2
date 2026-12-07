@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/slideshow" android:orderInCategory="0" android:title="@string/slideshow" android:showAsAction="always" />
+    <item android:id="@id/delete" android:orderInCategory="21" android:title="@string/delete" android:showAsAction="never" />
+    <item android:icon="@drawable/ic_bar_edit" android:id="@id/edit" android:orderInCategory="22" android:title="@string/edit" android:showAsAction="never" />
+    <item android:id="@id/share" android:orderInCategory="23" android:title="@string/share" android:showAsAction="never" />
+    <item android:id="@id/set_as" android:orderInCategory="24" android:title="@string/set_as" />
+    <item android:id="@id/move_to" android:orderInCategory="25" android:title="@string/move_to" />
+    <item android:id="@id/copy_to" android:orderInCategory="26" android:title="@string/copy_to" />
+    <item android:id="@id/rename" android:orderInCategory="27" android:title="@string/rename" />
+    <item android:id="@id/rotate" android:orderInCategory="28" android:title="@string/rotate" android:showAsAction="never" />
+    <item android:id="@id/show_in_map" android:orderInCategory="29" android:title="@string/show_in_map" />
+    <item android:id="@id/details" android:orderInCategory="30" android:title="@string/details" />
+</menu>

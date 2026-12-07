@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="ring" android:thicknessRatio="5.0" android:useLevel="false" android:innerRadius="0.0dip">
+            <size android:height="44.0dip" android:width="44.0dip" />
+            <solid android:color="@color/theme_material_gray" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="ring" android:thicknessRatio="6.0" android:useLevel="false" android:innerRadius="0.0dip">
+            <size android:height="44.0dip" android:width="44.0dip" />
+            <solid android:color="@color/theme_material_gray" />
+        </shape>
+    </item>
+</selector>

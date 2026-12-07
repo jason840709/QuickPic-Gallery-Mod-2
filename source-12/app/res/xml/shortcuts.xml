@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:icon="@drawable/launcher_shortcut_wallpaper" android:enabled="true">
+        <intent android:targetPackage="io.quickpic.eink" android:action="android.intent.action.VIEW" android:targetClass="io.github.jason840709.quickpic.WallpaperActivity" />
+    </shortcut>
+</shortcuts>

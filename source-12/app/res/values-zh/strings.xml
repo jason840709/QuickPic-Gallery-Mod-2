@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">快圖Eink</string>
+    <string name="mod_base">该MOD基于版本4.5.2</string>
+    <string name="tg_channel">Telegram 频道</string>
+    <string name="app_translator">翻译</string>
+    <string name="app_translator_name">Michael Pan, P</string>
+    <string name="about">关于</string>
+    <string name="add">添加</string>
+    <string name="animation">过渡动画</string>
+    <string name="animation_card">卡片</string>
+    <string name="animation_cube">旋转</string>
+    <string name="animation_fade">渐隐</string>
+    <string name="animation_flip">翻转</string>
+    <string name="animation_slide">平移</string>
+    <string name="auto_black_background">自动黑背景</string>
+    <string name="auto_hide_navbar">自动隐藏虚拟按键</string>
+    <string name="auto_hide_navbar_tips">提示：由于Android 4.4以前的设计缺陷，当隐藏时第一次触屏（单击、滑动、双指等）都只是重新显示虚拟键，然后才能正常操作！</string>
+    <string name="theme">主题</string>
+    <string name="bkgnd_pattern">网格图案背景</string>
+    <string name="bkgnd_pattern_summary">为透明通道的图片显示网格图案背景</string>
+    <string name="browse">浏览</string>
+    <string name="browse_mode">模式</string>
+    <string name="browse_explorer">文件浏览</string>
+    <string name="browse_stack">层叠</string>
+    <string name="browse_grid">网格</string>
+    <string name="browse_list">列表</string>
+    <string name="cache">缓存</string>
+    <string name="cache_need_upgrade">缩略图缓存需要升级，将清除所有缓存以重新生成。</string>
+    <string name="cache_previews">缓存全屏预览图</string>
+    <string name="cache_previews_summary">缓存全屏预览图以加速下次载入</string>
+    <string name="camera">相机</string>
+    <string name="can_not_hide_camera_folder">　　不能隐藏相机程序所使用的文件夹！如果你想隐藏所拍的照片，请先移到别的文件夹再隐藏。</string>
+    <string name="can_not_operate_now">系统的媒体库正在扫描SD卡，它可能删除这些文件！请稍后再试。</string>
+    <string name="clear_previews">清除全屏预览图</string>
+    <string name="clear_previews_confirm">清除所有全屏预览图缓存？</string>
+    <string name="clear_thumbnails">清除微型缩略图</string>
+    <string name="clear_thumbnails_confirm">清除所有微型缩略图缓存？</string>
+    <string name="copy_to">复制到</string>
+    <string name="cover">更换封面</string>
+    <string name="crop">裁剪</string>
+    <string name="crop_by_cropper">依据选框</string>
+    <string name="crop_thumbnail">裁剪缩略图成正方形</string>
+    <string name="custom">自定义…</string>
+    <string name="default_">默认</string>
+    <string name="delay_load">延迟加载原图</string>
+    <string name="delay_load_summary">当放大时才加载原图以节省电量</string>
+    <string name="delete">删除</string>
+    <string name="deselect_all">取消全选</string>
+    <string name="desktop_link">添加到桌面</string>
+    <string name="details">详情</string>
+    <string name="email">电邮</string>
+    <string name="edit">编辑</string>
+    <string name="exclude">排除</string>
+    <string name="exclude_confirm">　　排除此文件夹将会同时排除其下的所有子目录，但如果您正在排除多个同级的目录，可在下面的列表中选择它们的父目录进行批量排除：</string>
+    <string name="excluded_tips">文件夹已排除，您可以在浏览设置里恢复。</string>
+    <string name="fix_date">修复时间</string>
+    <string name="fix_date_confirm">"尝试用相片EXIF内的拍摄时间来修正文件时间和媒体库信息，修正排序问题。
+
+是否继续？"</string>
+    <string name="flip_horizontal">水平翻转</string>
+    <string name="flip_vertical">垂直翻转</string>
+    <string name="force_true_color">强制输出真彩色</string>
+    <string name="force_true_color_summary">输出32位真彩图像，可能会降低分辨率</string>
+    <string name="interface_">界面</string>
+    <string name="grant_sd_permission">下一屏幕中，在左侧菜单中选择SD卡的根目录，然后在屏幕底部确认，以取得对SD卡的操作权限。</string>
+    <string name="hide">隐藏</string>
+    <string name="unhide">取消隐藏</string>
+    <string name="hide_confirm">"将使用“.nomedia”方式来隐藏此文件夹及子文件夹里的视频、音频和图片。
+如果您只是为了不在本程序中显示此文件夹，请使用“排除”功能。
+是否继续隐藏？"</string>
+    <string name="hide_status_bar">隐藏顶部状态栏</string>
+    <string name="horizontal_scroll">横向滚动缩略图</string>
+    <string name="include_video">包含视频文件</string>
+    <string name="included_folders">包含文件夹</string>
+    <string name="included_folders_summary">指定需要扫描的文件夹，否则扫描整个存储设备</string>
+    <string name="excluded_folders">排除文件夹</string>
+    <string name="excluded_folders_summary">指定不需要扫描的文件夹以加快速度</string>
+    <string name="loading">正在加载…</string>
+    <string name="load_failed">加载失败！</string>
+    <string name="max_brightness">强制最大亮度</string>
+    <string name="move_to">移动到</string>
+    <string name="new_folder">新建</string>
+    <string name="no_location_in_picture">未包含地理位置信息！</string>
+    <string name="no_picture_in_album">此文件夹没有图片！</string>
+    <string name="no_write_sd_permission">"操作失败！
+Android 4.4不允许任何非系统APP修改外置SD卡上的公共文件！
+我们无法解决此系统限制！"</string>
+    <string name="open_last_album">打开最后的文件夹</string>
+    <string name="open_last_album_summary">启动时打开最后浏览的文件夹</string>
+    <string name="pan_and_zoom">逐渐放大效果</string>
+    <string name="password_input">请输入密码</string>
+    <string name="password_invalid">密码无效！</string>
+    <string name="password_cleared">密码已清除！</string>
+    <string name="password_confirm">请确认密码</string>
+    <string name="password_mode">密码类型</string>
+    <string name="password_mode_pattern">图案</string>
+    <string name="password_mode_pin">PIN码</string>
+    <string name="password_protect">通过密码访问</string>
+    <string name="password_setup">设置新密码</string>
+    <string name="password_stored">新密码已保存。如果您忘记密码，请重新安装程序。</string>
+    <string name="path">路径</string>
+    <string name="pick">选取</string>
+    <string name="protect_hidden">隐藏的文件夹</string>
+    <string name="random">随机</string>
+    <string name="ratio">长宽比</string>
+    <string name="rename">重命名</string>
+    <string name="rename_format" formatted="false">"%Y=年，%M=月，%D=日
+%h=时，%m=分，%s=秒"</string>
+    <string name="rotate">旋转</string>
+    <string name="rotate_180">旋转 180°</string>
+    <string name="rotate_left">左旋 90°</string>
+    <string name="rotate_right">右旋 90°</string>
+    <string name="running_wait">请稍等…</string>
+    <string name="save_file_failed">"保存文件失败！
+如果你正在设置壁纸，请进入快图去设置！"</string>
+    <string name="screen_orientation">屏幕显示方向</string>
+    <string name="screen_orientation_default">根据系统设置</string>
+    <string name="screen_orientation_sensor">使用方向传感器</string>
+    <string name="screen_orientation_imagesize">根据图像尺寸</string>
+    <string name="security">安全</string>
+    <string name="select">选择</string>
+    <string name="select_a_folder">选择文件夹</string>
+    <string name="set_as">设为</string>
+    <string name="settings">设置</string>
+    <string name="share">分享</string>
+    <string name="share_message">%s</string>
+    <string name="show_controls">在屏幕底部显示</string>
+    <string name="show_hidden">显示隐藏项</string>
+    <string name="hide_hidden">不显示隐藏项</string>
+    <string name="show_in_map">地理位置</string>
+    <string name="shrink">缩小</string>
+    <string name="slideshow">幻灯片</string>
+    <string name="slideshow_interval">幻灯片间隔</string>
+    <string name="slideshow_shuffle">随机播放</string>
+    <string name="single_tap_zoom">单击进行缩放</string>
+    <string name="single_tap_zoom_summary">单击缩放，双击显示控制栏，否则反之</string>
+    <string name="sort">排序</string>
+    <string name="sort_by_date">按修改日期</string>
+    <string name="sort_by_name">按名称</string>
+    <string name="sort_by_path">按路径</string>
+    <string name="sort_by_size">按大小</string>
+    <string name="sort_by_taken_date">按拍摄时间</string>
+    <string name="sort_default_mode">默认排序模式</string>
+    <string name="sort_numerical">数值化文件名顺序</string>
+    <string name="sort_numerical_summary">排序时分析文件名中的数值大小顺序</string>
+    <string name="split_action_bar">分行控制栏</string>
+    <string name="split_action_bar_summary_off">屏幕不够宽时放在底部便于单手操作</string>
+    <string name="top_on">置顶</string>
+    <string name="top_cancel">取消置顶</string>
+    <string name="view">查看</string>
+    <string name="wallpaper">壁纸</string>
+    <string name="zoom_buttons">缩放按钮</string>
+    <string name="pic_type">类型</string>
+    <string name="pic_resolution">尺寸</string>
+    <string name="pic_size">大小</string>
+    <string name="pic_date">时间</string>
+    <string name="pic_camera">相机</string>
+    <string name="pic_description">描述</string>
+    <string name="pic_address">地址</string>
+    <string name="authorize_again">请点击此处重新登录。</string>
+    <string name="authorization_expired">帐户认证已过期</string>
+    <string name="cloud_catalog_album">云相册</string>
+    <string name="cloud_catalog_drive">网盘</string>
+    <string name="cloud_catalog_subscription">免费精选图片（免登录）</string>
+    <string name="cloud_backup">云备份</string>
+    <string name="cloud_backup_last_time">上次备份：%s</string>
+    <string name="cloud_backup_only_charging">仅限充电时</string>
+    <string name="cloud_backup_only_wifi">仅通过 WiFi</string>
+    <string name="cloud_backup_summary">自动备份到云端</string>
+    <string name="cloud_backup_warning_cost">上传内容可能会产生数据流量费。</string>
+    <string name="cloud_amazon">亚马逊</string>
+    <string name="cloud_baidu">百度云</string>
+    <string name="cloud_discovery">发现</string>
+    <string name="cloud_flickr">Flickr 相册</string>
+    <string name="cloud_flickr_public">去探索</string>
+    <string name="cloud_flickr_personal_all">全部图片</string>
+    <string name="cloud_gdrive">云端硬盘</string>
+    <string name="cloud_kuaipan">快盘</string>
+    <string name="cloud_picasa">谷歌相册</string>
+    <string name="cloud_picasa_post">Google+ 图片</string>
+    <string name="cloud_360">360云盘</string>
+    <string name="wallpapers">壁纸</string>
+    <string name="wallpapers_popular">热门</string>
+    <string name="wallpapers_upcoming">最新</string>
+    <string name="wallpapers_editors">精选</string>
+    <string name="wallpapers_today">今日</string>
+    <string name="wallpapers_yesterday">昨天</string>
+    <string name="wallpapers_week">本周</string>
+    <string name="cloud_samba">网络共享</string>
+    <string name="local_albums">相册</string>
+    <string name="local_moments">活动</string>
+    <string name="login">登录</string>
+    <string name="download">下载</string>
+    <string name="downloading">正在下载</string>
+    <string name="upload">上传</string>
+    <string name="uploading">正在上传</string>
+    <string name="upload_to_cloud">上传到网盘</string>
+    <string name="url_download_complete">下载已完成</string>
+    <string name="url_download_pending">正在下载%d个文件</string>
+    <string name="url_upload_complete">上传已完成</string>
+    <string name="url_upload_pending">正在上传%d个文件</string>
+    <string name="url_failed_tasks">（有%d个失败）</string>
+    <string name="transfer">WiFi 快传</string>
+    <string name="send">发送</string>
+    <string name="send_duplicate_files">您要重新发送相同的文件吗？</string>
+    <string name="files_to_send">待发送的文件</string>
+    <string name="add_files_first">请先添加文件。</string>
+    <string name="transfer_list">传输列表</string>
+    <string name="transfer_list_empty">没有正在传输的文件</string>
+    <string name="please_open_transfer">请打开附近设备上的“%s”。</string>
+    <string name="enable_hotspot">开启热点</string>
+    <string name="transfer_help_content">"利用WiFi无线网络在多个设备之间互传文件，无需移动数据流量。
+
+请确保这些设备都在同一个无线网络内。
+
+如果附近没有无线网络，您可以%s让其它设备连接进来。"</string>
+    <string name="receive_from">接收自：%s</string>
+    <string name="send_to">发送至：%s</string>
+    <string name="total_files">%d个文件</string>
+    <string name="click_to_send">点击以发送</string>
+    <string name="sending_files">正在发送文件…</string>
+    <string name="interf_desc">界面的外观和行为</string>
+    <string name="album_desc">掃描相冊，顯示順序，導航</string>
+    <string name="visu_desc">行为，控制，图片背景</string>
+    <string name="sec_desc">设置保护密码</string>
+    <string name="slide_desc">动画和图像过渡</string>
+    <string name="cache_desc">缩略图与图片缓存</string>
+    <string name="about_desc">开发者、来源与常见问题</string>
+    <string name="thanks_to">致谢</string>
+    <string name="storage_acess">请手动授予存储权限</string>
+    <string name="paypal" />
+    <string name="paypal_desc" />
+    <string name="xda">XDA 论坛</string>
+    <string name="translucid_img">更换背景图片</string>
+    <string name="translucid_img_desc">只会影响半透明主题，也同时会更改主屏幕与锁屏壁纸</string>
+    <string name="video_player">视频播放器</string>
+    <string name="system_theme">跟随系统</string>
+    <string name="clear_cache_exit">退出时清除缓存</string>
+    <string name="clear_cache_type">选择缓存类型</string>
+    <string name="clear_preview">预告片</string>
+    <string name="clear_thumb">缩图</string>
+    <string name="developer">开发者</string>
+    <string name="hidden_video_enable">视频在相册内可见</string>
+    <string name="hidden_video_disable">视频从相册内隐藏</string>
+    <string name="disable_option">禁用</string>
+    <string name="contributors">贡献者</string>
+    <string name="contributors_desc">贡献者与上游来源</string>
+    <string name="split_action_bar_summary_on">可能不适用于高于Android 8.1.0的版本或带有Xposed模块的版本</string>
+    <string name="faq">常见问题</string>
+    <string name="faq_desc">操作方式与已知限制 · FAQ.md</string>
+    <string name="tran_category">过渡</string>
+    <string name="pass_reset">如果您忘记了密码，则需要清除应用数据以将其删除</string>
+    <string name="android_11_warning">您正在运行Android 11，某些选项可能不稳定</string>
+    <string name="load_category">图片加载</string>
+    <string name="appearance_category">外形</string>
+    <string name="behavior_category">行为</string>
+    <string name="scan_category">扫描</string>
+    <string name="order_category">顺序</string>
+    <string name="navigation_category">导航</string>
+    <string name="controls_category">控制</string>
+    <string name="image_category">图片</string>
+    <string name="auth_category">验证</string>
+    <string name="clear_category">清除</string>
+    <string name="anim_category">动画</string>
+    <string name="version_number">12.2.7</string>
+    <string name="update_channel">更新通道</string>
+    <string name="update_check_now">检查更新</string>
+    <string name="update_close">关闭</string>
+    <string name="update_no_internet">连接失败</string>
+    <string name="update_not_found">已是最新版本</string>
+    <string name="update_warning">下载更新后，请手动安装</string>
+    <string name="update">更新</string>
+    <string name="update_auto">自动检查更新</string>
+    <string name="update_check">正在检查更新...</string>
+    <string name="update_desc">GitHub Releases</string>
+    <string name="update_auto_desc">将会在程序打开时自动检查更新</string>
+    <string name="update_download">下载</string>
+    <string name="update_avaliable">发现新版本!</string>
+    <string name="update_download_error">下载更新失败，请重试</string>
+    <string name="update_downloading">正在下载更新...</string>
+    <string name="vega_desc">一些驚人的實現</string>
+    <string name="android_12_warning">您運行的是 Android 12，某些選項可能不穩定</string>
+    <string name="caio_desc">應用程序圖標創建者</string>
+    <string name="pm_desc">錯誤修復、改進等</string>
+    <string name="oldosfan_desc">幫助修復渲染問題</string>
+    <string name="contact_category">接觸</string>
+    <string name="follow_category">跟著我</string>
+    <string name="thebear_desc">感謝您在 XDA Thread 中的傑出貢獻</string>
+    <string name="external_files">外部文件浏览器</string>
+    <string name="external_files_summary">使用系统外部文件浏览器创建文件夹</string>
+    <string name="external_files_warning">建议在 Android 11 或更高版本的外部存储中创建或选择文件夹</string>
+    <string name="folders">文件夹</string>
+    <string name="animation_none">无</string>
+    <string name="eink_features_content">"11.0.0 新增功能
+本版本針對電子墨水屏進行了以下優化：
+
+1. 翻頁動畫新增「無動畫」選項
+ · 在設定 → 轉場動畫中，選擇「無」可完全關閉翻頁動畫
+ · 適合電子墨水屏，減少殘影，提升翻頁速度
+
+2. 點擊左下角和右下角快速翻頁
+ · 點擊螢幕左下角：上一張圖片
+ · 點擊螢幕右下角：下一張圖片
+ · 方便單手操作，無需滑動
+
+3. 包含/排除資料夾路徑編輯
+ · 在包含資料夾或排除資料夾列表中
+ · 每個路徑右側有編輯按鈕（筆圖示）
+ · 點擊可直接修改路徑
+ · 注意：路徑末尾不要加斜線 /
+ · 範例：/storage/emulated/0/Pictures（正確）
+
+4. 設置圖片為屏保（v2 新增）
+ · 開啟圖片 → 點選右上角選單（三個點）→「設為」
+ · 在彈出對話框中選擇「設置為屏保」
+ · 適用於支援 XRZ 屏保的電子墨水設備
+
+支持 64 位；已用 64 位手机经过测试
+屏保 PNG 优先用 XPhoto 打开；无法打开时可选其他 App
+手机工具栏：垃圾桶、幻灯片；分享移到三点菜单
+平板工具栏另有显示间隔；看图片时可直接设置秒数
+App 名称统一为快圖；输出文件夹为 QuickPic-Screensaver
+
+11.0.1 更新
+自动识别并播放动画 WebP，按原始帧时长、透明混合和循环次数播放
+
+11.0.2 更新
+打开 App 时默认显示隐藏项目；保留已有密码保护
+首次安装的幻灯片转场默认为无，更新保留原有选择
+修正部分幻灯片界面在选择无时仍淡入淡出的问题
+
+11.0.3 更新
+修正启动时隐藏项目流程的内部方法签名，避免启动闪退
+
+11.0.4 更新
+優先掃描新加入與最近變更的資料夾；啟動時一併使用一般與隱藏資料夾的路徑快取。
+日期排序拆成建立日期（加入時間）與修改日期。無可靠建立時間的既有檔案初次以修改時間建立基準；之後新檔案記錄首次加入時間。
+
+11.0.5 更新
+设置页面新增「版本开发记录」，可离线查看完整 E-Ink 说明与历代更新；关于页面保留应用与开发者等基本信息。
+日期排序集中显示修改、创建与拍摄日期。图片工具栏保留幻灯片和间隔按钮；删除、编辑和分享排在菜单前方。
+「幻灯片间隔」可直接输入秒数，并单独记住上次自定义值；间隔与路径编辑图标随主题调整，文件夹路径编辑窗口显示正确标题。
+
+11.0.6 更新
+幻灯片间隔改用计时器图标。自定义秒数输入框缩短、与选项文字对齐，并显示 s 单位。
+点击自定义选项即可套用已保存的秒数；输入新值后，点击「套用自定义」保存并生效。
+版本开发记录先显示最新更新，再列出完整记录；E-Ink 优化说明归入 11.0.0。
+
+11.0.13 更新
+相较11.0.6，改善单张、多选及整个文件夹的删除流程；本机与存储卡的图片删除已完成实测，速度已改善。
+按可用媒体记录精确删除与清理，省略重复工作；删除文件夹会一并移除非图片、隐藏文件和子文件夹。
+保留删除进度，移除删除后的诊断报告。
+
+11.0.14 更新
+新增阅读器模式：保留当前页面，等下一张完整图片加载好后再换页，不显示模糊预览或加载字样。
+手动翻页与幻灯片均可使用；开启后会减少闪烁，但延迟会提高。
+
+11.0.16 更新
+可自订屏保 PNG 的宽高，或检测屏幕像素；按比例置中裁切，并提供恢复默认。
+
+11.0.18 更新
+新增 B1051C 屏保入口，图片转换为 PNG 后交给系统套用，原图保留；完成显示「设置成功」。
+
+11.0.19 更新
+设置→检视→图片新增「显示屏保选项」，可分别显示或隐藏普通与 B1051C 屏保入口；桌布选项保留。
+
+11.0.20 更新
+新增文石屏保入口；首次安装依机型选择默认屏保选项，可在设置中自行开关。一般屏保入口直接选择其他 App 开启 PNG。支持 B1051C 4.8.8 与 4.9.0 的原厂屏保接口。
+
+11.0.21 更新
+新增点按翻页布局设置，首次安装与旧版升级均默认停用。可选择不同区域并预览；滑动、缩放和菜单操作各自保留。
+
+11.0.22 更新
+点按翻页改用直立平板示意图，提供六种布局，新增 L 型与翻页反转开关。屏保相关设置集中至独立分区。
+
+11.0.23 更新
+点按翻页的启用与反转选项移到顶部同一行。屏保设置补上与其他分区相同的分隔线。点按翻页移到操作分区第一项。设置开关增加清晰的底色与勾选标记。
+
+11.0.24 更新
+新增 E-ink 渲染优化，可选择面积取样或 Lanczos3，按显示倍率调整取样范围，原始显示为默认。适用静态图片，来源图片保留。
+
+11.0.25 更新
+启用点按翻页后，翻页区域在手指放开时立即响应，快速连点可连续翻页。保留滑动、双指缩放及菜单操作。
+
+11.0.26 更新
+搜索结果中的本地文件夹可长按勾选、多选与全选删除。删除包含图片、其他文件、隐藏项目和子文件夹；确认目录消失后才移除结果。
+
+11.0.27 更新
+三种屏保入口都可选默认或自订裁切范围，输出使用屏保尺寸设置。裁切后的图片会永久保存，原厂导入使用额外副本。
+
+11.0.28 更新
+新增「显示页码」开关，位于设置→检视→行为，默认关闭。开启后在看图底部中央显示当前页和总页数，例如07/50。
+
+11.0.29 更新
+安全性新增「启动时自动显示隐藏项目」开关，默认开启。关闭后启动时隐藏，仍可从选单手动切换。
+
+12.0.0 更新
+用 Rust 重构相册扫描、图片缓存、预读和翻页。阅读器模式仍会在下一张完整图片加载后才翻页。更新 Android 兼容性，改用系统分享面板，并在添加包含文件夹前提供存储空间选择。
+
+12.1.1 更新
+更新授權說明、儲存裝置選擇與路徑編輯。保留原版相簿與閱讀介面。"</string>
+    <string name="eink_features_title">版本开发记录</string>
+    <string name="set_as_screensaver">设置为屏保</string>
+    <string name="set_as_screensaver_success">已设置为屏保图片</string>
+    <string name="set_as_screensaver_failed">设置屏保失败</string>
+    <string name="set_as_choose">选择操作</string>
+    <string name="jason_history_archive_title">完整版本开发记录</string>
+    <string name="jason_history_latest_content">"12.2.7 更新\n• 還原輕量縮圖快取與捲動回呼。\n• 返回相簿時立即載入封面，不等待掃描。"</string>
+    <string name="jason_history_latest_title">最新版本更新内容</string>
+    <string name="quickpic_page_number_summary">在底部显示当前页和总页数，例如07/50。</string>
+    <string name="quickpic_page_number_title">显示页码</string>
+    <string name="quickpic_screensaver_category">屏保设置</string>
+    <string name="quickpic_startup_hidden_summary">重新打开快图时应用</string>
+    <string name="quickpic_startup_hidden_title">启动时自动显示隐藏项目</string>
+    <string name="quickpic_switch_off">关</string>
+    <string name="quickpic_switch_on">开</string>
+    <string name="reader_mode_summary">这会减少闪烁，但是延迟肯定会提高</string>
+    <string name="reader_mode_title">阅读器模式</string>
+</resources>

@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">快圖Eink</string>
+    <string name="mod_base">This mod is based in version 4.5.2</string>
+    <string name="tg_channel">Telegram Channel</string>
+    <string name="app_translator">Translator</string>
+    <string name="app_translator_name">None</string>
+    <string name="about">About</string>
+    <string name="add">Add</string>
+    <string name="animation">Transition animation</string>
+    <string name="animation_card">Card</string>
+    <string name="animation_cube">Cube</string>
+    <string name="animation_fade">Fade</string>
+    <string name="animation_flip">Flip</string>
+    <string name="animation_slide">Slide</string>
+    <string name="auto_black_background">Auto black background</string>
+    <string name="auto_hide_navbar">Auto hide navbar</string>
+    <string name="auto_hide_navbar_tips">Warning: due to the limitation before Android 4.4, when this bar is hidden, first gesture(touch, swipe, pinch) can only show the bar, then works normally!</string>
+    <string name="theme">Theme</string>
+    <string name="bkgnd_pattern">Grid pattern background</string>
+    <string name="bkgnd_pattern_summary">Grid pattern background for image with alpha channel</string>
+    <string name="browse">Browse</string>
+    <string name="browse_mode">Mode</string>
+    <string name="browse_explorer">Explorer</string>
+    <string name="browse_stack">Stack</string>
+    <string name="browse_grid">Grid</string>
+    <string name="browse_list">List</string>
+    <string name="cache">Cache</string>
+    <string name="cache_need_upgrade">Thumbnail cache need upgrade and will be deleted to regenerate.</string>
+    <string name="cache_previews">Cache fullscreen previews</string>
+    <string name="cache_previews_summary">Cache fullscreen previews to speed up next loading</string>
+    <string name="camera">Camera</string>
+    <string name="can_not_hide_camera_folder">Can not hide the album used by the camera app! If you want to hide some photos, move them to another album.</string>
+    <string name="can_not_operate_now">The system media scanner is busy now, it may delete these files! Please try again later.</string>
+    <string name="clear_previews">Clear previews cache</string>
+    <string name="clear_previews_confirm">Clear fullscreen previews cache?</string>
+    <string name="clear_thumbnails">Clear thumbnails cache</string>
+    <string name="clear_thumbnails_confirm">Clear micro thumbnails cache?</string>
+    <string name="copy_to">Copy to</string>
+    <string name="cover">Change cover</string>
+    <string name="crop">Crop</string>
+    <string name="crop_by_cropper">By cropper</string>
+    <string name="crop_thumbnail">Crop thumbnails into square</string>
+    <string name="custom">Customize…</string>
+    <string name="default_">Default</string>
+    <string name="delay_load">Delay load real image</string>
+    <string name="delay_load_summary">Load real size image when zoom in to save power</string>
+    <string name="delete">Delete</string>
+    <string name="deselect_all">Deselect all</string>
+    <string name="desktop_link">Link to desktop</string>
+    <string name="details">Details</string>
+    <string name="email">Email</string>
+    <string name="edit">Edit</string>
+    <string name="exclude">Exclude</string>
+    <string name="exclude_confirm">Excluding a folder will exclude all the sub-folders, but if you are excluding multiple folders with same level, select their common parent in the following list will make thing easy:</string>
+    <string name="excluded_tips">Folders excluded, you can restore in albums settings.</string>
+    <string name="fix_date">Fix date</string>
+    <string name="fix_date_confirm">"Try to fix the file date and media store with taken date in EXIF, to correct the sort order.
+
+Continue to fix?"</string>
+    <string name="flip_horizontal">Flip horizontal</string>
+    <string name="flip_vertical">Flip vertical</string>
+    <string name="force_true_color">Force true color decoding</string>
+    <string name="force_true_color_summary">Force output 32bits true color image, may reduce the resolution</string>
+    <string name="interface_">Interface</string>
+    <string name="grant_sd_permission">In the next screen, please select the root path of the SD card at left sidebar and confirm at bottom, to grant the writing permission of the SD card.</string>
+    <string name="hide">Hide</string>
+    <string name="unhide">Unhide</string>
+    <string name="hide_confirm">"This command will hide all audios/videos/pictures in it and its sub-folders with Android .nomedia way.
+If you just want it invisible, please select Exclude.
+
+Continue to hide?"</string>
+    <string name="hide_status_bar">Hide status bar</string>
+    <string name="horizontal_scroll">Horizontal navigation</string>
+    <string name="include_video">Include videos</string>
+    <string name="included_folders">Included folders</string>
+    <string name="included_folders_summary">Select folders to scan, otherwise all storage will be scanned</string>
+    <string name="excluded_folders">Excluded folders</string>
+    <string name="excluded_folders_summary">Select folders that will not be scanned, to hide media or speed up loading</string>
+    <string name="loading">Loading…</string>
+    <string name="load_failed">Load failed!</string>
+    <string name="max_brightness">Maximum brightness when view</string>
+    <string name="move_to">Move to</string>
+    <string name="new_folder">New</string>
+    <string name="no_location_in_picture">No location in the picture!</string>
+    <string name="no_picture_in_album">No pictures in the album!</string>
+    <string name="no_write_sd_permission">"Failed!
+Android 4.4 don't allow non-stock app to modify the external SD card!
+We can't solve this system limitation!"</string>
+    <string name="open_last_album">Open last album</string>
+    <string name="open_last_album_summary">Open the last browsed album when startup</string>
+    <string name="pan_and_zoom">Pan and zoom animation</string>
+    <string name="password_input">Input password</string>
+    <string name="password_invalid">Invalid password!</string>
+    <string name="password_cleared">Password has been cleared!</string>
+    <string name="password_confirm">Confirm password</string>
+    <string name="password_mode">Password mode</string>
+    <string name="password_mode_pattern">Pattern</string>
+    <string name="password_mode_pin">PIN</string>
+    <string name="password_protect">Access by password</string>
+    <string name="password_setup">Setup new password</string>
+    <string name="password_stored">Password has been saved. If you forget it, please reinstall the app to clear it.</string>
+    <string name="path">Path</string>
+    <string name="pick">Pick</string>
+    <string name="protect_hidden">Hidden albums</string>
+    <string name="random">Random</string>
+    <string name="ratio">Aspect ratio</string>
+    <string name="rename">Rename</string>
+    <string name="rename_format" formatted="false">"%Y=Year, %M=Month, %D=Day
+%h=Hour, %m=Minute, %s=Second"</string>
+    <string name="rotate">Rotate</string>
+    <string name="rotate_180">Rotate 180°</string>
+    <string name="rotate_left">Rotate left</string>
+    <string name="rotate_right">Rotate right</string>
+    <string name="running_wait">Please wait…</string>
+    <string name="save_file_failed">"Save image to file failed!
+If you are setting wallpaper, please go to Gallery to set!"</string>
+    <string name="screen_orientation">Change Screen orientation</string>
+    <string name="screen_orientation_default">By system setting</string>
+    <string name="screen_orientation_sensor">By orientation sensor</string>
+    <string name="screen_orientation_imagesize">By image size</string>
+    <string name="security">Security</string>
+    <string name="select">Select</string>
+    <string name="select_a_folder">Select a folder</string>
+    <string name="set_as">Set as</string>
+    <string name="settings">Settings</string>
+    <string name="share">Share</string>
+    <string name="share_message">%s</string>
+    <string name="show_controls">Show controls at bottom</string>
+    <string name="show_hidden">Show hidden</string>
+    <string name="hide_hidden">Hide hidden</string>
+    <string name="show_in_map">Show in map</string>
+    <string name="shrink">Shrink</string>
+    <string name="slideshow">Slideshow</string>
+    <string name="slideshow_interval">Slideshow interval</string>
+    <string name="slideshow_shuffle">Shuffle showing</string>
+    <string name="single_tap_zoom">Single tap to zoom</string>
+    <string name="single_tap_zoom_summary">Single tap to zoom and double tap to show action bar, otherwise inverse</string>
+    <string name="sort">Sort</string>
+    <string name="sort_by_date">By modified date</string>
+    <string name="sort_by_name">By name</string>
+    <string name="sort_by_path">By path</string>
+    <string name="sort_by_size">By size</string>
+    <string name="sort_by_taken_date">By taken date</string>
+    <string name="sort_default_mode">"Display order "</string>
+    <string name="sort_numerical">Numerical sorting names</string>
+    <string name="sort_numerical_summary">Consider the digits in the names as numerical order</string>
+    <string name="split_action_bar">Bottom action bar</string>
+    <string name="split_action_bar_summary_off">Show action bar at the bottom</string>
+    <string name="top_on">On top</string>
+    <string name="top_cancel">Cancel top</string>
+    <string name="view">View</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="zoom_buttons">Zoom buttons</string>
+    <string name="pic_type">Mimetype</string>
+    <string name="pic_resolution">Resolution</string>
+    <string name="pic_size">Size</string>
+    <string name="pic_date">Date</string>
+    <string name="pic_camera">Camera</string>
+    <string name="pic_description">Description</string>
+    <string name="pic_exif_info">EXIF</string>
+    <string name="pic_address">Address</string>
+    <string name="authorize_again">Please click here to reauthorize.</string>
+    <string name="authorization_expired">Authorization expired</string>
+    <string name="cloud_catalog_album">Cloud album</string>
+    <string name="cloud_catalog_drive">Cloud drive</string>
+    <string name="cloud_catalog_subscription">Picture subscription</string>
+    <string name="cloud_backup">Backup</string>
+    <string name="cloud_backup_last_time">Last backup: %s</string>
+    <string name="cloud_backup_only_charging">While charging only</string>
+    <string name="cloud_backup_only_wifi">Over WiFi only</string>
+    <string name="cloud_backup_summary">Auto backup to the cloud</string>
+    <string name="cloud_backup_warning_cost">By uploading content, you may incur carrier costs.</string>
+    <string name="cloud_amazon">Amazon</string>
+    <string name="cloud_baidu">Baidu</string>
+    <string name="cloud_box">Box</string>
+    <string name="cloud_discovery">Discovery</string>
+    <string name="cloud_dropbox">Dropbox</string>
+    <string name="cloud_flickr">Flickr</string>
+    <string name="cloud_flickr_public">Discovery</string>
+    <string name="cloud_flickr_personal_all">All pictures</string>
+    <string name="cloud_gdrive">Google Drive</string>
+    <string name="cloud_kuaipan">KuaiPan</string>
+    <string name="cloud_onedrive">OneDrive</string>
+    <string name="cloud_owncloud">OwnCloud</string>
+    <string name="cloud_picasa">Google Photos</string>
+    <string name="cloud_picasa_post">Posted in Google+</string>
+    <string name="cloud_360">360 Cloud</string>
+    <string name="wallpapers">Wallpapers</string>
+    <string name="wallpapers_popular">Popular</string>
+    <string name="wallpapers_upcoming">Upcoming</string>
+    <string name="wallpapers_editors">Editors</string>
+    <string name="wallpapers_today">Today</string>
+    <string name="wallpapers_yesterday">Yesterday</string>
+    <string name="wallpapers_week">This week</string>
+    <string name="cloud_samba">Samba</string>
+    <string name="cloud_yandex">Yandex</string>
+    <string name="local_albums">Albums</string>
+    <string name="local_moments">Moments</string>
+    <string name="login">Login</string>
+    <string name="download">Download</string>
+    <string name="downloading">Downloading</string>
+    <string name="upload">Upload</string>
+    <string name="uploading">Uploading</string>
+    <string name="upload_to_cloud">Upload to cloud</string>
+    <string name="url_download_complete">Download complete</string>
+    <string name="url_download_pending">Downloading %d files</string>
+    <string name="url_upload_complete">Upload complete</string>
+    <string name="url_upload_pending">Uploading %d files</string>
+    <string name="url_failed_tasks">(%d tasks failed)</string>
+    <string name="tracks">Tracks</string>
+    <string name="transfer">WiFi transfer</string>
+    <string name="send">Send</string>
+    <string name="send_duplicate_files">Do you want to send duplicate files?</string>
+    <string name="files_to_send">Files to send</string>
+    <string name="add_files_first">Please add files first.</string>
+    <string name="transfer_list">Transfer List</string>
+    <string name="transfer_list_empty">No transfers</string>
+    <string name="please_open_transfer">Please open \"%s\" in nearby device.</string>
+    <string name="enable_hotspot">Enable WiFi hotspot</string>
+    <string name="transfer_help_content">"Quick transfer files in WiFi network without mobile data: Please make sure the devices are in the same WiFi network.
+
+You can also %s to let others connect your hotspot."</string>
+    <string name="receive_from">Receive From: %s</string>
+    <string name="send_to">Send To: %s</string>
+    <string name="total_files">%d files</string>
+    <string name="click_to_send">Click to send</string>
+    <string name="sending_files">Sending files…</string>
+    <string name="dogbug_build">Dogbug build</string>
+    <string name="interf_desc">Appearance and behavior of interface</string>
+    <string name="album_desc">Scanning albums, display order, navigation</string>
+    <string name="visu_desc">Behavior, controls, image background</string>
+    <string name="sec_desc">Set a protection password</string>
+    <string name="slide_desc">Animation and image transition</string>
+    <string name="cache_desc">Cache loading and clearing</string>
+    <string name="about_desc">Developer, sources and FAQ</string>
+    <string name="thanks_to">Thanks to</string>
+    <string name="storage_acess">Grant storage access manually</string>
+    <string name="paypal" />
+    <string name="paypal_desc" />
+    <string name="xda">XDA Thread</string>
+    <string name="translucid_img">Change background image</string>
+    <string name="translucid_img_desc">Only in the translucent theme. This also change your wallpaper on home screen and lock screen</string>
+    <string name="video_player">Video Player</string>
+    <string name="system_theme">Follow system</string>
+    <string name="app_name_alt">QuickPic</string>
+    <string name="clear_cache_exit">Clear cache on exit</string>
+    <string name="clear_cache_type">Choose cache type</string>
+    <string name="clear_preview">Previews</string>
+    <string name="clear_thumb">Thumbnails</string>
+    <string name="developer">Developer</string>
+    <string name="hidden_video_enable">Videos are visible in albums</string>
+    <string name="hidden_video_disable">Videos are hidden from albums</string>
+    <string name="disable_option">Disabled</string>
+    <string name="contributors">Contributors</string>
+    <string name="contributors_desc">Contributors and upstream sources</string>
+    <string name="update_version">8.8.5</string>
+    <string name="split_action_bar_summary_on">May not work on versions higher than Android 8.1.0 or with Xposed modules</string>
+    <string name="faq">Frequently asked questions</string>
+    <string name="faq_desc">Usage and known limitations · FAQ.md</string>
+    <string name="wstxda">Jason Chen</string>
+    <string name="tran_category">Transition</string>
+    <string name="vega_url" />
+    <string name="pass_reset">If you forget password will need to clear app data to remove it</string>
+    <string name="android_11_warning">You are running Android 11, some options may be unstable</string>
+    <string name="load_category">Image load</string>
+    <string name="appearance_category">Appearance</string>
+    <string name="behavior_category">Behavior</string>
+    <string name="scan_category">Scanning</string>
+    <string name="order_category">Order</string>
+    <string name="navigation_category">Navigation</string>
+    <string name="controls_category">Controls</string>
+    <string name="image_category">Image</string>
+    <string name="auth_category">Authentication</string>
+    <string name="clear_category">Cleaning</string>
+    <string name="anim_category">Animation</string>
+    <string name="app_name_full">快圖Eink</string>
+    <string name="version_number">12.2.7</string>
+    <string name="build_type">Jason Chen</string>
+    <string name="telegram_url" />
+    <string name="email_url" />
+    <string name="donate_url" />
+    <string name="channel_url" />
+    <string name="xda_url" />
+    <string name="faq_url">https://github.com/jason840709/QuickPic-Gallery-Mod-2/blob/main/FAQ.md</string>
+    <string name="update_channel">Update channel</string>
+    <string name="update_check_now">Check for updates</string>
+    <string name="update_close">Close</string>
+    <string name="update_no_internet">No internet connection</string>
+    <string name="update_not_found">No updates found</string>
+    <string name="update_warning">After downloading the update, the installation process must be manual</string>
+    <string name="update">Updates</string>
+    <string name="update_auto">Check automatically</string>
+    <string name="update_check">Checking for updates...</string>
+    <string name="update_desc">GitHub Releases</string>
+    <string name="update_auto_desc">Check for updates when opening the app</string>
+    <string name="update_download">Download</string>
+    <string name="update_avaliable">New update available!</string>
+    <string name="update_download_error">Error downloading apk, try again</string>
+    <string name="update_downloading">Downloading update...</string>
+    <string name="vega_desc">Some amazing implementations</string>
+    <string name="android_12_warning">You are running Android 12, some options may be unstable</string>
+    <string name="caio_name">Caio Sousa</string>
+    <string name="caio_desc">App icon creator</string>
+    <string name="caio_url" />
+    <string name="pm_name">Project Material</string>
+    <string name="pm_desc">Bug fixes, improvements and more</string>
+    <string name="pm_url" />
+    <string name="oldosfan_name">Would (oldosfan)</string>
+    <string name="oldosfan_desc">Helped fix rendering issues</string>
+    <string name="oldosfan_url" />
+    <string name="vega_name">VegaData</string>
+    <string name="telegram">Telegram</string>
+    <string name="instagram">Instagram</string>
+    <string name="twitter">Twitter</string>
+    <string name="github">GitHub</string>
+    <string name="instagram_url" />
+    <string name="twitter_url" />
+    <string name="github_url">https://github.com/jason840709/QuickPic-Gallery-Mod-2/blob/main/README.md</string>
+    <string name="contact_category">Contact</string>
+    <string name="follow_category">Follow me on</string>
+    <string name="thebear_name">Thebear j koss</string>
+    <string name="thebear_desc">For your awesome contribution in XDA Thread</string>
+    <string name="thebear_url" />
+    <string name="external_files">External file explorer</string>
+    <string name="external_files_summary">Use system external explorer for create folders</string>
+    <string name="external_files_warning">This option is recommended to create or select folders in external storage on Android 11 or higher</string>
+    <string name="folders">Folders</string>
+    <string name="animation_none">None</string>
+    <string name="eink_features_content">"Changes in 11.0.0
+This version has been optimized for E-Ink displays:
+
+1. Added No Animation option for page transitions
+ · Go to Settings → Animation and select None
+ · Perfect for E-Ink screens - reduces ghosting and speeds up page turning
+
+2. Quick page navigation via corner taps
+ · Tap bottom-left corner: Previous image
+ · Tap bottom-right corner: Next image
+ · Convenient one-handed operation without swiping
+
+3. Include/Exclude folder path editing
+ · In Include or Exclude folders list
+ · Each path has an edit button (pencil icon) on the right
+ · Tap to modify the path directly
+ · Note: Do NOT add trailing slash /
+ · Example: /storage/emulated/0/Pictures (correct)
+
+4. Set image as E-Ink screensaver (v2 NEW)
+ · Open any image → tap menu (three dots) → Set as
+ · Choose Set as screensaver from the dialog
+ · Works with E-Ink devices that support XRZ screensaver
+
+64-bit support; tested on a 64-bit phone
+Screensaver PNG: XPhoto first, chooser if XPhoto cannot open it
+Phone toolbar: delete and slideshow; sharing in the menu
+Tablet toolbar adds an interval button; set seconds in the viewer
+App name: 快圖; screensaver folder: QuickPic-Screensaver
+
+Changes in 11.0.1
+Animated WebP is detected and played automatically; authored timing, blending and loop counts are preserved
+
+Changes in 11.0.2
+Show hidden items on opening the app; existing password protection is retained
+New installations use no slideshow transition; existing choices are kept
+Fix the modern slideshow path applying a fade for None
+
+Changes in 11.0.3
+Correct the startup cache method signature to prevent a startup crash
+
+Changes in 11.0.4
+Prioritize new and recently changed folders; reuse normal and hidden folder path caches.
+Separate creation (added) and modification sorting. Existing files without a reliable creation time initially use modification time; later additions retain their first observed time.
+
+Changes in 11.0.5
+Add offline Version development history to Settings and keep About concise.
+Group modified, created and taken date sorting. Keep slideshow and interval controls on the image toolbar; place delete, edit and share first in the menu.
+Enter slideshow interval seconds directly and remember the last custom value separately. Adapt interval and folder edit icons to the theme and correct the folder path dialog title.
+
+Changes in 11.0.6
+Use a timer icon for slideshow interval. Make the custom field shorter, align it with the option text and show the s unit.
+Tap Custom to apply the saved interval immediately. After editing the field, choose Apply custom to save and apply the new value.
+Show the latest changes before the full version history, with E-Ink features included in 11.0.0.
+
+Changes in 11.0.13
+Improve individual, selected-image and whole-folder deletion compared with 11.0.6. Internal-storage and SD-card image deletion have been tested with improved speed.
+Use available media records for precise deletion and cleanup, skipping redundant work. Whole-folder deletion includes non-images, hidden files and subfolders.
+Keep deletion progress and remove post-deletion diagnostic reports.
+
+Changes in 11.0.14
+Add Reader mode: keep the current page until the next complete image is ready, without a blurry preview or loading text.
+Works for manual page turns and slideshows. Reduces flicker with increased page-turn delay.
+
+Changes in 11.0.16
+Set PNG width and height or detect screen pixels; use a centered crop and restore defaults.
+
+Changes in 11.0.18
+Set the current image as a B1051C screensaver using a separate PNG; keep the original and show a completion message.
+
+Changes in 11.0.19
+Choose which screensaver actions appear under Set as in Settings → View → Pictures. Wallpaper remains available.
+
+Changes in 11.0.20
+Add the BOOX screensaver action, choose defaults on first installation only, and keep manual visibility settings. The generic action opens an app chooser. Support B1051C 4.8.8 and 4.9.0 screensaver interfaces.
+
+Changes in 11.0.21
+Add configurable tap-to-turn layouts with previews, disabled by default for new installs and upgrades. Keep swipe, zoom and menu controls separate.
+
+Changes in 11.0.22
+Choose from six portrait tap-area diagrams, including an L-shaped layout, with a switch to reverse page directions. Screensaver preferences now have their own section.
+
+Changes in 11.0.23
+Place tap navigation and reverse checkboxes together at the top. Match the screensaver section divider to the other settings sections. Place tap navigation first under Controls. Give settings switches distinct backgrounds and a small check mark when enabled.
+
+Changes in 11.0.24
+Add optional E-ink resampling with area coverage or scale-aware Lanczos3. Original remains the default. Applies to static images; source files are preserved.
+
+Changes in 11.0.25
+Enabled page zones respond on release; repeated taps turn successive pages. Keep swipe, pinch zoom and menu controls.
+
+Changes in 11.0.26
+Select local folders in search results by long press, including multi-select and select all. Delete the whole folder with non-image files, hidden entries and subfolders; confirm its removal before clearing results.
+
+Changes in 11.0.27
+Choose default or custom crops for all three screensaver actions. Export at the saved screensaver size, keep the PNG, and give the system importer a separate copy.
+
+Changes in 11.0.28
+Add Show page numbers under Settings → View → Behavior, off by default. Show the current position and total at the bottom center, for example 07/50.
+
+Changes in 11.0.29
+Add Show hidden items at startup under Security, on by default. Turn it off to start with hidden items concealed; manual menu control remains available.
+
+Changes in 12.0.0
+Rebuilt the reading core in Rust, including album scanning, image caching, prefetching, and page turns. Reader mode still holds the current page until the next full image is ready. Updated Android compatibility, switched to the system share sheet, and added storage selection when choosing folders to include.
+
+Changes in 12.1.1
+Updated permission guidance, storage selection and path editing. Kept the original gallery and reader UI."</string>
+    <string name="eink_features_title">Version development history</string>
+    <string name="set_as_screensaver">Set as screensaver</string>
+    <string name="set_as_screensaver_success">Set as screensaver successfully</string>
+    <string name="set_as_screensaver_failed">Failed to set screensaver</string>
+    <string name="set_as_choose">Choose action</string>
+    <string name="jason_history_archive_title">Complete version history</string>
+    <string name="jason_history_latest_content">"Changes in 12.2.7\n• Restored lightweight thumbnail caching and scroll callbacks.\n• Request album covers immediately while refreshing the folder list."</string>
+    <string name="jason_history_latest_title">Latest version changes</string>
+    <string name="quickpic_page_number_summary">Show the current page and total at the bottom, for example 07/50.</string>
+    <string name="quickpic_page_number_title">Show page numbers</string>
+    <string name="quickpic_screensaver_category">Screensaver settings</string>
+    <string name="quickpic_startup_hidden_summary">Apply when QuickPic is opened again</string>
+    <string name="quickpic_startup_hidden_title">Show hidden items at startup</string>
+    <string name="quickpic_switch_off">OFF</string>
+    <string name="quickpic_switch_on">ON</string>
+    <string name="reader_mode_summary">This reduces flicker, but definitely increases latency.</string>
+    <string name="reader_mode_title">Reader mode</string>
+</resources>

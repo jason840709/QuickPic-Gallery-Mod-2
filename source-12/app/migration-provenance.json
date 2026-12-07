@@ -1,0 +1,2353 @@
+{
+  "resource_input_sha256": "76df5aedb17d9d477ac1807d8cbce95e00e192a76ebecda57f5e3f2f69e6b452",
+  "java": {
+    "android/support/a/a/a.java": {
+      "source": "rust/progressive/src/android/support/a/a/a.java",
+      "sha256": "2437276ccf62276e729405ea497648d9668acdc2ad06bd403175a7ada9acd47c"
+    },
+    "android/support/a/a/k.java": {
+      "source": "rust/progressive/src/android/support/a/a/k.java",
+      "sha256": "5c0d3ed12b6be5005ec948a7fc5a193ffd191a60fa4339ddc4f935d1b73122d5"
+    },
+    "android/support/a/a/m.java": {
+      "source": "rust/progressive/src/android/support/a/a/m.java",
+      "sha256": "6e5ae4c5f40c536887e667c80607697de13845738f4abaed40d0b40cdf57c47a"
+    },
+    "android/support/v4/content/FileProvider.java": {
+      "source": "rust/progressive/src/android/support/v4/content/FileProvider.java",
+      "sha256": "877e9b98d1052d8c98bde718f8d79ffc98e0d8eacbcd4160ce1cd984c7eeba5f"
+    },
+    "android/support/v4/widget/DrawerLayout.java": {
+      "source": "rust/progressive/src/android/support/v4/widget/DrawerLayout.java",
+      "sha256": "15d370d46af521180bdf92e01763a3f549628dd5d71f2c98dd2279f69db9a533"
+    },
+    "android/support/v4/widget/d.java": {
+      "source": "rust/progressive/src/android/support/v4/widget/d.java",
+      "sha256": "a810d0604f309801814fa36b60e4c73b8d7fa73fb561e44ab4c7eaaddc86af97"
+    },
+    "android/support/v4/widget/j.java": {
+      "source": "rust/progressive/src/android/support/v4/widget/j.java",
+      "sha256": "e8d71c9e76c912e1cc7ec80709a8e282e79f10dbb6c5ec9539e1f52af450c8e7"
+    },
+    "android/support/v4/widget/k.java": {
+      "source": "rust/progressive/src/android/support/v4/widget/k.java",
+      "sha256": "381108d1d38a2fbcd1731d8bf4cff497b80769123e4b7c9d8624161f1a2236ed"
+    },
+    "com/alensw/a/a.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/a.java",
+      "sha256": "755ddc2f6f2c27e21e1353de4ca1ad449f4fca859c2c5b09fecf062601345914"
+    },
+    "com/alensw/a/aa.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/aa.java",
+      "sha256": "0e82844b3be0b4608562cb49f97f60e2daedd0ff9f75fdfea061b64f405e11e2"
+    },
+    "com/alensw/a/ab.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ab.java",
+      "sha256": "1a242b2027351865076bb59b347da249f50bdacab81c1d62fea32ccd7441e55f"
+    },
+    "com/alensw/a/ac.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ac.java",
+      "sha256": "5187ece353db41404e3321be3c0512fd8db578854da1a24d3d93f50b1ff82149"
+    },
+    "com/alensw/a/ad.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ad.java",
+      "sha256": "f71b76344f17a8dd76273bea312cc3cf7cd8689c5dae9643b31469da7a1fe6fb"
+    },
+    "com/alensw/a/ae.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ae.java",
+      "sha256": "9b44d926553c78e9252d83608bb54aeea76b5c724b1bb4944a9c570964754c7e"
+    },
+    "com/alensw/a/af.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/af.java",
+      "sha256": "33125ba6ce8341ca59bf685f93cb5e3b0c5eb9a1ac67e44f12d8c9583243e1dd"
+    },
+    "com/alensw/a/ag.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ag.java",
+      "sha256": "91d61e2da3dd198070162e61b1723595df90e7093718617dff80ccb33ef1f091"
+    },
+    "com/alensw/a/ah.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ah.java",
+      "sha256": "a45aaabc6d3bfcfc61fa4096cdef6eb0cba86f207527565db2c7bb08aa44b591"
+    },
+    "com/alensw/a/ai.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ai.java",
+      "sha256": "0dcea208139d55b6cc630880f1c52d4c8f77295e0a526c35d5d2c6f5f5646d02"
+    },
+    "com/alensw/a/aj.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/aj.java",
+      "sha256": "d476f038e934b2c5a30d5b35f576ca5968e62ec283f33d7d6f9f589ac7f2f2e9"
+    },
+    "com/alensw/a/ak.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ak.java",
+      "sha256": "3a0c76325032e0fef3547e5e5e35bbe8ffeebdf5d7f041118a4d6c291b4ffe41"
+    },
+    "com/alensw/a/al.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/al.java",
+      "sha256": "12531f1a6870ddfac093aa6ed3c0cda303e017fd315548f5aee47144db93f0f5"
+    },
+    "com/alensw/a/am.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/am.java",
+      "sha256": "c25d5a3038c312dda90b82036716a7149e908015e99e4304ef6ff999643495f1"
+    },
+    "com/alensw/a/an.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/an.java",
+      "sha256": "3608b3a77c8c632e105c65cd0456edccadddda57f4f8c0c09b68f443be6d3997"
+    },
+    "com/alensw/a/ao.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ao.java",
+      "sha256": "d89b279abed4e0757b73fbf178ac5a0c3b232d1da84788b7e23e99b2dc9e98b1"
+    },
+    "com/alensw/a/ap.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ap.java",
+      "sha256": "268aeeb98c7d661e6db48a6c05e91de52c7712892b29ec3719012401deb0e9ab"
+    },
+    "com/alensw/a/aq.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/aq.java",
+      "sha256": "1969a05b0b38ebc7aaee1c94e1b853becab883fb5e6282f0d268ac6974a6895c"
+    },
+    "com/alensw/a/ar.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ar.java",
+      "sha256": "99bdd16d18b408776984686dbb33f1a7068356bf24734a6f800ce2980469cad6"
+    },
+    "com/alensw/a/as.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/as.java",
+      "sha256": "d5a2282f38da68c036871b35675ed564cfcf0906ad6f5dfc69235a7658bac9d9"
+    },
+    "com/alensw/a/at.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/at.java",
+      "sha256": "b24af9b9bd148ebce2b2e84456c1515e11d6aaeea3bf7f66877270592344154a"
+    },
+    "com/alensw/a/au.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/au.java",
+      "sha256": "30fb8b27e9dd88018bc634d51aa816c044c5984f9c6f829a93b4c2f6c1ac7cfb"
+    },
+    "com/alensw/a/av.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/av.java",
+      "sha256": "30d17e2e991233a93bd36afaa41109069e8c20ea9257110b4d2bb19a4b0e28b3"
+    },
+    "com/alensw/a/aw.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/aw.java",
+      "sha256": "f145dbecccf50355243f71338df344ceb54c515e756074c73e843d088bdf3e14"
+    },
+    "com/alensw/a/ax.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ax.java",
+      "sha256": "9c5d25927f8c6091809b314e70fec67895df36553b99d9029a1ea9f3595c71d3"
+    },
+    "com/alensw/a/ay.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ay.java",
+      "sha256": "7935bca0348019a7c8d1b15a9ddc554caf7d6ca51cdbe19475d3eea464484bd4"
+    },
+    "com/alensw/a/az.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/az.java",
+      "sha256": "8064822183d581f73c51d02a2ffe779a2e7d507b2f1678db2239e7dd71c94575"
+    },
+    "com/alensw/a/b.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/b.java",
+      "sha256": "4d2cc7dbb46ec10b14419d1c568ccff83996ef7cfdbe16f91158b0fedb019d24"
+    },
+    "com/alensw/a/ba.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/ba.java",
+      "sha256": "138bf6efd0967b1305290506e9278804604b2a81a04ff8f8a949edbd140b8563"
+    },
+    "com/alensw/a/bb.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/bb.java",
+      "sha256": "9bca7e4cfd34eaff83230e2dba984d7e1a9fae7db95ca2c947799595c5b338f6"
+    },
+    "com/alensw/a/bc.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/bc.java",
+      "sha256": "e4d81bc99829a5e05510a8d3c0e613fbde7cc9f4ac4d16760ea77806e0099b35"
+    },
+    "com/alensw/a/be.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/be.java",
+      "sha256": "e88fda7c5c3e9f8d0da7c01ae65073851faeaba19e2305a1fa893d41f0fdaf50"
+    },
+    "com/alensw/a/bf.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/bf.java",
+      "sha256": "c5ba8459a271bdb0a884a5e8f5106198ee916cfeb09b7b2695dc72ac6c1d0e88"
+    },
+    "com/alensw/a/bg.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/bg.java",
+      "sha256": "dd93707a655a965cf22dc514d365c25ba35b197d6344273015ae86895e5bba76"
+    },
+    "com/alensw/a/bh.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/bh.java",
+      "sha256": "6f8d856174471d12eec322e0383f2ed35c9848dadeee7307870d40a894597258"
+    },
+    "com/alensw/a/c.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/c.java",
+      "sha256": "e24deefb20dd35e9a80f7722a165c764adb3a0d68b82eb252de468b0e2a4630f"
+    },
+    "com/alensw/a/d.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/d.java",
+      "sha256": "a224d50c70c5cc3d36ccd4d89f4700df00efc218db9ab9ef81c100610bb23648"
+    },
+    "com/alensw/a/e.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/e.java",
+      "sha256": "c6f96f7dcaee98e4051785b1061e8396f12d10e1f8af027ea545a48c411dcaea"
+    },
+    "com/alensw/a/f.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/f.java",
+      "sha256": "fc4eaef40c93008f80764479c6005530b436f889333910c9732a9495d7d7e031"
+    },
+    "com/alensw/a/g.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/g.java",
+      "sha256": "4dbcaf5564d92edd28e878093036d8744ce3d39a246099400526590718ea9cc9"
+    },
+    "com/alensw/a/h.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/h.java",
+      "sha256": "ab29cb044b270fd17f217693c4e13d58c7916e1f977b271f4a0f804e85afad91"
+    },
+    "com/alensw/a/i.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/i.java",
+      "sha256": "97e101094482588a7ef293e0e395fc371854116de14583bb04898e2b50912c8e"
+    },
+    "com/alensw/a/j.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/j.java",
+      "sha256": "4809cde5c9c578109a44651533e6d6c4d7b2d7a10032e02aa420c3af0a4f6b2c"
+    },
+    "com/alensw/a/k.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/k.java",
+      "sha256": "d43a162555f4b2a446bf78898a148783b49d3ed25221b5b86187575f7cc58e3b"
+    },
+    "com/alensw/a/l.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/l.java",
+      "sha256": "a930e07bbb4c847cc6702ab7700b05b12279ed0225cafc4ca27ebfc8732f661e"
+    },
+    "com/alensw/a/m.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/m.java",
+      "sha256": "212314af2628709d26807295a2774f460ed5c4c2b5aedfddc7d5f10e206c9708"
+    },
+    "com/alensw/a/n.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/n.java",
+      "sha256": "1b33ce5c0e8f83365d0d07b1d467baac068d159cd9012e129d60919cc76bd571"
+    },
+    "com/alensw/a/o.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/o.java",
+      "sha256": "367227a0d6e1a09e25079663d6a626272d666c84374b03a21b95181733109460"
+    },
+    "com/alensw/a/p.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/p.java",
+      "sha256": "42ec27227947de3db49380fb51eb4c36c7e8b6843310fc6640f558beda99150c"
+    },
+    "com/alensw/a/q.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/q.java",
+      "sha256": "bbbb749b058f06c524c82b950f30825979b650f7c68b3638c1849965fed574c5"
+    },
+    "com/alensw/a/r.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/r.java",
+      "sha256": "e4bf3cd60f6fa121fd096af7e6243aac9a42893d513aa332d3f1bd03257574ee"
+    },
+    "com/alensw/a/s.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/s.java",
+      "sha256": "0724a46d3c8841e79187927dcd0002094fb5192737881fd64daa9f78a2ee9c25"
+    },
+    "com/alensw/a/t.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/t.java",
+      "sha256": "5ffce6f85d5088fe67c43057a97cab48ebf144041191049858894670dc5a6989"
+    },
+    "com/alensw/a/u.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/u.java",
+      "sha256": "6861efb213e342231b3846b6e1173382d493177f40cfb401be411ea9173f8754"
+    },
+    "com/alensw/a/v.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/v.java",
+      "sha256": "e494be530f31fac92d450dcd350aa7d6b2389b8ca8c7cc2d2820d3951f3cf22b"
+    },
+    "com/alensw/a/w.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/w.java",
+      "sha256": "d4cef303e6422ccb76534ebdb0ac69d2b16e48db369f74ffbae7baf034225a6b"
+    },
+    "com/alensw/a/x.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/x.java",
+      "sha256": "1e05ae3fdcbcb2594fe21d45041df04d49f2f628648c7dded36ebb44561d1f1c"
+    },
+    "com/alensw/a/y.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/y.java",
+      "sha256": "9060adcc5ed8379f2cc1a55d897d9ffaad3ada34515fe3b98a3f74a7435feef2"
+    },
+    "com/alensw/a/z.java": {
+      "source": "rust/progressive/task409-src/com/alensw/a/z.java",
+      "sha256": "079eee0a5bbab52f2e80b2a6429792b59cd9e1f9201e04eee678dc0900cc339e"
+    },
+    "com/alensw/b/a/a.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/a/a.java",
+      "sha256": "6f9e16e863c328ab87307a877decf17cd8f659dcdd7d907239adb84f2dc50140"
+    },
+    "com/alensw/b/a/b.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/a/b.java",
+      "sha256": "2059ab293ca44a646a90d866f52da7386b097f1bffe6d5704fbb9c6f8bfd3ed1"
+    },
+    "com/alensw/b/a/c.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/a/c.java",
+      "sha256": "8525fe479175d72216507e5c5b015fb78e44b5c8613fb044132cb1290a0f28d3"
+    },
+    "com/alensw/b/a/d.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/a/d.java",
+      "sha256": "fe8385600bd9af7506c09322001877c82f4275db21245bb9e4275c3c04f613e8"
+    },
+    "com/alensw/b/a/e.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/a/e.java",
+      "sha256": "f1c077f17f0fbd3a8b280ce11eb5638b8a2b5a6d60d7d084eeb1c59c47ff874c"
+    },
+    "com/alensw/b/a/f.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/a/f.java",
+      "sha256": "cf720847f932c4cd4a530bf2738aa4e7e82e5c71f328b745cb16fc109ba6f9ba"
+    },
+    "com/alensw/b/a/h.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/a/h.java",
+      "sha256": "8261e6f61e256ce691316c470e3029dcc1035b4db59749e7085ef671e66fd5b2"
+    },
+    "com/alensw/b/a/i.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/a/i.java",
+      "sha256": "439dd165569d99623e57fed05d6992675f854565b37feec0f93b7c77cb8d99ba"
+    },
+    "com/alensw/b/b/a.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/b/a.java",
+      "sha256": "5392b769d4a1b21d9a78652e39ad51f94f283f3f507578f97ca257b8b2cd78ac"
+    },
+    "com/alensw/b/b/b.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/b/b.java",
+      "sha256": "30626aa6b49077ceb3a8f4bc7bf7ca009075b42ddd68f8dc82e0ff5bd2e0a0d7"
+    },
+    "com/alensw/b/b/c.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/b/c.java",
+      "sha256": "3e7296c76c51798814cb0887f1dc9ef92cad99646336e6623010abb05dda58c4"
+    },
+    "com/alensw/b/c/a.java": {
+      "source": "rust/progressive/task407-src/com/alensw/b/c/a.java",
+      "sha256": "23f27024471d14ddf86e77a3f15920e4466a8cc72b5dd3674c7ba1fded8797fe"
+    },
+    "com/alensw/b/c/b.java": {
+      "source": "rust/progressive/task407-src/com/alensw/b/c/b.java",
+      "sha256": "f10cdbabdbdd05c50090085336157ede67c4f4ee706b65a8592e485c450f36fe"
+    },
+    "com/alensw/b/c/c.java": {
+      "source": "rust/progressive/task407-src/com/alensw/b/c/c.java",
+      "sha256": "269bc41acbd9141640826234b7aac2b546cb2389dbe8a3fe438b9de907cc5a85"
+    },
+    "com/alensw/b/c/d.java": {
+      "source": "rust/progressive/task407-src/com/alensw/b/c/d.java",
+      "sha256": "e72ac070e7d0f13c931b785918de0675ae5603e6f2dd93ee6cdd38b1512193fd"
+    },
+    "com/alensw/b/c/e.java": {
+      "source": "rust/progressive/task407-src/com/alensw/b/c/e.java",
+      "sha256": "80ffd2a57fc328554d1bd1caa6ceec0f66b6ff4e8ac75399530a2e4fa6695513"
+    },
+    "com/alensw/b/c/f.java": {
+      "source": "rust/progressive/task407-src/com/alensw/b/c/f.java",
+      "sha256": "59dc934d41a5a222e5253d0757012482b2c690f21a0410650a1792c2aec49459"
+    },
+    "com/alensw/b/c/g.java": {
+      "source": "rust/progressive/task407-src/com/alensw/b/c/g.java",
+      "sha256": "118eca21027453917e1ad10436c15b982a6592c9370d54ba53aca5a4a75a9777"
+    },
+    "com/alensw/b/c/h.java": {
+      "source": "rust/progressive/task407-src/com/alensw/b/c/h.java",
+      "sha256": "66c3fd03dd7bba4fb956ee6ed8547cca94d1a60912ce558c04ca7a18a31972f8"
+    },
+    "com/alensw/b/d/c.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/d/c.java",
+      "sha256": "17a9e16c1142b1e363abec2c31cd09260ce55c7fbd61fcdfb562e84fa0899206"
+    },
+    "com/alensw/b/d/f.java": {
+      "source": "rust/progressive/src/com/alensw/b/d/f.java",
+      "sha256": "ce9422d7465d6058007232f072bda14a9d8b3a16fd0a5ea5d32219fad33e8df1"
+    },
+    "com/alensw/b/d/g.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/d/g.java",
+      "sha256": "1bd96782ea9bc45539836882bb5d2fb029a04052ef38f7ba36ae890d7151323a"
+    },
+    "com/alensw/b/f/a.java": {
+      "source": "rust/progressive/src/com/alensw/b/f/a.java",
+      "sha256": "22a4b127ef64d678a6fb4342547eee6f5c398b5060509be043cfbc2382557798"
+    },
+    "com/alensw/b/f/b.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/f/b.java",
+      "sha256": "8f20e58eba870fefa5f5d2ef2548ec146e7b9e773d8f0a797dd27b97c5efe0d9"
+    },
+    "com/alensw/b/f/c.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/f/c.java",
+      "sha256": "a8a5d0d252ab6161a81b712fe35f63456461a3289051863c5c7a991f41ef666a"
+    },
+    "com/alensw/b/f/d.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/f/d.java",
+      "sha256": "4193e655fb24f9bd420255d3251b646929a59cc9c1eaa6e9705720d603a11a0f"
+    },
+    "com/alensw/b/g/a.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/a.java",
+      "sha256": "067ffd9d14198f46ee85cac16f94108ccd2777de4d0ec79875b736c922bf9ebd"
+    },
+    "com/alensw/b/g/b.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/b.java",
+      "sha256": "5f24c041c676378a838f941a60b5f4ade875d0c25ff0423c9128697f6243caad"
+    },
+    "com/alensw/b/g/c.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/c.java",
+      "sha256": "f7a5342a1def856021aa149f95eb46b2b297824c2e849c644c3af8b0a324a441"
+    },
+    "com/alensw/b/g/d.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/d.java",
+      "sha256": "d4c4e44001cd47d18c35eeca005fc27eecd8b3b636c4aea8d93b3b20bc75bcaf"
+    },
+    "com/alensw/b/g/e.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/e.java",
+      "sha256": "326c147b30d821155fcfca06db536ee2b378be6ad90e89781091ee6612add525"
+    },
+    "com/alensw/b/g/f.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/f.java",
+      "sha256": "243b190946d8a97ee5e1360e92e94fe43a969f93b055641a87e3ed631c142ca5"
+    },
+    "com/alensw/b/g/g.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/g.java",
+      "sha256": "18ed8777cfe80fe8b705d9839f35312422757b0c66a2ec13a98cf5d7d227b118"
+    },
+    "com/alensw/b/g/h.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/h.java",
+      "sha256": "9c4e9dbdcdb89c15daec0a8f4c87e9f3ff62dc4a08cfbff3195826e5628a8bbd"
+    },
+    "com/alensw/b/g/i.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/i.java",
+      "sha256": "0911e9fdddef40006b7f5ea346e510325d9c9786dc042d04b37f7e79593749ad"
+    },
+    "com/alensw/b/g/j.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/j.java",
+      "sha256": "1f135a8dda2439fe3c5d4323d27a216b2ee03a0b8ab4f89b3ab237cce047fd14"
+    },
+    "com/alensw/b/g/k.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/k.java",
+      "sha256": "ca34b93e5b96e973b71c555159a3da317c996f1c6dc285d235254c20b7f4d7c9"
+    },
+    "com/alensw/b/g/l.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/l.java",
+      "sha256": "c7d15b66ccab2cc278d725d7981abd60789fa33e7a0728ba1355c9ba19b69698"
+    },
+    "com/alensw/b/g/m.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/g/m.java",
+      "sha256": "c71f7092479fcaf13c85aec14bfacb7c66e258cab911099f40b6c257ac17da59"
+    },
+    "com/alensw/b/h/a.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/a.java",
+      "sha256": "fcf4aba3271215f10f150d1ea5a8d20cce6712aac86569c39b503bf00ab8b463"
+    },
+    "com/alensw/b/h/b.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/b.java",
+      "sha256": "60c9cb370dce622781e78dcb1cdff66c5cb71175209c0c9b2668a497796ac8b4"
+    },
+    "com/alensw/b/h/c.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/c.java",
+      "sha256": "51f1806ffceb246e8a8343b0a366222a906ea5c74d47054905b2e34b934ed1ce"
+    },
+    "com/alensw/b/h/d.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/d.java",
+      "sha256": "f9f6d980baa452eca0afa1e5dd92ab8fef0e3f0e2802ea751ad0be32ae84db15"
+    },
+    "com/alensw/b/h/f.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/f.java",
+      "sha256": "422ea3a06b113751e303192bfafd1b39261e0d95da1d97c8c96aff5228c366d0"
+    },
+    "com/alensw/b/h/g.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/g.java",
+      "sha256": "70abc69e11b112e43cf885c7298dd86fc492059a7a6c61515bce3fd12806361d"
+    },
+    "com/alensw/b/h/h.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/h.java",
+      "sha256": "188a56d0c95665fc53eae620e0f8a9e634efaada2d39ebb2de10ff78b98260bb"
+    },
+    "com/alensw/b/h/i.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/i.java",
+      "sha256": "cbb0bdc0aef6098393827a402e0aa677e3ecb6b8a352516e8101dbafec39adff"
+    },
+    "com/alensw/b/h/j.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/j.java",
+      "sha256": "f12e7c0e76d81b9c30c94624ed00c2a267f868a36995e351714aee4a42c3eafe"
+    },
+    "com/alensw/b/h/k.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/k.java",
+      "sha256": "61ea7755acc0aa033d93ae39497f252d279421fd7d3c8b1c49f731e5dc0fc6eb"
+    },
+    "com/alensw/b/h/l.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/l.java",
+      "sha256": "2bebf3f0cb198ee2dac4059704d7fd5f6346c2b7bc38ff6a161271569e5edccd"
+    },
+    "com/alensw/b/h/m.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/m.java",
+      "sha256": "045db04132ed5ae64156362f8e15e842efe4626ea1bf670d274a29275dee8cf1"
+    },
+    "com/alensw/b/h/n.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/n.java",
+      "sha256": "00ab131aed2ea18d9b2e41076b1f8791a5f97dd50970710f4770f3a072643c98"
+    },
+    "com/alensw/b/h/o.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/o.java",
+      "sha256": "10b8a438fc98ab7189fe616d6f209cebaeed2955d234b4e75be6d2298b921073"
+    },
+    "com/alensw/b/h/p.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/p.java",
+      "sha256": "0f9348247a96ebd0a4fd94df93f83266f377759948411aa7ecf6616c90461994"
+    },
+    "com/alensw/b/h/q.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/h/q.java",
+      "sha256": "5b03fac511eb9a185c8fa4a09fe69541a68b6c529a2ecf2546ddb5bc5ea7257f"
+    },
+    "com/alensw/b/i/a.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/i/a.java",
+      "sha256": "adf70239657c0b9ca814a6ef32020784661e33a3bcee01dcd8afad911d2e212b"
+    },
+    "com/alensw/b/i/b.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/i/b.java",
+      "sha256": "60f8488164b46c7ef7a73bd0abd1e7cffac58bb7dd3f51081a71af4c8b547a76"
+    },
+    "com/alensw/b/i/c.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/i/c.java",
+      "sha256": "b8d9e104bfd5064a53992392f8962582d07b7398690bf45efd2c68f71787fab4"
+    },
+    "com/alensw/b/j/a.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/j/a.java",
+      "sha256": "bf14230f9cceac06fd678c9c483ec164561db98e7113cde88d8c5622caa1ae4a"
+    },
+    "com/alensw/b/k/a.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/a.java",
+      "sha256": "8779865f97515027ce1f361f26a5fa5abbab81ff772898f4f8e40c3fda544652"
+    },
+    "com/alensw/b/k/b.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/b.java",
+      "sha256": "bb7fde6506e91b11b0ad88f192dda292d140d90f52440d133f35bf763a7c329d"
+    },
+    "com/alensw/b/k/c.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/c.java",
+      "sha256": "f345ce8688832d98d6641d7d8a79c9ce1d20a293863f4eecdfa014a9f564b710"
+    },
+    "com/alensw/b/k/d.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/d.java",
+      "sha256": "4ab449120a0785f5d1e57e7be8250553071df544c6688b2e0d6f0db0d0f9ab5f"
+    },
+    "com/alensw/b/k/e.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/e.java",
+      "sha256": "7c517f7ee7ca801ec3b47e8309daf267a7b20a8e032bfdc5de63e4b4d833dfe4"
+    },
+    "com/alensw/b/k/f.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/f.java",
+      "sha256": "ed667c0f965954356c38e0e7d901521802a92dc0fef5c99023dbffe03a90dc43"
+    },
+    "com/alensw/b/k/g.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/g.java",
+      "sha256": "a8a88e813edbb1f4521b09751b67d34d5a5a3304480dc8afa42dcfa0aaeea242"
+    },
+    "com/alensw/b/k/h.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/h.java",
+      "sha256": "4c1163604159f95b2d89e9bec289f2d3b0cb14d6a566712fa78d927e8c183248"
+    },
+    "com/alensw/b/k/i.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/i.java",
+      "sha256": "1495aa61f6f1fbf8d910c3cde77f6505eb13d646af1762ee17bde501ca63b386"
+    },
+    "com/alensw/b/k/j.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/j.java",
+      "sha256": "322fcae366e6ca8d3c496725aaf7c080e355a7a90ead6eb218472b4047065e81"
+    },
+    "com/alensw/b/k/k.java": {
+      "source": "rust/progressive/task408-src/com/alensw/b/k/k.java",
+      "sha256": "66f1fbeb681a231d7cc92dc724533ad580e8ca40795d66d54dcddaf1699e4551"
+    },
+    "com/alensw/b/l/a.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/l/a.java",
+      "sha256": "f4b0a23180d3545cc77ba6fd30d00d300661ecefe4402038e3913fc86a65a093"
+    },
+    "com/alensw/b/l/b.java": {
+      "source": "rust/progressive/task407-src/com/alensw/b/l/b.java",
+      "sha256": "b9c210d8531027a303ba66c95e4cae8816d4b68d67baa8b3115a3b7934d438bd"
+    },
+    "com/alensw/b/l/c.java": {
+      "source": "rust/progressive/task406-src/com/alensw/b/l/c.java",
+      "sha256": "03ca0fcf1764b841718306b7e9f38522ebea95754320cf4e2e7430257d7002ca"
+    },
+    "com/alensw/bean/CommonFile.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/CommonFile.java",
+      "sha256": "f688298e18b65c414a43eaf74ce631b955845d32cb6172e67f4ec763cc005bf3"
+    },
+    "com/alensw/bean/CommonFolder.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/CommonFolder.java",
+      "sha256": "000212ce4f8675d9c3f6e61551b432a04c789b5f36d55e01f220e46038d877c4"
+    },
+    "com/alensw/bean/CommonRoot.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/CommonRoot.java",
+      "sha256": "1579e050f0dd168fa345f5e6a5f41e35d3c12ca872144d989ea59a7089ae6185"
+    },
+    "com/alensw/bean/DocumentFile.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/DocumentFile.java",
+      "sha256": "be88d1757ec5d63a763ba7220fc3bd217fd43dde08aee8fba07199bf9086d992"
+    },
+    "com/alensw/bean/DocumentFolder.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/DocumentFolder.java",
+      "sha256": "c72886389420a81ac82c1d928648423ed9370e60920fabc9a45305f2617888a2"
+    },
+    "com/alensw/bean/DocumentRoot.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/DocumentRoot.java",
+      "sha256": "f7289848a3b159c1b13887295916b7b6313277c37a9a10034b5aed21b60088a3"
+    },
+    "com/alensw/bean/LocalFile.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/LocalFile.java",
+      "sha256": "ffb0b07d2c40aee57c6c2c2fa4587bee84a4762561c483c57f922a1083b5803f"
+    },
+    "com/alensw/bean/LocalFolder.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/LocalFolder.java",
+      "sha256": "d50239651e4d6bcd04aaffe2f37714ab165fa39ad7664d9c36b88639640d7bbf"
+    },
+    "com/alensw/bean/MediaStoreFile.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/MediaStoreFile.java",
+      "sha256": "a6b360ea049a14081e988ec2a54f3b65a1262a1c0642870250dfacae0d1a54b5"
+    },
+    "com/alensw/bean/MediaStoreFolder.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/MediaStoreFolder.java",
+      "sha256": "6e57e7440e0134d39e36c401d05dfc1beb9abc3569c8acdb296a330892d723cb"
+    },
+    "com/alensw/bean/MediaStoreRoot.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/MediaStoreRoot.java",
+      "sha256": "05046a9efd496a047705bf5c7e23c47a6fff1d2b47d730356e86ba17c1ca5e48"
+    },
+    "com/alensw/bean/UriFile.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/UriFile.java",
+      "sha256": "9a5bc76e5a0b210d530c4b7f46ff7b9a20983b89cf87ff24f41a2c85a0bc6c37"
+    },
+    "com/alensw/bean/a.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/a.java",
+      "sha256": "38a614464bbc4e3fcb682b6dfc34e5ab94c1440ef0ade795caad64352f167754"
+    },
+    "com/alensw/bean/b.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/b.java",
+      "sha256": "14309831bb1e0630f4adcf37e8608eeb1f64bdbfa6c4e2c9b96ad1d56f7f4b47"
+    },
+    "com/alensw/bean/c.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/c.java",
+      "sha256": "5ba669766d7bd262080922cb3b54dc122eea87572750388fa39ffa3efcb81739"
+    },
+    "com/alensw/bean/d.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/d.java",
+      "sha256": "0681626465c1b64d90a0057a550571f1282a722a58d24d437859ef48df8afcf2"
+    },
+    "com/alensw/bean/e.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/e.java",
+      "sha256": "fa58cb5b97ee15f179b335ae1358f11c72842d307614de0b2f89b59bf69dd85a"
+    },
+    "com/alensw/bean/f.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/f.java",
+      "sha256": "ccc1428225491c6a2e3bb017ac64192f485a40fdfcc70239b8df9cb012700e3a"
+    },
+    "com/alensw/bean/g.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/g.java",
+      "sha256": "777ba2adf83eb03df43df84baa0463816ad5e1d20adac355491330cc168bfbe2"
+    },
+    "com/alensw/bean/h.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/h.java",
+      "sha256": "26bd0da25a08f6b9cf9457db4b21b069014cd3e22e1184d62c128f94bf4a7073"
+    },
+    "com/alensw/bean/i.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/i.java",
+      "sha256": "8e6f8602657c99fae9d5447fa4c869b7f7018d5410472ace694879ebba498791"
+    },
+    "com/alensw/bean/j.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/j.java",
+      "sha256": "f6396c6fe461417ab6972ab27fc8e0f4ddb6ed2268437d91a938f111a933c592"
+    },
+    "com/alensw/bean/k.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/k.java",
+      "sha256": "077f916ea666aee5ec87ffbb6879537fc304a7ec949b84e4725e31f0149188e2"
+    },
+    "com/alensw/bean/l.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/l.java",
+      "sha256": "8c07fd5a37caca93b63d2e993d522b31987f8c2b94344a309319d86d5e740f34"
+    },
+    "com/alensw/bean/m.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/m.java",
+      "sha256": "7fd188a044e9e93e37a6737a442dde66d3b9d6e3b46e663202c4736610fa4a4b"
+    },
+    "com/alensw/bean/n.java": {
+      "source": "rust/progressive/task407-src/com/alensw/bean/n.java",
+      "sha256": "2bddfcfc62c001a856a32c90c5a7576a6850800a7d7e228b2f1180efe94bccbb"
+    },
+    "com/alensw/jni/AnimationFormats.java": {
+      "source": "rust/progressive/src/com/alensw/jni/AnimationFormats.java",
+      "sha256": "6a71fd5d06f31c16aa670ebab78808f80bbb9e1c3fcfcb11753fb4a3b013de83"
+    },
+    "com/alensw/jni/AnimationPlayback.java": {
+      "source": "rust/progressive/src/com/alensw/jni/AnimationPlayback.java",
+      "sha256": "13740413d2a983861e51541f43445939e2a4fb1ca3a9d78015f757c5674c8513"
+    },
+    "com/alensw/jni/BigmeScreensaver.java": {
+      "source": "rust/progressive/src/com/alensw/jni/BigmeScreensaver.java",
+      "sha256": "89bd99dbecc32a98f2d6db6b1fac9c2e3df6931bd19f52ffb9eb1fd8fff20ffd"
+    },
+    "com/alensw/jni/BooxScreensaver.java": {
+      "source": "rust/progressive/src/com/alensw/jni/BooxScreensaver.java",
+      "sha256": "0da0902df3728120da85784b0378766c286f7e83a5f63e5c936556fe5547e80e"
+    },
+    "com/alensw/jni/CallerPlatform.java": {
+      "source": "rust/android/src/com/alensw/jni/CallerPlatform.java",
+      "sha256": "ef1c214b1c04161f4a83cd31a3cd52ddac444e2c121cf96fd1f870f50c778056"
+    },
+    "com/alensw/jni/CompatIntents.java": {
+      "source": "rust/progressive/src/com/alensw/jni/CompatIntents.java",
+      "sha256": "50b3cfed9e0e2fccf84eaa647944d582839c5a46d7f1ba2147912842afbf787a"
+    },
+    "com/alensw/jni/DateSort.java": {
+      "source": "rust/progressive/src/com/alensw/jni/DateSort.java",
+      "sha256": "6d96a5ffeff0eb25c3db9dde2b98af47e0b20bbcc7eb0a3f32c27c5b3abf2a10"
+    },
+    "com/alensw/jni/DeleteTiming.java": {
+      "source": "rust/progressive/src/com/alensw/jni/DeleteTiming.java",
+      "sha256": "6b145c952157bd943a4e4e891e2cd548a19c1cb5c54598f273237b66bef4e3ea"
+    },
+    "com/alensw/jni/EinkDecode.java": {
+      "source": "rust/progressive/src/com/alensw/jni/EinkDecode.java",
+      "sha256": "d80a92f5e3f7f1e5841b9b74d6d75cf36a56d2a7ff3adafd36c951f2f335970b"
+    },
+    "com/alensw/jni/EinkPreference.java": {
+      "source": "rust/progressive/src/com/alensw/jni/EinkPreference.java",
+      "sha256": "12313a6fbbace386299c5e8989280f01dc17f4a0dca3d47293918367faa0b54e"
+    },
+    "com/alensw/jni/EinkRender.java": {
+      "source": "rust/progressive/src/com/alensw/jni/EinkRender.java",
+      "sha256": "3a760b962c5ff1c5b1f643c3203e404eb6352a7f8b095e1f5e1dbd6a99d3a29c"
+    },
+    "com/alensw/jni/EinkResample.java": {
+      "source": "rust/progressive/src/com/alensw/jni/EinkResample.java",
+      "sha256": "76ff4d0a194c8e2fa9c11883da5894cf08a5009e53e4b5c0d61ed1e7f98f2803"
+    },
+    "com/alensw/jni/FastMediaDelete.java": {
+      "source": "rust/progressive/src/com/alensw/jni/FastMediaDelete.java",
+      "sha256": "3e6e16694b6b9a07bb07d7bd4f9d0cdac938d2c9d615e17637759ee5c9f88d83"
+    },
+    "com/alensw/jni/FileDelete.java": {
+      "source": "rust/progressive/src/com/alensw/jni/FileDelete.java",
+      "sha256": "abd4490535515333ed64d2c5e57b7fbad20b8bde26b59b8e9a56f10fa59bce88"
+    },
+    "com/alensw/jni/FolderDelete.java": {
+      "source": "rust/progressive/src/com/alensw/jni/FolderDelete.java",
+      "sha256": "83c51263f8942d50e3ab800aba491990cecd3ebccda97e079ee36a4981abf85c"
+    },
+    "com/alensw/jni/FolderObservers.java": {
+      "source": "rust/android/src/com/alensw/jni/FolderObservers.java",
+      "sha256": "ee0f8c454c6563c14a58dd2c8eece32fb936d5ef506fe3d6a2eeb7e010115919"
+    },
+    "com/alensw/jni/FolderPathUi.java": {
+      "source": "rust/progressive/src/com/alensw/jni/FolderPathUi.java",
+      "sha256": "db7b20e48fd1f5be71039fb5e0c8f07a71cfb5d6bdbbf77e856f78718e8aefb9"
+    },
+    "com/alensw/jni/GenericScreensaver.java": {
+      "source": "rust/progressive/src/com/alensw/jni/GenericScreensaver.java",
+      "sha256": "c9ebdcd895a78f45dd78e8203a082236659c5367feee141170df9fe4024fa96e"
+    },
+    "com/alensw/jni/GrantFileProvider.java": {
+      "source": "rust/progressive/src/com/alensw/jni/GrantFileProvider.java",
+      "sha256": "bb54355347f64a30631de22fa8329b9bfb8147f9371f2a89881d2bb419489d88"
+    },
+    "com/alensw/jni/JniUtils.java": {
+      "source": "rust/progressive/src/com/alensw/jni/JniUtils.java",
+      "sha256": "d205767485c0a3913cdeb6493ada976371b61235f17bc5a64be9f0e2ef35a066"
+    },
+    "com/alensw/jni/LockCredentials.java": {
+      "source": "rust/progressive/task406-src/com/alensw/jni/LockCredentials.java",
+      "sha256": "24cc67233823b63b310f7229374fddde94d6dc9f8b9975e84d5a0bf9b75efa22"
+    },
+    "com/alensw/jni/MediaCleanup.java": {
+      "source": "rust/progressive/src/com/alensw/jni/MediaCleanup.java",
+      "sha256": "c18833f2efbf89123e50e890fc91b211833e0a2b7c64d26cc931d5acc2e4b5cb"
+    },
+    "com/alensw/jni/MediaDates.java": {
+      "source": "rust/progressive/src/com/alensw/jni/MediaDates.java",
+      "sha256": "60ca42bbe24d6b4baf462fafbb903642c5af9707e8f03d6ccb7d552773050eb2"
+    },
+    "com/alensw/jni/MenuLayout.java": {
+      "source": "rust/progressive/src/com/alensw/jni/MenuLayout.java",
+      "sha256": "768a7aaeb59a8a3a352804441d29f2eb4c0b738aebef4f2bd7e90c62639637a5"
+    },
+    "com/alensw/jni/ModernShare.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ModernShare.java",
+      "sha256": "5d760236849b372f01e9d0e16e0c9f653cb35f3eae3506abc7b1f8e27f4e2f29"
+    },
+    "com/alensw/jni/PageIndicator.java": {
+      "source": "rust/progressive/src/com/alensw/jni/PageIndicator.java",
+      "sha256": "280df54b7b147ebe62b4a6d71106f0974b3bc5e0f993756dea8c55529c5e9faf"
+    },
+    "com/alensw/jni/PlatformCompat.java": {
+      "source": "rust/progressive/src/com/alensw/jni/PlatformCompat.java",
+      "sha256": "e00eaa551ad3e5c8749966a41691537c5dfb30f3c119889c5a704536fa3d93e8"
+    },
+    "com/alensw/jni/QuickPicExif.java": {
+      "source": "rust/progressive/src/com/alensw/jni/QuickPicExif.java",
+      "sha256": "0ac0c11909eeb5ca9ae31cf62d6e6a92a2dfe2c237a011bb9721f41ce0c3955f"
+    },
+    "com/alensw/jni/ReaderMode.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ReaderMode.java",
+      "sha256": "8f884ab2b17ba778241132dca599ebf321b81b155d98f5497c6c8fb9ddf8422a"
+    },
+    "com/alensw/jni/RustAlbumList.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustAlbumList.java",
+      "sha256": "a24ddf9a7cdfd5004cab9dcea0a7aa319a7c1cc9535d8590c83be225209b8308"
+    },
+    "com/alensw/jni/RustDateSort.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustDateSort.java",
+      "sha256": "6aac4292ef84d32cb7570e561c592aff4fe2165e98747f86ee08a6cb15bf33f1"
+    },
+    "com/alensw/jni/RustDates.java": {
+      "source": "rust/android/src/com/alensw/jni/RustDates.java",
+      "sha256": "47193dbee1f6fced1c95b10cd61b022d7507d43f44fa4feaeb60dce3406229f5"
+    },
+    "com/alensw/jni/RustEink.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustEink.java",
+      "sha256": "f9054ac940b06887aad2d279bfc262c0e9b62184bc768417c817c795afe5f275"
+    },
+    "com/alensw/jni/RustFileOps.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustFileOps.java",
+      "sha256": "445e8507f2714c2050bdf01f13d5f59039e0d3088cbdd6d221335c1d2ccb7b65"
+    },
+    "com/alensw/jni/RustFolderCache.java": {
+      "source": "rust/android/src/com/alensw/jni/RustFolderCache.java",
+      "sha256": "e8a8dd404bd306dc4d70a202efe74550e17e57283ce9f872c2e826cd111921e1"
+    },
+    "com/alensw/jni/RustFolderInspection.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustFolderInspection.java",
+      "sha256": "5c5d75e6bcb87989848060e4d3f4c5bccf3b1a4c22149b7c384323ce91182f53"
+    },
+    "com/alensw/jni/RustImageScheduler.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustImageScheduler.java",
+      "sha256": "e78e814dbb9c0d138338b6fa2e7a9633d2e553748d3a50651e8766f957b161ff"
+    },
+    "com/alensw/jni/RustLocalReader.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustLocalReader.java",
+      "sha256": "350c7ec0f605989261a3144ce97eb2af828d9ac0cdc209b40b91e4b92281cd90"
+    },
+    "com/alensw/jni/RustNameSort.java": {
+      "source": "rust/android/src/com/alensw/jni/RustNameSort.java",
+      "sha256": "0fe8aa12fa3759ab4805639cfc61e9a8d7a1fd845c710d2b75b34718f5682a02"
+    },
+    "com/alensw/jni/RustOrdinaryReader.java": {
+      "source": "rust/android/src/com/alensw/jni/RustOrdinaryReader.java",
+      "sha256": "ed54311500e43be1c8a760865d0df34102792bee055673d64c20624468f7fcde"
+    },
+    "com/alensw/jni/RustPageList.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustPageList.java",
+      "sha256": "3f9f390a111082ba6bad0536e7d724e1304c95a8f568a93c85ba14493470d676"
+    },
+    "com/alensw/jni/RustPictureCache.java": {
+      "source": "rust/android/src/com/alensw/jni/RustPictureCache.java",
+      "sha256": "3d198e15c761577ecbf5bb94a910c5a1be71ad1db61f369ff60e652390b4edee"
+    },
+    "com/alensw/jni/RustReader.java": {
+      "source": "rust/android/src/com/alensw/jni/RustReader.java",
+      "sha256": "20370c1947cd2e7e107cb796edce27fa6f58b90ca1a61b2a13674b76a63b641a"
+    },
+    "com/alensw/jni/RustScanPriority.java": {
+      "source": "rust/android/src/com/alensw/jni/RustScanPriority.java",
+      "sha256": "69be96c0ba764dc299fb5ac95f74e92029dda6ba576c35d4850d5d3d0844cc24"
+    },
+    "com/alensw/jni/RustScannerEntry.java": {
+      "source": "rust/android/src/com/alensw/jni/RustScannerEntry.java",
+      "sha256": "e9f4420534953294a97f1b46312dc9e1da95b15f6d61cdbafafad3070fbdae02"
+    },
+    "com/alensw/jni/RustScreensaverGeometry.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustScreensaverGeometry.java",
+      "sha256": "aea0360eadede2d8b68140871136eec1b7117975d0cbaec0c9a14287a53885df"
+    },
+    "com/alensw/jni/RustSearch.java": {
+      "source": "rust/android/src/com/alensw/jni/RustSearch.java",
+      "sha256": "88425cad6a80a36ad8ac2bf7a17906331f54ee621924e0449f592a97e2fbdac8"
+    },
+    "com/alensw/jni/RustSlideshow.java": {
+      "source": "rust/android/src/com/alensw/jni/RustSlideshow.java",
+      "sha256": "a905b4fe68cc95c556fd790c58754ab9e10a53e19ddf9089fa478a28967d832b"
+    },
+    "com/alensw/jni/RustThumbnailCache.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustThumbnailCache.java",
+      "sha256": "d322a4a44c507f74ccb395a3290f924d5f1dae857b55de55af2a2e5cb3bacf91"
+    },
+    "com/alensw/jni/RustThumbnailQueue.java": {
+      "source": "rust/progressive/src/com/alensw/jni/RustThumbnailQueue.java",
+      "sha256": "1a5f4487e85e63b41b87b0b5b9ee11c9b376edf9eb2eaa86295a8cb7311fe8a2"
+    },
+    "com/alensw/jni/SafTree.java": {
+      "source": "rust/progressive/src/com/alensw/jni/SafTree.java",
+      "sha256": "4c330ec6d8c27c0d5c7d19c6fb1356d353d30e4e83bc4aa122677fc17428a1c3"
+    },
+    "com/alensw/jni/ScanPriority.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScanPriority.java",
+      "sha256": "2b083a9c6f36a3d6539dcd221878f37ee22da6e9c721862f5eb2706a6433149d"
+    },
+    "com/alensw/jni/ScreensaverCropActivity.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverCropActivity.java",
+      "sha256": "a80b2fd27edeab3f1865f1127397118df692449275d8ebd2896abd47807917ad"
+    },
+    "com/alensw/jni/ScreensaverDevice.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverDevice.java",
+      "sha256": "2683f6031e96060ca6cd96f9dab1cb5a49b9f4fb743c70df6363bd5bcbf9385a"
+    },
+    "com/alensw/jni/ScreensaverExport.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverExport.java",
+      "sha256": "1763427e439da8b6b753d45c9ab572ee689b04a0b98ec80ea5a959f2d15d106e"
+    },
+    "com/alensw/jni/ScreensaverFlow.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverFlow.java",
+      "sha256": "7cb376e3c7d8c777d3b9638adcf9d7c9439e011769678c3c328dab346026a3d5"
+    },
+    "com/alensw/jni/ScreensaverImage.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverImage.java",
+      "sha256": "27d2372838420a1ee6a1e718abb4f9b632cbfc122d560e2745d5aebbc6098655"
+    },
+    "com/alensw/jni/ScreensaverImportCopy.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverImportCopy.java",
+      "sha256": "592c289c2ec1a51e3d9ceb63ae957140ab8c1222f8dc1ebb15428774ee08bd16"
+    },
+    "com/alensw/jni/ScreensaverMenu.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverMenu.java",
+      "sha256": "b1d8fd196c6fcee29b86a0f79387f16c5f1e0a52bc45440228c3126f74f7fc3d"
+    },
+    "com/alensw/jni/ScreensaverOpener.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverOpener.java",
+      "sha256": "a1040a9a736cd7b868f65c2df1880cf4edc06ef965129efe2f733c0e6153505d"
+    },
+    "com/alensw/jni/ScreensaverOptions.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverOptions.java",
+      "sha256": "683e181a0b54a01b492d92b84bd828ca13e441ee3f836363846edd01792534b1"
+    },
+    "com/alensw/jni/ScreensaverPng.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverPng.java",
+      "sha256": "c0f5498fd2aa76067b9f8846d187dc88e343e5ed9952827e9ef4c7893a2edb6b"
+    },
+    "com/alensw/jni/ScreensaverPreference.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ScreensaverPreference.java",
+      "sha256": "1214b4e6dde44b2f3cf40931ed5abe7af91cea768453e3b6e3321e5f83a62ca6"
+    },
+    "com/alensw/jni/SearchDelete.java": {
+      "source": "rust/progressive/src/com/alensw/jni/SearchDelete.java",
+      "sha256": "eec18a80f34ebcc603e59e52988453599748ef7e8905880ae7fdfa9fc55867aa"
+    },
+    "com/alensw/jni/StorageRootPicker.java": {
+      "source": "rust/progressive/src/com/alensw/jni/StorageRootPicker.java",
+      "sha256": "404190774ff9e9367db199ea7dde5229fb6b6d374047bed65518cb5a3df29b8c"
+    },
+    "com/alensw/jni/StorageRoots.java": {
+      "source": "rust/progressive/src/com/alensw/jni/StorageRoots.java",
+      "sha256": "a91b1cd91083b132b22da9a8208cc766376a4d3bf223a87eb755a7df70b782d0"
+    },
+    "com/alensw/jni/StorageVolumesCompat.java": {
+      "source": "rust/android/src/com/alensw/jni/StorageVolumesCompat.java",
+      "sha256": "89cb4bf41a8fbb7d993e51855fbb4a8f574b72ea8e67a26522dcb4f6135b00cf"
+    },
+    "com/alensw/jni/SvgPath.java": {
+      "source": "rust/progressive/task406-src/com/alensw/jni/SvgPath.java",
+      "sha256": "f1ce4106b102cb4a472992a601c38fdd429217072bf22dfe3051675e2c81f312"
+    },
+    "com/alensw/jni/TapPageLayout.java": {
+      "source": "rust/progressive/src/com/alensw/jni/TapPageLayout.java",
+      "sha256": "9dc528e024bc42e7865326ab6b53a2f0c0d5d43d3beecc3630d604549c52af47"
+    },
+    "com/alensw/jni/TapPageNavigation.java": {
+      "source": "rust/progressive/src/com/alensw/jni/TapPageNavigation.java",
+      "sha256": "9b966878707bfc2337f532493047d5a10c10847cca71980024c08b1b0938138c"
+    },
+    "com/alensw/jni/TapPagePreference.java": {
+      "source": "rust/progressive/src/com/alensw/jni/TapPagePreference.java",
+      "sha256": "93a4016879155e0688ac7370bc91acac9c3b112918609e3829f3f80d8b32ad81"
+    },
+    "com/alensw/jni/ViewerControls.java": {
+      "source": "rust/progressive/src/com/alensw/jni/ViewerControls.java",
+      "sha256": "d69d4aa800f66716cc588be3d4b79f8326d68baef717a6705e7c4db183ab27d4"
+    },
+    "com/alensw/jni/WebPAnimation.java": {
+      "source": "rust/progressive/src/com/alensw/jni/WebPAnimation.java",
+      "sha256": "5a4a94e728aaaa01bd99149bde78d43f583be7e2e1ad15fe87379e8192bc7880"
+    },
+    "com/alensw/ui/a/ad.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/a/ad.java",
+      "sha256": "390a4cee9b768119352ad1359b22d048c9dddff00da694d3b2650e700ec2ea35"
+    },
+    "com/alensw/ui/a/ae.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/ae.java",
+      "sha256": "61936660053782fec57cfa864e50cf9b59c88d660932c17ebfecb7f655468c0f"
+    },
+    "com/alensw/ui/a/af.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/af.java",
+      "sha256": "05b323e72004394ea9ecd5bd58bca9c62d2efeef756f1428a93cabef91f43df4"
+    },
+    "com/alensw/ui/a/ag.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/ag.java",
+      "sha256": "7f9c4ad9387808cd6aaac20b97e492f7301f28ef1d4420005b5290a003a85dfb"
+    },
+    "com/alensw/ui/a/ah.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/ah.java",
+      "sha256": "62291e162165446720819cf586bd9d48f344ebd665dc3074252cb335fb7d7ebe"
+    },
+    "com/alensw/ui/a/ai.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/ai.java",
+      "sha256": "2b3c6ce0590b626d53639fa272d87a75de33b49de441e0db8c052d4f27bfe9f4"
+    },
+    "com/alensw/ui/a/aj.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/aj.java",
+      "sha256": "2bd0826238563f3f086d9917bef884b6895e62698d25aafa2c1dd5510f17ccef"
+    },
+    "com/alensw/ui/a/ak.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/ak.java",
+      "sha256": "7b7395024c32b00b13f7c0bcdab1a0e74c7ef22e2bc2c1fdefb4667b5032fd0c"
+    },
+    "com/alensw/ui/a/al.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/al.java",
+      "sha256": "a1526ff7b21b40f8707e57a08ef7db847d898549f89a35817e109ee5efe862d3"
+    },
+    "com/alensw/ui/a/am.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/am.java",
+      "sha256": "9e98866be925ce8c61dbb18d0505a9e5fa01b64e6a79e7583c402b624cf0f35b"
+    },
+    "com/alensw/ui/a/an.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/an.java",
+      "sha256": "7d6d633fc84f3f8771d162098d87fa38d1e4342c19a67c761362d69371eadd19"
+    },
+    "com/alensw/ui/a/ao.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/ao.java",
+      "sha256": "c2a6440c8d436e96ccfe0ec40764ed6d3893cc39da8a311d1092f1e5fd1bbdd0"
+    },
+    "com/alensw/ui/a/ap.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/ap.java",
+      "sha256": "24194af06b53979e542307ce3346a197113f4801f81a332d96254834c5ef2818"
+    },
+    "com/alensw/ui/a/aq.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/aq.java",
+      "sha256": "c2af3d84a8079306003340a74e5d9a29b557a1e7f7acaa6dbc152a7b3361a84a"
+    },
+    "com/alensw/ui/a/ar.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/ar.java",
+      "sha256": "f3b29f750646a224936125a95d07ec5cf9aba8cc57fe4e219a24b6848a3eaee8"
+    },
+    "com/alensw/ui/a/as.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/as.java",
+      "sha256": "034961b20fbeac609abfe7bbf4f80ee565473f346ff6e00581e3421d5a71a91b"
+    },
+    "com/alensw/ui/a/f.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/f.java",
+      "sha256": "d0e502f8f5970ce80a47f38debb9fcdf83f98c170e3e5845dc44ab5325ef79c3"
+    },
+    "com/alensw/ui/a/g.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/g.java",
+      "sha256": "543ae7dc7cebbadafc00b13b634cc7f6147ea5b71954c63394934ba787ba24b2"
+    },
+    "com/alensw/ui/a/h.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/h.java",
+      "sha256": "1ffb145d071be4ca6cfc03452500252043b6272dc128660bff1e379c784c010c"
+    },
+    "com/alensw/ui/a/i.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/i.java",
+      "sha256": "5ae042fdcfd7a610fbe0e1fb9cefd483dd9e4b7ad851acffa560cc0941895916"
+    },
+    "com/alensw/ui/a/j.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/j.java",
+      "sha256": "ca4fa94f971755fc86228a693ce907601d539ba18157d6628ff4e75c3f2799bc"
+    },
+    "com/alensw/ui/a/k.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/k.java",
+      "sha256": "0c82934698e87e6a9c14fe722a4a57031e980a6d3615d95e18c301fa1f1507e1"
+    },
+    "com/alensw/ui/a/l.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/l.java",
+      "sha256": "810adb83f4d1fc00ab3c45702b3edf902a53f6ba3dc18a029294cb16e82f0101"
+    },
+    "com/alensw/ui/a/m.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/m.java",
+      "sha256": "b5bd60a67d8398be638ce0782ab47c64bc79e7b2bc6f5bb59268ceb2df3f993a"
+    },
+    "com/alensw/ui/a/n.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/n.java",
+      "sha256": "706d56a04fcacfca81b8893da14871915c19dd997a8fda50b5f30b64f423c3e3"
+    },
+    "com/alensw/ui/a/o.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/o.java",
+      "sha256": "9541e7f1153118004b9024f279f2df283c6f0de6e4d36fca7c63d96ace72a312"
+    },
+    "com/alensw/ui/a/p.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/p.java",
+      "sha256": "f454ea8e0541576c7fbf00c4e48aeb5201fbde2cc709df642901a48b87e3a154"
+    },
+    "com/alensw/ui/a/q.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/q.java",
+      "sha256": "74c8e68ae567c613c1e3bd3ffa41575ce29930250c80fe5dc6b3dcecf1cdf1ce"
+    },
+    "com/alensw/ui/a/r.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/r.java",
+      "sha256": "4d575be0250d76ba644e00b878832c6aa0020fb9fca9211eb6be09a4661369d4"
+    },
+    "com/alensw/ui/a/s.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/s.java",
+      "sha256": "e39ee87b441c0acbf67ad2619e87b143ed4320442ea014fc2090f398a4ce0dc7"
+    },
+    "com/alensw/ui/a/t.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/t.java",
+      "sha256": "551e6c830b9baab2ba9b0f4b7ad46088f661a28051707a965a438be8ea269d1e"
+    },
+    "com/alensw/ui/a/u.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/u.java",
+      "sha256": "6429c48fb707e67c1958edf3ab39f7c4eb6eb0e7f7ea28585a4075e00ebb84f0"
+    },
+    "com/alensw/ui/a/v.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/v.java",
+      "sha256": "6f8656c670c2924e2ee9ea6db90385e3601d1b55282e71a342eafc81f6c94817"
+    },
+    "com/alensw/ui/a/w.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/a/w.java",
+      "sha256": "ffb203ed6618226e93084209e5c2797826695481b636e54af2bafcb36946f7bc"
+    },
+    "com/alensw/ui/a/x.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/a/x.java",
+      "sha256": "c4754edfdef117c922b17776b1bde56b35c9aad3dada5a833b7f54427e518983"
+    },
+    "com/alensw/ui/activity/MainPreference.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/activity/MainPreference.java",
+      "sha256": "ef075cdea2af44f2924b4d7c66865d2d41953a68ce5bea1b657542468912c30d"
+    },
+    "com/alensw/ui/activity/PathListActivity.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/activity/PathListActivity.java",
+      "sha256": "d9be7bba5019b3a71f6b3b41403ec3aff58c09d3a7d8c5487c7051d627c536ba"
+    },
+    "com/alensw/ui/activity/SelectThemeActivity.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/activity/SelectThemeActivity.java",
+      "sha256": "966a7f062f099c64493896b88f8cd1ebce2c41432d2584843c1f6bf886c87251"
+    },
+    "com/alensw/ui/activity/a.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/a.java",
+      "sha256": "2b185ec3b39c1ef5ca0ac2f3c1e80d8096b5e0f1eb2b42bfd15858c4cb2c2bd9"
+    },
+    "com/alensw/ui/activity/ao.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/ao.java",
+      "sha256": "3dc89dd5cf625e09fc354721c7efbe74051701c1b47557e9209e6641791a480f"
+    },
+    "com/alensw/ui/activity/ap.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/ap.java",
+      "sha256": "0c1d5dc0a2937d4c1141acdb9efc26660e539b603efe24d94e8cfbc3253a6e47"
+    },
+    "com/alensw/ui/activity/aq.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/aq.java",
+      "sha256": "eaca9b48f6ba0fd7339f35cfdcfe0db0a27b6496931eea45e22b3ced9844dada"
+    },
+    "com/alensw/ui/activity/ar.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/ar.java",
+      "sha256": "266d4b92e9fbf2b3cdbc60d1c83652e7c6edcc295c2b1e08e802752d8105f28a"
+    },
+    "com/alensw/ui/activity/as.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/as.java",
+      "sha256": "928fd32858e77a5633ace9ab39cbc09bcc3a88a02838a5fc45cb7e5976e3c0eb"
+    },
+    "com/alensw/ui/activity/at.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/at.java",
+      "sha256": "6d1bf5a2dbfb6d66569c277c8cdaf27b7975e91a45b8cdce56793553fdd0430e"
+    },
+    "com/alensw/ui/activity/au.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/au.java",
+      "sha256": "b542bb2bc8d8e914bea0b076ddf1bb16655bcdb55c762b5738723019b98de220"
+    },
+    "com/alensw/ui/activity/av.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/av.java",
+      "sha256": "6a162f0db6524c6197e2e1409e24ef697198afa82bda6e3616f1b181bc12ef54"
+    },
+    "com/alensw/ui/activity/aw.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/aw.java",
+      "sha256": "96bf9cb8897ab3508d73867a66131c90044bd93bae34b15ffc272ca1b404a31e"
+    },
+    "com/alensw/ui/activity/ax.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/ax.java",
+      "sha256": "fbbe5cd74c9311cb6478c5b740782516ae9d2458a3412efee985efbaf4b3aee3"
+    },
+    "com/alensw/ui/activity/ay.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/ay.java",
+      "sha256": "c6496062cac0dfa7bcbe96125dea20e09eb025aae575558abd6755617c9d4b68"
+    },
+    "com/alensw/ui/activity/az.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/az.java",
+      "sha256": "1141c90617aeb61726982e65c11c99ca3c80d07d64614d5ced44d1b77ccc8166"
+    },
+    "com/alensw/ui/activity/b.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/b.java",
+      "sha256": "2fd0643c2e26635efeda9b51bd1f009efed8456d75bb47d0ab10bef280123683"
+    },
+    "com/alensw/ui/activity/ba.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/activity/ba.java",
+      "sha256": "8b0dd6ab861a583aecceca36943fbc571b611ae119ba4a39ba71bfacb1644382"
+    },
+    "com/alensw/ui/activity/c.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/c.java",
+      "sha256": "94f1d756c6c372b5ce210eddea6fdfc572916c4ac8091ff2386ab1fec8a6d97b"
+    },
+    "com/alensw/ui/activity/d.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/d.java",
+      "sha256": "0ca0a99f5a0ecba46736bc257d7af308f71e0d2ec3c6d15ea14e18fcf871964f"
+    },
+    "com/alensw/ui/activity/e.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/e.java",
+      "sha256": "08a08cc177872b8ad90e05b0c683d4dcdf751c804b46a8067ef86c300f82154b"
+    },
+    "com/alensw/ui/activity/f.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/f.java",
+      "sha256": "b1eaab5ea38f550ba56fbc8f25836b28d82d6a07f714def2efa6e6c07df782f9"
+    },
+    "com/alensw/ui/activity/g.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/g.java",
+      "sha256": "bc342ebafbc35432d59cfb602f879f2b7cd7df51a7faf44f5ccbf770276c980a"
+    },
+    "com/alensw/ui/activity/h.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/h.java",
+      "sha256": "3562066b8a6629ba4f01e56d7853103370b594154c560a607d0616d4356d3e51"
+    },
+    "com/alensw/ui/activity/i.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/i.java",
+      "sha256": "1b80517d19e6f627110d2e0431aa76da7201c27f76cf70355c52a758ce9fee51"
+    },
+    "com/alensw/ui/activity/j.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/j.java",
+      "sha256": "ae623caf739d5cd5728a0dc6e3415b6dd970bdcd34e52e993b32c4791cef1e9e"
+    },
+    "com/alensw/ui/activity/k.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/k.java",
+      "sha256": "4247cf40656ae2ae1ef32e727102d6ed3c6f04821caf0f9c34cf01ea901b4eed"
+    },
+    "com/alensw/ui/activity/l.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/l.java",
+      "sha256": "a24371c65ab57213f07634ebc7fbd55b5c79a897eb104c747491dd6acd97c30d"
+    },
+    "com/alensw/ui/activity/m.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/m.java",
+      "sha256": "d3fc6f1fc098f8a7152b0103b8f2eb2a7ff0adfb1359127fe79f07eeff6822f1"
+    },
+    "com/alensw/ui/activity/n.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/n.java",
+      "sha256": "1de5a72bc5ac18f19baf99dc033f55e238584b70af234144a7d04fb02cb2c364"
+    },
+    "com/alensw/ui/activity/o.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/o.java",
+      "sha256": "d2395a18cc92930c930b3ff21d1679210aedb71a6f15a829173318747bd80666"
+    },
+    "com/alensw/ui/activity/p.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/p.java",
+      "sha256": "85b30e689862b6bab82f7db287c2cb3b642892fc3098cc02ef89997a1de10351"
+    },
+    "com/alensw/ui/activity/q.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/q.java",
+      "sha256": "8b3a0def42e3a49fb41f1a4bb846ba94bc2c0e766cc215c213358b73971f929f"
+    },
+    "com/alensw/ui/activity/r.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/r.java",
+      "sha256": "f2262f64c4b471a91b1cd60f177dc6b2130bf936a092a4e0e27df173c960f7e0"
+    },
+    "com/alensw/ui/activity/s.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/s.java",
+      "sha256": "c05fda81089f3091c275588dd2ebb0acd30af9e7bd9a41b72387052995f555c7"
+    },
+    "com/alensw/ui/activity/t.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/t.java",
+      "sha256": "47d698d589b166e6a688cb076fcf588845353b7c4337b163f4a9c6d57f9c8799"
+    },
+    "com/alensw/ui/activity/u.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/activity/u.java",
+      "sha256": "79f053eb4eb2f1b21d5d3d37a998d0428e8a5612047ffbf3dabae7294ec198f9"
+    },
+    "com/alensw/ui/b/a.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/b/a.java",
+      "sha256": "128d0adcd94ed8e8ad7aace6a72a8e406cfad608fcc81c37fb6784aebae75279"
+    },
+    "com/alensw/ui/c/ScreenSaverHelper.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ScreenSaverHelper.java",
+      "sha256": "c9854d66073a08a34bcdff24844416a6b20b9cc07b967eb4186806364d3384c7"
+    },
+    "com/alensw/ui/c/ScreenSaverHelper$Callback.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ScreenSaverHelper$Callback.java",
+      "sha256": "e6cc32e479ab1211991824d0c1c62dba5462b747ae8cf37e19c368466f4574d2"
+    },
+    "com/alensw/ui/c/ScreenSaverHelper$DialogClickListener.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ScreenSaverHelper$DialogClickListener.java",
+      "sha256": "97233ccced44f84f176d81981408f6f7353c1f604d3ce451f13beae3ef0bddeb"
+    },
+    "com/alensw/ui/c/ScreenSaverHelper$ScreenSaverTask.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ScreenSaverHelper$ScreenSaverTask.java",
+      "sha256": "66981e0a26722e75390239fb1c3622cad1932c80b39566ea39c8e0a1c10783f2"
+    },
+    "com/alensw/ui/c/XPhotoScreenSaverBridge.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/XPhotoScreenSaverBridge.java",
+      "sha256": "6aa6e966bb5294fc18cbe363208ddbf77b227ac5f23f9f3d8bc037913b29c5bd"
+    },
+    "com/alensw/ui/c/XPhotoScreenSaverBridge$1.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/XPhotoScreenSaverBridge$1.java",
+      "sha256": "246426524da24c3d7d5c94f45aae41e0c7aca63f212e936916b5717ed2d5eaac"
+    },
+    "com/alensw/ui/c/XPhotoScreenSaverBridge$2.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/XPhotoScreenSaverBridge$2.java",
+      "sha256": "8dcdb52e179ae254bb070b13a95c98d2eb9d5f8201d771fccf3e98c9727c1947"
+    },
+    "com/alensw/ui/c/XPhotoScreenSaverBridge$3.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/XPhotoScreenSaverBridge$3.java",
+      "sha256": "31471c6e78ae34b729adfdfd8adf52c6c96e691e536ae49628070ae6b7e83258"
+    },
+    "com/alensw/ui/c/XPhotoScreenSaverBridge$CropRect.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/XPhotoScreenSaverBridge$CropRect.java",
+      "sha256": "af9618ca22ef9187b1915f4c4591c64417e165a8e3c69a14c0090b738000a459"
+    },
+    "com/alensw/ui/c/a.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/a.java",
+      "sha256": "bb2bfde96399e74d0429d6cd3ed2de7327d52cf9473f22806d9d620b4bc8350a"
+    },
+    "com/alensw/ui/c/aa.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/aa.java",
+      "sha256": "f358a0d94f4940f52310c94d1feedcaa8ecd9b869def6f22eed62a1b1c81c596"
+    },
+    "com/alensw/ui/c/ab.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ab.java",
+      "sha256": "4b76fb16c9986d1c9316c9a96dc511186d41e7859bf69e15b53bc4a834e48848"
+    },
+    "com/alensw/ui/c/ac.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ac.java",
+      "sha256": "aa359342eb50ab1ae4639373d43da51a908619d57f8d78980530d0cb0cf58bc7"
+    },
+    "com/alensw/ui/c/ad.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ad.java",
+      "sha256": "7f29b048dd1e76927e168526ed4592ceb9185fc822eeaf825efd6c53ad144693"
+    },
+    "com/alensw/ui/c/ae.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ae.java",
+      "sha256": "a44ef618dabae55f1eed729d851adc5cf765273809c8f0d91a37e0cc17dc136b"
+    },
+    "com/alensw/ui/c/af.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/af.java",
+      "sha256": "bf303678328e4ab30b53d80136d341305fd9a466a568af94cb8503aeb44f6022"
+    },
+    "com/alensw/ui/c/ag.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ag.java",
+      "sha256": "e01fccb93726195d6727d0b4f568030625b9bdc8206b879e4f9dadc72a28de2f"
+    },
+    "com/alensw/ui/c/ah.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ah.java",
+      "sha256": "195e04dbdcb1af5f36c22d1259ee1c5a7b402578a36c092da03fd9c3e4385e8f"
+    },
+    "com/alensw/ui/c/ai.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ai.java",
+      "sha256": "243bd56c4cc5e77e1888757c450c8f8eb0ec233bce0e13d071d16344731aa1b5"
+    },
+    "com/alensw/ui/c/aj.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/aj.java",
+      "sha256": "0c62b98c82890f5909d2394dbc0a17d320fdb7a02a297b75c688be9bcc119b7b"
+    },
+    "com/alensw/ui/c/ak.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ak.java",
+      "sha256": "17fd3686e17ddd8d4f39439ad0d50e72f1ad5a9b9e48072ac4eee1ae54b9c7bb"
+    },
+    "com/alensw/ui/c/al.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/al.java",
+      "sha256": "f846782a2c1a5b06ba57240f4550dae36031608c4aa8fa046da5331f87b49fa1"
+    },
+    "com/alensw/ui/c/am.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/am.java",
+      "sha256": "45a2085bf428caf05a520228cf35ecdd72f720eb1a5c506796489384a07db769"
+    },
+    "com/alensw/ui/c/an.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/an.java",
+      "sha256": "5d6fc93f0c739c1f8ab214ed95e6b5dd323391bb49807891e40298156bca9cb0"
+    },
+    "com/alensw/ui/c/aq.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/aq.java",
+      "sha256": "02e1e06dab3d8585ab96a0ffc0b80d6dfcb7e316a2d49857ff9539afe20a9499"
+    },
+    "com/alensw/ui/c/ar.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ar.java",
+      "sha256": "57e549dc735ddecca61cd5a4094e1232f52d396520757c2319bc1ba3e20a111f"
+    },
+    "com/alensw/ui/c/as.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/as.java",
+      "sha256": "52744e2dcd1aec0ced8ce8c8428f811cf51d7c3a786f25d1758ccb38065c139a"
+    },
+    "com/alensw/ui/c/au.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/au.java",
+      "sha256": "2e62cd02723dcdc2135590e79faaffb5ecc501aaa7e9b65ca07b74c6972f4530"
+    },
+    "com/alensw/ui/c/av.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/av.java",
+      "sha256": "2462ceb1e2b14f4a7e740df51ec9797c45429d3e98205dea48af18908311f37f"
+    },
+    "com/alensw/ui/c/aw.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/aw.java",
+      "sha256": "eb28871a49b46319306eb0c70ef2428526208e4e979b8b60ab8bae23859d94ba"
+    },
+    "com/alensw/ui/c/ax.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/ax.java",
+      "sha256": "c639dac40aa9a5295ee784609662f45841b8158a258c61020cb90fd8d439d541"
+    },
+    "com/alensw/ui/c/ay.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/ay.java",
+      "sha256": "e1c0af330817d2363c918a10fe5a6c7ecca1e21b707de9d323d3307f64cc8ca8"
+    },
+    "com/alensw/ui/c/az.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/az.java",
+      "sha256": "13031eb5793fe6a10e80cd4710717306f7edf6e31393cf6787366d07ef9bc44c"
+    },
+    "com/alensw/ui/c/b.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/b.java",
+      "sha256": "74ac161f079df243c8316b5024067517d46250cfa7e759df886e28ab19b0fcf6"
+    },
+    "com/alensw/ui/c/ba.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/ba.java",
+      "sha256": "3bea429feae32fb57191e21dd04d4d748078a8c8df62d180540063249b45bc1d"
+    },
+    "com/alensw/ui/c/bb.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bb.java",
+      "sha256": "78a26acec33baa972e6de632cc707591e652ae0a06bee1250b10ebe486f9abfa"
+    },
+    "com/alensw/ui/c/bc.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bc.java",
+      "sha256": "de37df31373c5bb9045cf4a200a35832178a8029649fd0bb41505d50cfc6f867"
+    },
+    "com/alensw/ui/c/be.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/be.java",
+      "sha256": "74ee35f4d7292e8b39c625e3212d642d05cf52ba877957cd6725225476ecd6ea"
+    },
+    "com/alensw/ui/c/bf.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bf.java",
+      "sha256": "a4899541362dc90d8dadc9063e561820ce4fcac068ef1eadb1161dd005e7294c"
+    },
+    "com/alensw/ui/c/bg.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bg.java",
+      "sha256": "699859fd751578e0f978edcd0de31939dfbcb1566f7ee06b9501377494111a86"
+    },
+    "com/alensw/ui/c/bh.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bh.java",
+      "sha256": "606653b01a0f677705489436f9befc380d71ddb0138929fc743bb1d921b84c63"
+    },
+    "com/alensw/ui/c/bi.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bi.java",
+      "sha256": "f785a8dbb8f4b3f02c9c8d1ed59a5fbcbeaa86c3088d58e4277c75e00e94d73a"
+    },
+    "com/alensw/ui/c/bj.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bj.java",
+      "sha256": "f4519916bc25627d828da2d5caf9223f8ca7715322c2fe04206cde5f34f12a88"
+    },
+    "com/alensw/ui/c/bk.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bk.java",
+      "sha256": "b6e09507303bf5e0f6c64406b0fadbe0f41869372eaf309b1860cb4968d66d0c"
+    },
+    "com/alensw/ui/c/bl.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bl.java",
+      "sha256": "1a453808510e7901bbe812c3097058e24fc37e706faa212839468a357f62bbd7"
+    },
+    "com/alensw/ui/c/bm.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bm.java",
+      "sha256": "d629bd184333e11f079d5f643ea02a3dc60971865f8bbb2bec0925ed94e783ea"
+    },
+    "com/alensw/ui/c/bn.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bn.java",
+      "sha256": "4d7c5e32ff5ede66076bced30bf893e068f622857fe88e420edfaf960e5d57ff"
+    },
+    "com/alensw/ui/c/bo.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bo.java",
+      "sha256": "81ecd2b060041a27c4bdefb1ea96c2404efcd2356723cf40fa1a3d8d6e52ba93"
+    },
+    "com/alensw/ui/c/bp.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bp.java",
+      "sha256": "5bf17ec12e69a1f03a891412f682ca68b89c3c4e05b8262cc86bc73e608fd2ac"
+    },
+    "com/alensw/ui/c/bq.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bq.java",
+      "sha256": "21fe97b6e07837b410f0f7c674def3749d1a48c06d9f200785cfec1e8b889959"
+    },
+    "com/alensw/ui/c/br.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/br.java",
+      "sha256": "29d13d54e3ef59a8e5f816fad4bee47ec2f43f26c71bb60e7865ccb2dbc6e306"
+    },
+    "com/alensw/ui/c/bs.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bs.java",
+      "sha256": "d9a1448f8ffe6bd450bf5bf3004f032a4cf9dfc0d9087a087ba9ab6a290d520b"
+    },
+    "com/alensw/ui/c/bt.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bt.java",
+      "sha256": "a9b14b6c1d278889134239b29e44437b5402e902623f0f5c827e831ef97cc853"
+    },
+    "com/alensw/ui/c/bu.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bu.java",
+      "sha256": "3ec8a92fb0238b53246aedb57a384e1f254616b08ac0ee19face9fb182d23e6e"
+    },
+    "com/alensw/ui/c/bv.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bv.java",
+      "sha256": "0e8fb024c6f9a94906801ffcb67e8e1f4b2c8be5eb10cf5bc3216c0bf9ee8110"
+    },
+    "com/alensw/ui/c/bw.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bw.java",
+      "sha256": "c1afd945d0408009feac3ba3ed02449d0dbe480f0ac33e41323baefdd35e4eb8"
+    },
+    "com/alensw/ui/c/bx.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/bx.java",
+      "sha256": "485100e383dbf7db9562aee05f7c88412dbb3fb0d65143493b2adcdd73eff4ca"
+    },
+    "com/alensw/ui/c/by.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/by.java",
+      "sha256": "65c366ad13b9d9aaa72136314c8cefe04b2c262caf65980dd62de84a01f7eb8e"
+    },
+    "com/alensw/ui/c/bz.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/bz.java",
+      "sha256": "1fb07343ce635215f6da4816c22dbf71ff3fd67025dd31c38e49bd58cac7b3bc"
+    },
+    "com/alensw/ui/c/c.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/c.java",
+      "sha256": "5fe085c8fe7ffa7834f342d299efcc60ad6477540f51546582c3b78a8648f049"
+    },
+    "com/alensw/ui/c/ca.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ca.java",
+      "sha256": "8c3ac92917bd90ffac72e83e450831583e0fde1eb2e20cdcc5c423d63c223253"
+    },
+    "com/alensw/ui/c/cb.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cb.java",
+      "sha256": "dfa9841372ff93af4f04a1284fb42865b797c2274df2f96aba618b55cf9a78b0"
+    },
+    "com/alensw/ui/c/cc.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cc.java",
+      "sha256": "c37f25fc80e458296e7841bfbe885220e63cd34d99890485dd8a101596e1e247"
+    },
+    "com/alensw/ui/c/cd.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cd.java",
+      "sha256": "040348f2fb6b1d231ded4e176b8a5e4c965e963d9a1b0876ffa7435eb84c3113"
+    },
+    "com/alensw/ui/c/ce.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ce.java",
+      "sha256": "727d4120f01d5f21eb4e31d4f1c27f27254a27caa10a21c536ffcb71cd53962a"
+    },
+    "com/alensw/ui/c/cf.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cf.java",
+      "sha256": "9602e24f408fe749e072a235ad73132192e68b8ceac14ec1dc5b49a5f16ec2b3"
+    },
+    "com/alensw/ui/c/cg.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cg.java",
+      "sha256": "ee8ab052cb57d30063c614976221970c84a6744c626c5a87375a6c8371bc0f7b"
+    },
+    "com/alensw/ui/c/ch.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ch.java",
+      "sha256": "32d7bc1117516b6ed12166ce8d89804d6f7cc2fbfac460fd8b7dc9e26782d7ca"
+    },
+    "com/alensw/ui/c/ci.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ci.java",
+      "sha256": "30258949035faea91dad5acce4d78199954935bce4e69d6ab68a30d91bbf213b"
+    },
+    "com/alensw/ui/c/cj.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cj.java",
+      "sha256": "0d8342f952698ee1909fb9c64b893d759da1bdaa0ee365a47f659734c35bc4df"
+    },
+    "com/alensw/ui/c/ck.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ck.java",
+      "sha256": "b27aad77cb2f93764793f66034ce267eb6b950c19d7f11786e5482003e389efc"
+    },
+    "com/alensw/ui/c/cl.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cl.java",
+      "sha256": "5151eb02038893bc378bd24cf2037ed0341f12753a6631556089f7b8df339fe9"
+    },
+    "com/alensw/ui/c/cm.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cm.java",
+      "sha256": "cfe649821900fc0d14f225043e0741a16a6e220f71e53b49287a4b874fd159f3"
+    },
+    "com/alensw/ui/c/cn.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cn.java",
+      "sha256": "352cf8c84589c1e8e4e7a9035f5afe50cb9e9ed9b1999aed82e7b22cadc90dfb"
+    },
+    "com/alensw/ui/c/co.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/co.java",
+      "sha256": "80993d2bc9f4d87632b7da5e4f7e82a06a3478935826522d562831014635ff6e"
+    },
+    "com/alensw/ui/c/cp.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cp.java",
+      "sha256": "21609039f2844160206202934a69d2be368d2842a0601556bc1f81d6f93e2b2b"
+    },
+    "com/alensw/ui/c/cq.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cq.java",
+      "sha256": "96e134f89757d56a6b8b09eeaea31a41ae8e0da34b6275b88d2247025a5b621e"
+    },
+    "com/alensw/ui/c/cr.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cr.java",
+      "sha256": "924e7b84d7ec596a34a3a544356b49beddf882f32a784956bfae46244ec29081"
+    },
+    "com/alensw/ui/c/cs.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cs.java",
+      "sha256": "43933f63d778b0726cfa19c9564ef7ed8f80644befcddd666fb5c17f716e72bf"
+    },
+    "com/alensw/ui/c/ct.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/ct.java",
+      "sha256": "1189650f4b8a516b00448da8d6f195adc3f754d1b0b5bbfc32360536d5f5fb62"
+    },
+    "com/alensw/ui/c/cu.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cu.java",
+      "sha256": "242b5e63024a04868cc02cf6e926f604e3be65477265ab227d3c372fb32f85f2"
+    },
+    "com/alensw/ui/c/cv.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cv.java",
+      "sha256": "6b19210defacc73efbdfe008749f4af73185c9d8fb1d7cbf02131a134456c156"
+    },
+    "com/alensw/ui/c/cw.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cw.java",
+      "sha256": "f6708ef374a30b80460250072e33b9b6594a3012986115fc9178302be70ccc36"
+    },
+    "com/alensw/ui/c/cx.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cx.java",
+      "sha256": "1d184e8c4523915dc89bd3296bbb0cf48de500f086d43f1d87546c4cf3c4e7da"
+    },
+    "com/alensw/ui/c/cy.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cy.java",
+      "sha256": "5a9b953d0467e22ffd5f43d15920679e6cf4c59496b87b1be5716ad278c6d24a"
+    },
+    "com/alensw/ui/c/cz.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/cz.java",
+      "sha256": "0bc04e71519eccb9f3f9c326aef5bf319d686419428366fc3c01d2a6e9c9e331"
+    },
+    "com/alensw/ui/c/d.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/d.java",
+      "sha256": "08de63869d740e7bdfed234025c207a724c31742174b2833b87cc3ea89d9d1e0"
+    },
+    "com/alensw/ui/c/da.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/da.java",
+      "sha256": "97ddf1790a237a1617e6185ecbf459d4a7fd390daacbc615a645654ea6c6a2eb"
+    },
+    "com/alensw/ui/c/db.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/db.java",
+      "sha256": "ee4f45dbac773e4c6bbff62a58d4689087757e7f9041e340d76e373af367ca7e"
+    },
+    "com/alensw/ui/c/dc.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/dc.java",
+      "sha256": "92938d947b92a3df5f81ae535cff08e50aaa4709bea1ac1392b1b2d6d36a736d"
+    },
+    "com/alensw/ui/c/dd.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/dd.java",
+      "sha256": "cbc5aeb3683bed358bf7418c696508bccf7fb91dbc46569a08dbaf45b96b1fa1"
+    },
+    "com/alensw/ui/c/de.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/de.java",
+      "sha256": "7a35bbba039739e926e3c1ca47d2c2dd93a45f56dd95bc1bb65b4896e15b2f9a"
+    },
+    "com/alensw/ui/c/df.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/df.java",
+      "sha256": "fcbf62e0d1761fe37ff86e052d1681883eae280c68fc91b0e36387968eb25a45"
+    },
+    "com/alensw/ui/c/df$SetAsCallback.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/df$SetAsCallback.java",
+      "sha256": "6d1ce696003c468e54278b2718c68334042e84372d885c16ff6bd61886185134"
+    },
+    "com/alensw/ui/c/dg.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/dg.java",
+      "sha256": "5c07242265e237de69d0c58b0acecc6f76992b6f0403578e005593370760dc51"
+    },
+    "com/alensw/ui/c/dh.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/dh.java",
+      "sha256": "2510267028070bda04d613fe22d5d3e6def4f0731bf1e12ab4d62969b6a3d44b"
+    },
+    "com/alensw/ui/c/di.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/di.java",
+      "sha256": "cee2d4415cc3e9ab37e9e29805190094ba3ce54bfeb8bd2b613476b27b5c9a43"
+    },
+    "com/alensw/ui/c/dj.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/dj.java",
+      "sha256": "100ede458b5e9da0b3b0042c565ca9719dcc10b29082b5fa57b36f35bb397650"
+    },
+    "com/alensw/ui/c/dk.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/dk.java",
+      "sha256": "e0a440635acad93d0f906b378297352aeb8a4f8def9da1af33ac3f3c4ce63737"
+    },
+    "com/alensw/ui/c/dl.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/dl.java",
+      "sha256": "91ae9add1f6355abf75da3f020da09c4ee452cf821400a9a8efcd69b306021d3"
+    },
+    "com/alensw/ui/c/dm.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/dm.java",
+      "sha256": "37a25d356c7c2dacdf08764bbf822678b32eb4f7302a31a2de084ae88f8ffce8"
+    },
+    "com/alensw/ui/c/dn.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/dn.java",
+      "sha256": "cfc5c276a24f5f9e6c350f9d65875067f516c77ade8742b30fffbd2cfcc98daa"
+    },
+    "com/alensw/ui/c/GpsCoordinatesCallback.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/GpsCoordinatesCallback.java",
+      "sha256": "5b657fba80a130c5c042aa46055da656cda157626988d756b4cd852c2caf2446"
+    },
+    "com/alensw/ui/c/dp.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/dp.java",
+      "sha256": "4d698943b3ee45314b4224eacc2c84693a8f144847f33bdd928859f3685501a3"
+    },
+    "com/alensw/ui/c/dq.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/dq.java",
+      "sha256": "2d7943fdf3a0d768fb37ebd084a5f74ac05217ec10bf6e5578b46bee3e765d8c"
+    },
+    "com/alensw/ui/c/dr.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/dr.java",
+      "sha256": "e2ea9fa3a54ae24c387693be1f0c1a9641e2b0167dbf1a43f52d9837ba886be0"
+    },
+    "com/alensw/ui/c/ds.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/ds.java",
+      "sha256": "af939779ee4a197a2bf1a7d731e2a93d536885ed21890ba78c20eef96dd3a14d"
+    },
+    "com/alensw/ui/c/dt.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/dt.java",
+      "sha256": "8fa708802f5a238d7367cb893c25dcbdd90b48f562bef956d7df32ab34bde844"
+    },
+    "com/alensw/ui/c/du.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/du.java",
+      "sha256": "7ec5426f679564a96849c227f4c5e618280c3aab70fb4f31565a789028a46c2b"
+    },
+    "com/alensw/ui/c/dv.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/dv.java",
+      "sha256": "82d73a6b3f0c0ca0d524f0beccbb328145155fa10a6116d3e91e298e27702326"
+    },
+    "com/alensw/ui/c/dw.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/dw.java",
+      "sha256": "2288f3d4067f960e3af6c5b07aed55aafe80e764f5743fab57bbeff1adc27d80"
+    },
+    "com/alensw/ui/c/dx.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/dx.java",
+      "sha256": "206a88829e68a54a93f6c38bf5fd99ba388b43d49ce887846ec8c75cc78e715d"
+    },
+    "com/alensw/ui/c/dy.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/dy.java",
+      "sha256": "45d7a9f31612dcf9310281f6da0889b2047d7c4242310540c2c7ee64aa6c8c26"
+    },
+    "com/alensw/ui/c/dz.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/dz.java",
+      "sha256": "6aba5fddd44571ea51f29b0fc962130c9d70e7cd0ccd894ef80976dfb8a0d625"
+    },
+    "com/alensw/ui/c/e.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/e.java",
+      "sha256": "b65a3edcec231f58af5ace6a7573c2884b40f2fb3555575c9c0ad20e051e142b"
+    },
+    "com/alensw/ui/c/ea.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/ea.java",
+      "sha256": "f8cf8c6cad52241132ba8c0a279835bac9080eb21525eddae245597324914ebb"
+    },
+    "com/alensw/ui/c/eb.java": {
+      "source": "rust/progressive/task412-src/com/alensw/ui/c/eb.java",
+      "sha256": "aaa9196701663bfcb686cca07f86c899f3a394038f13f57725c8fe91100c7c53"
+    },
+    "com/alensw/ui/c/f.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/f.java",
+      "sha256": "bdd1c76e3ea282af451b79d6360da7f8bb35002ddf5e1f718c5b9b8ef4d59782"
+    },
+    "com/alensw/ui/c/g.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/g.java",
+      "sha256": "9db42ec4813875cb2d156efc75a586c683518717a9ace17e43d0365a902b2c83"
+    },
+    "com/alensw/ui/c/h.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/h.java",
+      "sha256": "70eb6464e954eed34ec1ab64f5049f977a81ab586bdf9d1c69cd4d73f0988f42"
+    },
+    "com/alensw/ui/c/i.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/i.java",
+      "sha256": "17325d729b20483b0769e5075cf9da9aacb8e5d6de91f6150d5db3705402689d"
+    },
+    "com/alensw/ui/c/j.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/j.java",
+      "sha256": "ecb005ca176342741c50214f42a98fb38eb6b2dc2c22fbe2084cad0713e35497"
+    },
+    "com/alensw/ui/c/k.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/k.java",
+      "sha256": "4f40f4483892374ea29efb503586d6144a6d2d5a846bc653aacf9467972a7e37"
+    },
+    "com/alensw/ui/c/l.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/l.java",
+      "sha256": "2208df88ba16282867ba85a4dd00cab13a29fc34140de52413fa0322ce032420"
+    },
+    "com/alensw/ui/c/m.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/m.java",
+      "sha256": "85bd3cf871224ae8854816e4d4143ca35dad3984e692ee43cf93fda13dc3000a"
+    },
+    "com/alensw/ui/c/n.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/n.java",
+      "sha256": "af6ec66a87e2c80be7a28a36f356496518e54fc7fc8157e65e5d9516503f54da"
+    },
+    "com/alensw/ui/c/o.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/o.java",
+      "sha256": "841a583cc4740941fa9e044ece29233bd9ffd3157e478263d387e8d64510e6b4"
+    },
+    "com/alensw/ui/c/z.java": {
+      "source": "rust/progressive/task411-src/com/alensw/ui/c/z.java",
+      "sha256": "91a8c06203047230901a154abd8ab32d9bd86fe1abfb28eff175fc59b12c9c7d"
+    },
+    "com/alensw/ui/d/a.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/d/a.java",
+      "sha256": "201055929c15d0c1a12bf8913b1cc9497ab64f8ed6a1e23f0d0b1a656ce8ff7c"
+    },
+    "com/alensw/ui/d/b.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/d/b.java",
+      "sha256": "c07a22e5aa324331a1210409f6d608c107e16de15266fe43fbc93937c2b33ae4"
+    },
+    "com/alensw/ui/d/c.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/d/c.java",
+      "sha256": "cbf20d75067b525694b13abf1647c55499d91f4041de45ed577a50a16fc18ffc"
+    },
+    "com/alensw/ui/d/d.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/d/d.java",
+      "sha256": "a617f18a9185d1e02e005a9622d865c2cc52283fb723ff37b60bb55f3a2ff8c7"
+    },
+    "com/alensw/ui/d/e.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/d/e.java",
+      "sha256": "07bd0128c4b66a98861683952fdb8b40f5caea7b73526c393e5906b286b87452"
+    },
+    "com/alensw/ui/d/f.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/d/f.java",
+      "sha256": "b2c46378f896f5605ab06ee8f39f8ae9f9581b958c279347b9d9efdedf418730"
+    },
+    "com/alensw/ui/d/g.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/d/g.java",
+      "sha256": "4926d937d1137c11381ded103b71d81a79484de554dbb5c73787ef0675707fc4"
+    },
+    "com/alensw/ui/d/h.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/d/h.java",
+      "sha256": "1ca162446be58e719799070f36fc755ab86e44edbdede1a4144e1b0b09b1034b"
+    },
+    "com/alensw/ui/view/ActionLayout.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/ActionLayout.java",
+      "sha256": "f2507019fa9ed2f5def3103729859ee0df2f14cf0620e390f852690c8a1c4eff"
+    },
+    "com/alensw/ui/view/ConfirmPreference.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/ConfirmPreference.java",
+      "sha256": "efd23da595b31a9b08e1d427484564a76930187c16228fe7eff32017350f4099"
+    },
+    "com/alensw/ui/view/ContainerLayout.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/view/ContainerLayout.java",
+      "sha256": "2436899804a5b24657c500b836c495c55266d3cbc8de979b8c87a9d5195a3290"
+    },
+    "com/alensw/ui/view/HomeButton.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/HomeButton.java",
+      "sha256": "29c312affe74a882db5110e197b38ced1f8018ac504bd4a42206564226414995"
+    },
+    "com/alensw/ui/view/ImageGridView.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/ImageGridView.java",
+      "sha256": "35b918b6de5aca23fa25618dcfa0e8358318be7110942126d1efc2231fe4922b"
+    },
+    "com/alensw/ui/view/LockPatternView.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/LockPatternView.java",
+      "sha256": "42303d59d39e3723d5628b704cc1b6aece55165f0a0f2a56a3116412d4ce4872"
+    },
+    "com/alensw/ui/view/ModernListPreference.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/ModernListPreference.java",
+      "sha256": "109374af1205a456cf167e622e1aed17ce01d2ca77cad0fe4867c09c648b5098"
+    },
+    "com/alensw/ui/view/MultiListPreference.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/MultiListPreference.java",
+      "sha256": "3835dd6f95d4f8d1b59b272b1d47096eb922f6d4f503e6a94678b23712c5cb0d"
+    },
+    "com/alensw/ui/view/PasswordView.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/PasswordView.java",
+      "sha256": "56d4d9686aa6e8820b146d9d41dc9a15e428b18e64d69a44426fa4ff1525ea3e"
+    },
+    "com/alensw/ui/view/PathBar.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/view/PathBar.java",
+      "sha256": "a129b0d13445f2ad1ed5c85838eb06edadac6a020b783a61bfef0c1dfd481e6e"
+    },
+    "com/alensw/ui/view/PictureView.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/PictureView.java",
+      "sha256": "1df37d984f7d8dc5a100c9cfdd6fdfa5d7afe3f954b3d6f1e24998ba5d4d4adb"
+    },
+    "com/alensw/ui/view/RadarView.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/RadarView.java",
+      "sha256": "92df56fa121ad943b4c7e1cce12faab22d101487ad4b70845ba9b5d9bd0c9d1c"
+    },
+    "com/alensw/ui/view/TitleBar.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/view/TitleBar.java",
+      "sha256": "5de6710829278ab2523810fe62b30d2edc3f46374ed1f4c14d41146c05705c2f"
+    },
+    "com/alensw/ui/view/TitleView.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/TitleView.java",
+      "sha256": "487c93728ccc877e726bda35cb8ea36a7a863fbc7f779d1b56a216730778ee77"
+    },
+    "com/alensw/ui/view/a.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/a.java",
+      "sha256": "be7439b02591c005a6e454eaa6e29127de37c5398950325119661bfbd6bb4d39"
+    },
+    "com/alensw/ui/view/aa.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/aa.java",
+      "sha256": "1f0ac1f472d36609ac87d053599ea059333666764c91abcb41d8636bbc7d3954"
+    },
+    "com/alensw/ui/view/ab.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/ab.java",
+      "sha256": "4a9a469784133fe6e01c92f09e4318f0a5f649eed68e9f355c9b16985d1ef29d"
+    },
+    "com/alensw/ui/view/ac.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/ac.java",
+      "sha256": "b47e92ae1028a55acc8ba341399eeb2236d2d8932376223ec2113962a96d6f7f"
+    },
+    "com/alensw/ui/view/ad.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/ad.java",
+      "sha256": "2f2e37220199429a2cea228dfd1084356a115eda0cfcb2a54afea32ccbcfdef2"
+    },
+    "com/alensw/ui/view/ae.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/ae.java",
+      "sha256": "c2b4bd2dde3df745dd671c118ebcccba6ce9920ae758062cea3ca8970f12d531"
+    },
+    "com/alensw/ui/view/af.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/af.java",
+      "sha256": "35c7820fc147a159ee9a9505a842e4fe5799f3c67d75fad8c9732b01c1f4bcaf"
+    },
+    "com/alensw/ui/view/ag.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/ag.java",
+      "sha256": "3f099f6cdc23c92763659ad142d097e4c1389674496b9d7afc7247dd3a8fa6ec"
+    },
+    "com/alensw/ui/view/ah.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/ah.java",
+      "sha256": "e81e443511ee8462942de75512f5eff81eaf86a40cd358afa4665b2620153ed2"
+    },
+    "com/alensw/ui/view/ai.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/ai.java",
+      "sha256": "68381bc51256873150563fa7d3a726b16ae761e1b4c613568944643489724adc"
+    },
+    "com/alensw/ui/view/aj.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/aj.java",
+      "sha256": "9f674d8847f6c6c60b3e5756fda92da770bc43a558f88f1d99a696a179e7729d"
+    },
+    "com/alensw/ui/view/ak.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/ak.java",
+      "sha256": "8a95a6c6d6168af5e63572e9771222626b36e10c32801e9f9006c28461fddbd7"
+    },
+    "com/alensw/ui/view/ao.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/ao.java",
+      "sha256": "7483501748fae620c613a0fa7f7d0c96b965bb6713d4e1a8dfbc756e2fc1ac29"
+    },
+    "com/alensw/ui/view/ap.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/ap.java",
+      "sha256": "fe42cdf05bfc7a9c81a10462746b5a6911f2011c00eab88c4463b2e5b25cd768"
+    },
+    "com/alensw/ui/view/aq.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/aq.java",
+      "sha256": "097cb6d9e6fec6cf0848172b49137944dd05fe63f3e4ada46b089a6e62c4c2a7"
+    },
+    "com/alensw/ui/view/au.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/au.java",
+      "sha256": "853cdbb8ae80a89c118d999a6878d4493ea5d19035fe9cf263376e528ebd040e"
+    },
+    "com/alensw/ui/view/ay.java": {
+      "source": "rust/progressive/task406-src/com/alensw/ui/view/ay.java",
+      "sha256": "b228967214d5f9573599b8bb13fbfe5e63a3d4c46ae25802628155ae342f67fd"
+    },
+    "com/alensw/ui/view/b.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/b.java",
+      "sha256": "bbaa7b8811d8d24993983f87aad9cf69b01daf8713196d0ca5be8771b4ce93ee"
+    },
+    "com/alensw/ui/view/bb.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/bb.java",
+      "sha256": "fd63ee4b615b8283e7d69fb9407ae1eb0f6b9e9c04b4af8d24ded66000b20bcf"
+    },
+    "com/alensw/ui/view/bc.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/view/bc.java",
+      "sha256": "b8e8211100b814aa941a307589b579d0eaa0729bd124d96f9b3f5f71755d84e6"
+    },
+    "com/alensw/ui/view/bn.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/bn.java",
+      "sha256": "f8819ad762df6b5ac04f7ed40762062d927456ae99fb96bf19b02019008b4532"
+    },
+    "com/alensw/ui/view/bo.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/bo.java",
+      "sha256": "8b029853f6958d3057ab6c91f67db0cf637a906752922be973880a879b91a7d1"
+    },
+    "com/alensw/ui/view/bp.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/bp.java",
+      "sha256": "7f39ce49d3895ede00f141e1d4ccc82e4d6e44513c499f80a7a0df1acfeee36e"
+    },
+    "com/alensw/ui/view/bq.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/bq.java",
+      "sha256": "9002f2ecbeddea24f6c33b37839c61dcae150e4c198081a4e6ac9e98b052020c"
+    },
+    "com/alensw/ui/view/br.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/br.java",
+      "sha256": "25eb56ef4edcb01dda57bdc394f86d64b55212eb7875e28a3db426a013ac06cf"
+    },
+    "com/alensw/ui/view/bs.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/bs.java",
+      "sha256": "7e6d338973c341be248103a2aa1021e7ed091d53c06e82c86cb3023b63cb4020"
+    },
+    "com/alensw/ui/view/bt.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/bt.java",
+      "sha256": "66436eeb5d579ab978003aea9ceaa7565b1ddcf7eb53fbb0bd9e936844aa2043"
+    },
+    "com/alensw/ui/view/bu.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/bu.java",
+      "sha256": "26e97a27c91d85dc959bc8949e84056e4ed04fe6ea65f7225811b448af6dc57e"
+    },
+    "com/alensw/ui/view/c.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/c.java",
+      "sha256": "45f85847cc7219fa93461073ab51135d85769fbbcd06717b64b3e233f66f5cd9"
+    },
+    "com/alensw/ui/view/cb.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/view/cb.java",
+      "sha256": "791f2f5c380ec9548e8b54b00e1f056bc58f7d854bb88ea4f12b549b0effbf86"
+    },
+    "com/alensw/ui/view/cc.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/cc.java",
+      "sha256": "3de0a13bc4cad650be72deb98977f70eebb1f1406e19616f7658b0873bb782c3"
+    },
+    "com/alensw/ui/view/cd.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/cd.java",
+      "sha256": "66a069d9019b65d451d77b69add4daad22c8bfe55f5f17dfd5aa9271de67794b"
+    },
+    "com/alensw/ui/view/ce.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/ce.java",
+      "sha256": "5bd1942e15ecd366229810e107c20bd300c9f27f469f1cfc9a5bcaffed8efb18"
+    },
+    "com/alensw/ui/view/d.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/d.java",
+      "sha256": "a556bc86e462f60655b21c1a89c003e435fc7745b847abff766cf8aa5ff24795"
+    },
+    "com/alensw/ui/view/e.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/e.java",
+      "sha256": "7e7222e09d243c44e69fbd5f5383145a40e4a0b2d973006faa2b5aef73c6f704"
+    },
+    "com/alensw/ui/view/f.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/f.java",
+      "sha256": "59714565f4b9274496ee732e591467df752fc16590344932db792674ded2d3d2"
+    },
+    "com/alensw/ui/view/g.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/g.java",
+      "sha256": "1a4a53025531297076dd0bdc9bbc84e68f26b63c44d5558209dbb086877ea077"
+    },
+    "com/alensw/ui/view/h.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/h.java",
+      "sha256": "3d802fb9abac0bc1944b249246dd690e9dcb4014edb27b79b6246ed408beb65c"
+    },
+    "com/alensw/ui/view/i.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/i.java",
+      "sha256": "404e407c51765cd57b83689086935d51a148201768af02b9f519238200ed1888"
+    },
+    "com/alensw/ui/view/j.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/j.java",
+      "sha256": "ee627f55dd18a1bc34a5f8fb0c38eff9f76dc6bcc3d66f56519598c967983f57"
+    },
+    "com/alensw/ui/view/k.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/k.java",
+      "sha256": "0f07539bbbb96709ab9d33b2c561e5828f39fed056f973674d5ce4ecfc494da2"
+    },
+    "com/alensw/ui/view/l.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/l.java",
+      "sha256": "0acf10d59839e93aba28b34e9ca377d79312f6a7298b7f748b2c35c837ff5844"
+    },
+    "com/alensw/ui/view/m.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/m.java",
+      "sha256": "eb99d07d0c395f714b6aa90c78ba06cb7afd7a9253186493eacab845c69ea246"
+    },
+    "com/alensw/ui/view/n.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/n.java",
+      "sha256": "ce51b8c386073bd2ffe26d2ee212474f6a81f23c94885e264bfd83b4310e01b0"
+    },
+    "com/alensw/ui/view/o.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/o.java",
+      "sha256": "f598192a841fc08c870e0a2e0bccfc2fc117e908ba84355f199c8649d9a06e17"
+    },
+    "com/alensw/ui/view/p.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/p.java",
+      "sha256": "d66f8cced2fd6d431da8a9e6c349600c22c04cf82431e1c024e0b76ee7fdf121"
+    },
+    "com/alensw/ui/view/q.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/q.java",
+      "sha256": "c94ce5fe43a21947c25101fb278db89c823fb59a07da437e5b91c915b3d3b1ae"
+    },
+    "com/alensw/ui/view/r.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/r.java",
+      "sha256": "c66cc67142f14012bc573349d84520c312fdacaf6dc12f9dddee779970cb3fe6"
+    },
+    "com/alensw/ui/view/u.java": {
+      "source": "rust/progressive/task407-src/com/alensw/ui/view/u.java",
+      "sha256": "a91baf5e819268fb0b62c5453349efb6a14ff2f1e35d4e1c397fd03371e3c5f1"
+    },
+    "com/alensw/ui/view/v.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/v.java",
+      "sha256": "4c80811fb7fffa7bff2456c84ade4cfecb3bbccca553fbca3a4b0956492ea7ac"
+    },
+    "com/alensw/ui/view/w.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/w.java",
+      "sha256": "204000c93aae320aa8738a53aa1f2337cea70e59a0de62f169dd4f587ab3a923"
+    },
+    "com/alensw/ui/view/x.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/x.java",
+      "sha256": "9daea5ffdb80fe5db4c7691e584d86afdb0848259270e59c900c0ccd47287659"
+    },
+    "com/alensw/ui/view/y.java": {
+      "source": "rust/progressive/task408-src/com/alensw/ui/view/y.java",
+      "sha256": "9462a20cf8ad9df1c787f46814680f24de93d0d9d7359479c72e3af217daa0d7"
+    },
+    "com/alensw/ui/view/z.java": {
+      "source": "rust/progressive/task410-src/com/alensw/ui/view/z.java",
+      "sha256": "cb8f8f62126e1610d6c6def02b0115840077656e9fa1def0c9d9daf4df84f22f"
+    },
+    "com/alensw/utils/StorageUtils.java": {
+      "source": "rust/progressive/task406-src/com/alensw/utils/StorageUtils.java",
+      "sha256": "84c7356513efe8e91fa285d13f6186dd154a88a5d26a313a18844135d07f2bd2"
+    },
+    "com/b/a/a.java": {
+      "source": "rust/progressive/task406-src/com/b/a/a.java",
+      "sha256": "6773c4fa8acfa00335aea143a063cad6e3ca035cbf05d646f2ff6b6e5d56c475"
+    },
+    "com/b/a/b.java": {
+      "source": "rust/progressive/task406-src/com/b/a/b.java",
+      "sha256": "c2c3c06a7326b690fcfba41353e6e2943ca2468cc45b92486c1e5df31f86f092"
+    },
+    "com/b/a/c.java": {
+      "source": "rust/progressive/task406-src/com/b/a/c.java",
+      "sha256": "2d50cb512cb4b652d7e139d505f81a3eee3b5641f623ffcfdfbe4c7707872efb"
+    },
+    "com/b/a/d.java": {
+      "source": "rust/progressive/task406-src/com/b/a/d.java",
+      "sha256": "3fa1a8ca407be8b4ec16112ef265e699a748aa5aaa159bd9365d1d7fc7415ee5"
+    },
+    "com/b/a/f.java": {
+      "source": "rust/progressive/task406-src/com/b/a/f.java",
+      "sha256": "6cde9e52245890419fc9e605dee37272cfd3f0d324f021d76d4eb1cb0ed642b1"
+    },
+    "com/b/a/g.java": {
+      "source": "rust/progressive/task406-src/com/b/a/g.java",
+      "sha256": "84f0e9c2a44fa764550363b1af74da2030bbe10798d40a30ff0aeac4eee8bec2"
+    },
+    "com/b/a/h.java": {
+      "source": "rust/progressive/task406-src/com/b/a/h.java",
+      "sha256": "826526c8fd47622bcf463959f992a43608c4cec7578858ff440bfa2bf0a772e4"
+    },
+    "com/b/a/i.java": {
+      "source": "rust/progressive/task406-src/com/b/a/i.java",
+      "sha256": "daae02e26397a2d1294a22bc0f8229893385d8bf67ae22b2d27496179e5683cb"
+    },
+    "com/b/a/j.java": {
+      "source": "rust/progressive/task406-src/com/b/a/j.java",
+      "sha256": "355d721e3cb4be0ef95d66ebc5094c0181bab54e58e3ba39923b83fea38d0afc"
+    },
+    "com/b/a/k.java": {
+      "source": "rust/progressive/task406-src/com/b/a/k.java",
+      "sha256": "b55700a637a9bf3f009ac29e595f9b0c286568bd745642f0d420d4e4aeca5ca0"
+    },
+    "com/b/a/l.java": {
+      "source": "rust/progressive/task406-src/com/b/a/l.java",
+      "sha256": "1e1a80115bb9193f746479559428af1d7caa374a4ebff7989de0cb39aa4c51ec"
+    },
+    "io/github/jason840709/quickpic/CropActivity.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/CropActivity.java",
+      "sha256": "3aa70be60089a7d0e6331d5ea98de6876b7da27268ee90e67a23f04e36e4a73c"
+    },
+    "io/github/jason840709/quickpic/FileProvider.java": {
+      "source": "rust/progressive/src/io/github/jason840709/quickpic/FileProvider.java",
+      "sha256": "e1688ab705c7fdc15d29fd70e72e41e16b0b05eadaff1b1dddad1fa46a3b2996"
+    },
+    "io/github/jason840709/quickpic/GalleryActivity.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/GalleryActivity.java",
+      "sha256": "a61bad9b8f87f252f4f81c6575da3b69db674239eda22105b060cc942311525b"
+    },
+    "io/github/jason840709/quickpic/PlayerActivity.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/PlayerActivity.java",
+      "sha256": "fb4874d7fdd233926dd036090e4eef0df357c60087388c200cc501e88c21d414"
+    },
+    "io/github/jason840709/quickpic/PlayerView.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/PlayerView.java",
+      "sha256": "62a696604ad9ef73fd2f6e006aea3f56ee2b70bd0e61d81b6b903a98bc9d3d75"
+    },
+    "io/github/jason840709/quickpic/QuickApp.java": {
+      "source": "rust/progressive/task409-src/io/github/jason840709/quickpic/QuickApp.java",
+      "sha256": "197d1ee5c97b2a6bedfa90aabc8759ff7c1233a04562db8785b15210103c6ef6"
+    },
+    "io/github/jason840709/quickpic/VolumeBar.java": {
+      "source": "rust/progressive/task406-src/io/github/jason840709/quickpic/VolumeBar.java",
+      "sha256": "fe7b955b28b5d09860b56a7692d34bc72ea3864e613b9bcbc3f786a363a8f97e"
+    },
+    "io/github/jason840709/quickpic/WallpaperActivity.java": {
+      "source": "rust/progressive/task407-src/io/github/jason840709/quickpic/WallpaperActivity.java",
+      "sha256": "db3a74a51d3863e3f64ab37894b5c7c9c23abe63faa185c29a1e9b2e3a8f18d8"
+    },
+    "io/github/jason840709/quickpic/aa.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/aa.java",
+      "sha256": "b0317398988296a0ef7c88ec2d8ab173fc276ac1301bba83386197a1f6ce805f"
+    },
+    "io/github/jason840709/quickpic/ab.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/ab.java",
+      "sha256": "bf67effebbba967158234698a6b3ee50d4e1ebdc5aff470d854c90acbc3a04bf"
+    },
+    "io/github/jason840709/quickpic/ac.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/ac.java",
+      "sha256": "5a2afcbee671160e09bd5b2d0fee77e1ce09def59b9e2f504e6189db42559d62"
+    },
+    "io/github/jason840709/quickpic/ad.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/ad.java",
+      "sha256": "188279b0ba3cec581955180f964d4719c45bd4425551c0e0c4ae47b23ac3174c"
+    },
+    "io/github/jason840709/quickpic/ae.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/ae.java",
+      "sha256": "a1e9aae5b1756c4611230d32b7bc24ea350064ff1d4ba2c24de044596114f955"
+    },
+    "io/github/jason840709/quickpic/af.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/af.java",
+      "sha256": "f19e3a89cb26ca7954bd5916bfd8dfaa81019df833b7cc19610fc020a36d7bb1"
+    },
+    "io/github/jason840709/quickpic/ag.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/ag.java",
+      "sha256": "ca34cfcada21662065ef063a1a2191563040a595c9556f4ca63a8d6f23991ace"
+    },
+    "io/github/jason840709/quickpic/ah.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/ah.java",
+      "sha256": "049ca9e1da833081aaf1c30df655a63202c6ae862517ccf3a072f4834c41dc40"
+    },
+    "io/github/jason840709/quickpic/ai.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/ai.java",
+      "sha256": "d6efa0aba8bbf08058bf7b3128d7ce0f630926451a50f8a047e7ff5174609f94"
+    },
+    "io/github/jason840709/quickpic/aj.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/aj.java",
+      "sha256": "167d375e3c2eae11021d4d95fb293ec19e26d3bcd28acf6e3f7cb7dcf8d175cb"
+    },
+    "io/github/jason840709/quickpic/ak.java": {
+      "source": "rust/progressive/task410-src/io/github/jason840709/quickpic/ak.java",
+      "sha256": "2cef1849f1b5a494d9026a98f78e56ff82edf8151ba0ed1aea6e44b01e6a0d91"
+    },
+    "io/github/jason840709/quickpic/al.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/al.java",
+      "sha256": "0fd33dea3759d5e1745d0ce3b795184e4f00961432d7f3838ba135903167f65d"
+    },
+    "io/github/jason840709/quickpic/am.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/am.java",
+      "sha256": "a43ec9a7236daca2e6fd9d0589dbfce0cf5afbef7e4bce049cd66e5e1a271daf"
+    },
+    "io/github/jason840709/quickpic/an.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/an.java",
+      "sha256": "68bdc39ac9b225abacc94cdf9228aadd318cfddca3bf690117ee4eb5ef046ddb"
+    },
+    "io/github/jason840709/quickpic/ao.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/ao.java",
+      "sha256": "d716d879c40a3d7f2740f90ea8a6340cc90d08d3d159f48146752e4067d7ec31"
+    },
+    "io/github/jason840709/quickpic/ap.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/ap.java",
+      "sha256": "febc034985e468cbc507b3597a8d69133886242e66476f6dc6b87181feab40fa"
+    },
+    "io/github/jason840709/quickpic/aq.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/aq.java",
+      "sha256": "9e79ed49d6e7d97e9f0f03cb565c3ccbfd21581dc2611cc6ed8296d13394a3a9"
+    },
+    "io/github/jason840709/quickpic/ar.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/ar.java",
+      "sha256": "d50237bbe5fe65845105908723ecacf148b3330f6f684d5925ae0cb13532faa2"
+    },
+    "io/github/jason840709/quickpic/as.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/as.java",
+      "sha256": "5cf6628d759596608c693a446101b24658feb3665101b3c16e167c2eba1d7416"
+    },
+    "io/github/jason840709/quickpic/at.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/at.java",
+      "sha256": "b8165e6784546f8e406630673087caf20684c3f7eec2a8bcd95cae2fb8e2b477"
+    },
+    "io/github/jason840709/quickpic/au.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/au.java",
+      "sha256": "0565a40eb01f21eb688b05ccfd2c34cf2cfac3f17fc18468c5bb4355e06553e4"
+    },
+    "io/github/jason840709/quickpic/av.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/av.java",
+      "sha256": "1eda4019e051722403074915dfc8d2eb09bf986eef6d1cbd222d1f027f149f9f"
+    },
+    "io/github/jason840709/quickpic/aw.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/aw.java",
+      "sha256": "12d4a1a09e2bbf177e83d9cfb3ee99a5f2e311d19acfc5c1f67af340b866f8de"
+    },
+    "io/github/jason840709/quickpic/ax.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/ax.java",
+      "sha256": "c0d8a8fca7e5d8038c4c63c1fd904201643c73ddf899b68af839fe3dc365c39d"
+    },
+    "io/github/jason840709/quickpic/ay.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/ay.java",
+      "sha256": "abec4d2d4d83dc0e765df073c3c16e254bbe8e0fbb8278bc00ca4a8f37abbbbe"
+    },
+    "io/github/jason840709/quickpic/az.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/az.java",
+      "sha256": "16b04591cc1358ff5184e317fec36e91a765185b244e0a622fb4873dc35049e8"
+    },
+    "io/github/jason840709/quickpic/ba.java": {
+      "source": "rust/progressive/task409-src/io/github/jason840709/quickpic/ba.java",
+      "sha256": "7f01f7dff1d23971cdfa5e34a0f6c9b8217f00d0e267ecf46236298cc1451c49"
+    },
+    "io/github/jason840709/quickpic/bb.java": {
+      "source": "rust/progressive/task409-src/io/github/jason840709/quickpic/bb.java",
+      "sha256": "077df31a10119edf431ea7f713cd13c86b9f195b186dea7c86abcd59910f7e06"
+    },
+    "io/github/jason840709/quickpic/bc.java": {
+      "source": "rust/progressive/task409-src/io/github/jason840709/quickpic/bc.java",
+      "sha256": "2bf2c983dca68921f604e3ba5db4582ae8e772dc8811b4ccffedaf6a7dcfcd74"
+    },
+    "io/github/jason840709/quickpic/bd.java": {
+      "source": "rust/progressive/task409-src/io/github/jason840709/quickpic/bd.java",
+      "sha256": "6b3f8b80b4cf3ec7c08c93cb81f64e95b2586f0051025d3943d91ecb222c7c8a"
+    },
+    "io/github/jason840709/quickpic/be.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/be.java",
+      "sha256": "483efd2983eb0816df6491a515e986d88c1c40f44dad986d3770a5bf21e1c25a"
+    },
+    "io/github/jason840709/quickpic/bf.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/bf.java",
+      "sha256": "1c68aa14b784f47ee5849ce18f3386184c1c31d61e36ef6d933163dde6e4c171"
+    },
+    "io/github/jason840709/quickpic/bg.java": {
+      "source": "rust/progressive/task406-src/io/github/jason840709/quickpic/bg.java",
+      "sha256": "df4786a8d77845bab0f7302f7b7bb314ecfb3e91f93d1d4a09786abc9e749a52"
+    },
+    "io/github/jason840709/quickpic/i.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/i.java",
+      "sha256": "bcac6e867b5dfc88bd532a0e50ebea94f01d5df59d1b2022a4b11babecfc3cfb"
+    },
+    "io/github/jason840709/quickpic/j.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/j.java",
+      "sha256": "b8dab465cbe6d851417be975c95e5957915110c5aeffd8261877b000e8281dd0"
+    },
+    "io/github/jason840709/quickpic/k.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/k.java",
+      "sha256": "8a5c2c60361f1050dd5be699b3ae207ba22f7a99fa64e668ceaa9d1328b54c27"
+    },
+    "io/github/jason840709/quickpic/l.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/l.java",
+      "sha256": "5f2f40d9668c78d55f7b51e25837a63c106c0f8e46f93231e25884ce7758d2ff"
+    },
+    "io/github/jason840709/quickpic/m.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/m.java",
+      "sha256": "bdbc2a23f11649314fd59aed9bbf36488c94cf926d76ccfd375f1c614dbc1fb5"
+    },
+    "io/github/jason840709/quickpic/n.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/n.java",
+      "sha256": "c19be39c1d6673f8d56acafa0a4a57d6dbf4a49f6ffac3996e4c8d8390178f53"
+    },
+    "io/github/jason840709/quickpic/o.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/o.java",
+      "sha256": "d8107f327a24044c032fec06b92683e9a4bdf898bef01483c13fea5f91f5c17b"
+    },
+    "io/github/jason840709/quickpic/p.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/p.java",
+      "sha256": "06ef14c5ba7bf5406c6c509079f7c9148e758e2bcbb69c49a0993e789ab6fcd4"
+    },
+    "io/github/jason840709/quickpic/q.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/q.java",
+      "sha256": "ebc725eaa55535cd06aae2fad5e9731890099107706d946741e28f6a9bc3fc61"
+    },
+    "io/github/jason840709/quickpic/r.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/r.java",
+      "sha256": "9162b00a2138cf830affda0a49dfd449f3c54b91b89b5b018c9d1c092827d042"
+    },
+    "io/github/jason840709/quickpic/s.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/s.java",
+      "sha256": "887d5a177b6c327ee93dfdeafbef7ab706541c293aea05a7daf5dce8c4956ee3"
+    },
+    "io/github/jason840709/quickpic/t.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/t.java",
+      "sha256": "8fba62b084685d38efe90af3ea3806edb2c05883ac0e0c70b6c3ba2d3f745f81"
+    },
+    "io/github/jason840709/quickpic/u.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/u.java",
+      "sha256": "76d5440003f72a9477902d5c002caea59e79051a42c9f730f580fdf302ef9a22"
+    },
+    "io/github/jason840709/quickpic/v.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/v.java",
+      "sha256": "f307f0761671b030cac34cc44e196e66cab69814b81cafd68a44d3085793594b"
+    },
+    "io/github/jason840709/quickpic/w.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/w.java",
+      "sha256": "015d73fe4a798fa51b8709dca23e1e83251a86828873ba86b4d5acd96801d134"
+    },
+    "io/github/jason840709/quickpic/x.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/x.java",
+      "sha256": "1acb458a150ba9620e4ca211c47f8288a6751343b20e8db6838d54a5cc3d2ab6"
+    },
+    "io/github/jason840709/quickpic/y.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/y.java",
+      "sha256": "5fcfb4cdd5a40d67cc3cab79f215e14d4bdd86fcf9596a4ba82e4392f53cf71c"
+    },
+    "io/github/jason840709/quickpic/z.java": {
+      "source": "rust/progressive/task408-src/io/github/jason840709/quickpic/z.java",
+      "sha256": "1f89cd58ca53c2b31b63635c78f207a042770084ad5694c96d692151b63ec636"
+    }
+  }
+}

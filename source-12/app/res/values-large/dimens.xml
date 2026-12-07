@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="action_bar_size">56.0dip</dimen>
+    <dimen name="button_width">56.0dip</dimen>
+    <dimen name="button_height">56.0dip</dimen>
+    <dimen name="button_padding">12.0dip</dimen>
+    <dimen name="circle_size">72.0dip</dimen>
+    <dimen name="circle2_size">56.0dip</dimen>
+    <dimen name="comment_text_size">18.0sp</dimen>
+    <dimen name="detail_text_size">14.0sp</dimen>
+    <dimen name="detail2_text_size">16.0sp</dimen>
+    <dimen name="folder_item_size">64.0dip</dimen>
+    <dimen name="grid_text_size">16.0sp</dimen>
+    <dimen name="grid_subtext_size">13.0sp</dimen>
+    <dimen name="home_width">64.0dip</dimen>
+    <dimen name="menu_text_size">18.0sp</dimen>
+    <dimen name="overflow_width">40.0dip</dimen>
+    <dimen name="overflow_padding">12.0dip</dimen>
+    <dimen name="overflow_padding_left">4.0dip</dimen>
+</resources>

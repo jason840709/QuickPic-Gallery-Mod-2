@@ -1,0 +1,15 @@
+# QuickPic FileTypeMap: isolated Rust unit
+
+Host characterization only; not connected to the App. The original x86 ELF bytes are shared by the supplied 4.5.2-named APKs and the 8.8.5 canonical reference. This does not establish identical Java/cache/UI behavior or APK authorship.
+
+`src/port.rs` holds the original 256 high-byte buckets, OR0x20 four-byte key, append-linked first-match chains, slash grammar, re-init clearing, last-dot/hidden filtering and the constrained DT_REG result (-6 when empty). Safe indices replace 32-bit native pointers; the core has no I/O, JNI, new sort or Unicode normalization. Public Rust APIs: `FileTypeMap::new`, `init_ascii`, `lookup_regular_ascii`, `clear`. Clearing frees the old index arena. JSON names/result vectors are host fixture transport, not a production scanner or callback bridge.
+
+The supported range is non-NUL ASCII config (<=2048 bytes), ASCII filename components (1..255 bytes), and fixture flags0/2 only. UTF8/modifiedUTF8, other flags, real stat/d_type/symlink/primary-root rules, cancellation, callback exceptions and MediaDates integration remain unimplemented and unclaimed. Historical extension quirks must not silently remove modern Java/E-Ink/date/reader features when an App adapter is later considered.
+
+Baseline: `rust/baseline/filetype/com/alensw/jni/FileTypeCase.java` starts the pinned Python original-instruction oracle with a five-second deadline, bounded stdin/stdout/stderr, and reader/writer/process cleanup. It verifies a 43-file SHA manifest covering oracle.py, baseline.py, original .so and the entire project-local Unicorn runtime. `verify_oracle.py` checks the complete group plus the immutable 187 original outputs; the Java wrapper alone is not the original implementation fingerprint.
+
+Validation: rust-anything5.0.1 bridge/record/build/diff/gate. First diff and gate passed 209/209: the original27+seed160 unchanged outputs, 20 transport errors, and two additional valid transport/ASCII cases. Five Rust tests also check all187 original outputs. No known-diffs or float tolerance. No throughput bench: Unicorn/process startup cost would not measure old native speed. No Android/App/physical SD speed claim.
+
+Run `/opt/anaconda3/bin/python -B verify_oracle.py` from this folder. Reapply `patch_java_null.py` after generated Java refresh to retain the original IllegalArgumentException null contract. Build/test tools use shared CARGO_HOME/RUSTUP_HOME, root `target`, release profile and project `tmp/filetype`; the rust-anything runner copies one dylib into this folder's `target/release` (no second dependency/build cache). Workspace Cargo.lock is at the project root; its only added package is quickpic_filetype, without existing dependency upgrades. The gate's missing local Cargo.lock notice refers to its per-unit check.
+
+Evidence: `rust/evidence/filetype-gate-first.json`, `filetype-record-parity.json`, `native-oracle-v1-source-receipt.json`, `native-oracle-author-lineage.json`, and the final filetype receipt. The seven SAFETY-annotated unsafe uses are generated JNI only; port.rs forbids unsafe. Source constraints and the final App integration/performance gates are separate.

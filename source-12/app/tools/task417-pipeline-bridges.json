@@ -1,0 +1,314 @@
+[
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 81,
+    "key": "com.alensw.a.ao#a(com.alensw.a.ao,android.graphics.Bitmap,int,int)",
+    "target": "resizeToAreaLimit(bitmap,targetArea,maximumArea)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 85,
+    "key": "com.alensw.a.ao#a(com.alensw.a.ao,android.net.Uri,java.lang.String,long,com.alensw.b.h.a,int)",
+    "target": "decodeCachedPreview(uri,sourcePath,modifiedSeconds,options,minimumArea)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 109,
+    "key": "com.alensw.a.ao#a(com.alensw.a.ao)",
+    "target": "previewDiskCache",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 128,
+    "key": "com.alensw.a.ao#a(com.alensw.a.ao,android.net.Uri,java.lang.String,long)",
+    "target": "schedulePreviewWrite(uri,sourcePath,modifiedSeconds)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 132,
+    "key": "com.alensw.a.ao#a(com.alensw.a.ao,android.net.Uri)",
+    "target": "isPreviewWriteActive(uri)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 150,
+    "key": "com.alensw.a.ao#a(java.lang.String,com.alensw.b.h.j)",
+    "target": "encodePreviewFile(path,picture)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 154,
+    "key": "com.alensw.a.ao#b(com.alensw.a.ao)",
+    "target": "pendingPreviewWrites",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 173,
+    "key": "com.alensw.a.ao#c(com.alensw.a.ao)",
+    "target": "contentResolver",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 177,
+    "key": "com.alensw.a.ao#d(com.alensw.a.ao)",
+    "target": "previewDecodeWidth",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 186,
+    "key": "com.alensw.a.ao#e(com.alensw.a.ao)",
+    "target": "metadataCache",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 198,
+    "key": "com.alensw.a.ao#f(com.alensw.a.ao)",
+    "target": "pictureCache",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 219,
+    "key": "com.alensw.a.ao#g(com.alensw.a.ao)",
+    "target": "openPreviewDiskCache()",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 223,
+    "key": "com.alensw.a.ao#h(com.alensw.a.ao)",
+    "target": "releaseReserveBitmap()",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 227,
+    "key": "com.alensw.a.ao#i(com.alensw.a.ao)",
+    "target": "previewTargetArea",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 231,
+    "key": "com.alensw.a.ao#j(com.alensw.a.ao)",
+    "target": "previewMaximumArea",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 235,
+    "key": "com.alensw.a.ao#k(com.alensw.a.ao)",
+    "target": "allocateReserveBitmap()",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 239,
+    "key": "com.alensw.a.ao#l(com.alensw.a.ao)",
+    "target": "displayMaximumDimension",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 243,
+    "key": "com.alensw.a.ao#m(com.alensw.a.ao)",
+    "target": "displayMaximumArea",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 247,
+    "key": "com.alensw.a.ao#n(com.alensw.a.ao)",
+    "target": "activePreviewTasks",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 103,
+    "key": "com.alensw.a.at#a(com.alensw.a.at)",
+    "target": "previewReference",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 62,
+    "key": "com.alensw.a.bc#a(com.alensw.a.bc)",
+    "target": "pendingOperations",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 129,
+    "key": "com.alensw.a.bc#a(com.alensw.a.bc,boolean)",
+    "target": "ensureDatabaseOpen(readOnly)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 151,
+    "key": "com.alensw.a.bc#b(com.alensw.a.bc)",
+    "target": "writeAheadLoggingEnabled",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 155,
+    "key": "com.alensw.a.bc#c(com.alensw.a.bc)",
+    "target": "database",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 159,
+    "key": "com.alensw.a.bc#e()",
+    "target": "PENDING_CACHE_MISS",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 85,
+    "key": "com.alensw.a.v#a(com.alensw.a.v,com.alensw.a.e,boolean)",
+    "target": "scanFolder(folder,updateCache)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 110,
+    "key": "com.alensw.a.v#a(com.alensw.a.v)",
+    "target": "nativeScanner",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 114,
+    "key": "com.alensw.a.v#a(com.alensw.a.v,com.alensw.a.al)",
+    "target": "nativeScanner = scanner (assignment result)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 233,
+    "key": "com.alensw.a.v#b(com.alensw.a.v)",
+    "target": "refreshCachedFolders()",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 366,
+    "key": "com.alensw.a.v#c(com.alensw.a.v)",
+    "target": "scanRoots()",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 23,
+    "key": "com.alensw.a.u#a(com.alensw.a.u)",
+    "target": "folderPreferences",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 27,
+    "key": "com.alensw.a.u#a(com.alensw.a.u,java.util.HashMap)",
+    "target": "exclusionRules = rules (assignment result)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 32,
+    "key": "com.alensw.a.u#a(com.alensw.a.u,java.lang.String[])",
+    "target": "excludedPaths = paths (assignment result)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 37,
+    "key": "com.alensw.a.u#b(com.alensw.a.u)",
+    "target": "implicitExcludedPaths",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 41,
+    "key": "com.alensw.a.u#b(com.alensw.a.u,java.lang.String[])",
+    "target": "includedPaths = paths (assignment result)",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 46,
+    "key": "com.alensw.a.u#c(com.alensw.a.u)",
+    "target": "exclusionRules",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 50,
+    "key": "com.alensw.a.u#d(com.alensw.a.u)",
+    "target": "excludedPaths",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 54,
+    "key": "com.alensw.a.u#e(com.alensw.a.u)",
+    "target": "includedPaths",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 58,
+    "key": "com.alensw.a.u#f(com.alensw.a.u)",
+    "target": "folderModes",
+    "action": "Replace resolved call sites with direct field access or target method invocation; remove accessor declaration.",
+    "safety": "Pure forwarding bridge; preserve argument evaluation order, access checks, assignment result and null behavior. Target private members become package-private for sibling helper access."
+  }
+]

@@ -4,6 +4,15 @@
 
 QuickPic Gallery Mod II is an Android gallery maintained by Jason Chen. It builds on [WSTxda’s QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases), adding viewing controls for e-readers, E-Ink screens and modern Android devices. It works on phones and tablets; its installed name is **快圖**.
 
+> **Version 12: Fully Rust-based development build (currently 12.2.7)**
+>
+> Starting with version 12, QuickPic's core has been rewritten in Rust and the source code is public: the reading core (album scanning, image caching, prefetching, decoding, and page turns) is written in Rust, and the Android shell is compilable Java. The source code is in [`source-12/`](source-12/). Version 12 is an **unstable development build**. It isn't perfect yet, but it is generally usable, and anyone interested is welcome to try it. For stable use, please stay on [11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29).
+>
+> Version 12 also introduces three changes to appearance and installation:
+> - The app icon has changed.
+> - The app name has changed from "快圖" to "快圖Eink".
+> - The package name is now `io.quickpic.eink`, so it **cannot be installed over 11.x**. It installs alongside 11.x as a separate app, and settings will not be carried over.
+
 ## Project features
 
 ### E-readers and E-Ink screens

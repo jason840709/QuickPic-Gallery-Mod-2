@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:visibility="gone" android:layout_width="@dimen/menu_icon_size" android:layout_height="@dimen/menu_icon_size" android:scaleType="fitCenter" />
+    <TextView android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/title" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="0.0dip" android:layout_height="@dimen/menu_item_height" android:layout_weight="1.0" style="@style/MenuText" />
+    <CheckBox android:layout_gravity="center_vertical" android:id="@id/check" android:focusable="false" android:visibility="gone" android:clickable="false" android:duplicateParentState="true" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

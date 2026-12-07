@@ -1,0 +1,45 @@
+{
+  "12.2.5": {
+    "added_classes": [
+      "Lcom/alensw/jni/FolderDelete$Location;"
+    ],
+    "removed_classes": [],
+    "retired_native_signatures": [],
+    "reason": "Restore the original FolderDelete grant/path planner and deletion flow."
+  },
+  "12.2.6": {
+    "added_classes": [],
+    "removed_classes": [
+      "Lcom/alensw/jni/FolderDelete$1;",
+      "Lcom/alensw/jni/RustAlbumList$$ExternalSyntheticLambda1;",
+      "Lcom/alensw/jni/RustDateSort$$ExternalSyntheticLambda1;",
+      "Lcom/alensw/jni/RustPageList$$ExternalSyntheticLambda2;"
+    ],
+    "retired_native_signatures": [],
+    "added_native_signatures": [
+      [
+        "Lcom/alensw/jni/RustFileOps;",
+        "nativeOriginalTree",
+        "(Landroid/app/Dialog;Ljava/lang/String;Ljava/lang/String;Z)Z"
+      ],
+      [
+        "Lcom/alensw/jni/RustPageList;",
+        "insertBulk",
+        "(JII)[I"
+      ],
+      [
+        "Lcom/alensw/jni/RustPageList;",
+        "originalOrder",
+        "([Ljava/lang/Object;Ljava/util/Comparator;)[I"
+      ]
+    ],
+    "reason": "Remove generated ranking/natural-sort lambdas and the FolderDelete private-constructor marker after those source bodies are ported to Rust. Three explicit JNI transport methods are added."
+  },
+  "12.2.7": {
+    "added_classes": [],
+    "removed_classes": [],
+    "retired_native_signatures": [],
+    "added_native_signatures": [],
+    "reason": "Restore original Java thumbnail map/LRU and direct viewport callbacks; remove scan gating for existing album cover requests. Keep supplied picker/screensaver fixes."
+  }
+}

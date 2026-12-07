@@ -1,0 +1,16 @@
+[workspace]
+members = ["rust/units/eink", "rust/units/reader", "rust/units/filetype", "rust/units/folders", "rust/units/dates", "rust/units/scan-priority", "rust/units/cache", "rust/units/loader", "rust/units/date-sort", "rust/app"]
+resolver = "3"
+
+[profile.dev]
+debug = "line-tables-only"
+incremental = false
+
+[profile.dev.package."*"]
+debug = false
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+debug = false
+strip = "debuginfo"

@@ -1,0 +1,16 @@
+[package]
+name = "quickpic_date_sort"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["rlib", "cdylib"]
+
+[features]
+default = []
+verification = ["dep:jni", "dep:serde", "dep:serde_json"]
+
+[dependencies]
+jni = { version = "=0.21.1", optional = true }
+serde = { version = "=1.0.229", features = ["derive"], optional = true }
+serde_json = { version = "=1.0.154", optional = true }

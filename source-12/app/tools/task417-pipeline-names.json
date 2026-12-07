@@ -1,0 +1,4376 @@
+[
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 4,
+    "old": "ao",
+    "new": "PictureLoader",
+    "kind": "CLASS",
+    "reason": "Describes the existing PictureLoader role; no behavior change.",
+    "key": "com.alensw.a.ao"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 5,
+    "old": "b",
+    "new": "displayPixelArea",
+    "kind": "FIELD",
+    "reason": "Describes the existing displayPixelArea role; no behavior change.",
+    "key": "com.alensw.a.ao#b"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 6,
+    "old": "c",
+    "new": "previewDecodeWidth",
+    "kind": "FIELD",
+    "reason": "Describes the existing previewDecodeWidth role; no behavior change.",
+    "key": "com.alensw.a.ao#c"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 7,
+    "old": "d",
+    "new": "previewTargetArea",
+    "kind": "FIELD",
+    "reason": "Describes the existing previewTargetArea role; no behavior change.",
+    "key": "com.alensw.a.ao#d"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 8,
+    "old": "e",
+    "new": "previewMaximumArea",
+    "kind": "FIELD",
+    "reason": "Describes the existing previewMaximumArea role; no behavior change.",
+    "key": "com.alensw.a.ao#e"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 9,
+    "old": "f",
+    "new": "displayMaximumDimension",
+    "kind": "FIELD",
+    "reason": "Describes the existing displayMaximumDimension role; no behavior change.",
+    "key": "com.alensw.a.ao#f"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 10,
+    "old": "g",
+    "new": "displayMaximumArea",
+    "kind": "FIELD",
+    "reason": "Describes the existing displayMaximumArea role; no behavior change.",
+    "key": "com.alensw.a.ao#g"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 11,
+    "old": "h",
+    "new": "context",
+    "kind": "FIELD",
+    "reason": "Describes the existing context role; no behavior change.",
+    "key": "com.alensw.a.ao#h"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 12,
+    "old": "i",
+    "new": "contentResolver",
+    "kind": "FIELD",
+    "reason": "Describes the existing contentResolver role; no behavior change.",
+    "key": "com.alensw.a.ao#i"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 13,
+    "old": "j",
+    "new": "previewDiskCache",
+    "kind": "FIELD",
+    "reason": "Describes the existing previewDiskCache role; no behavior change.",
+    "key": "com.alensw.a.ao#j"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 14,
+    "old": "n",
+    "new": "metadataCache",
+    "kind": "FIELD",
+    "reason": "Describes the existing metadataCache role; no behavior change.",
+    "key": "com.alensw.a.ao#n"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 15,
+    "old": "o",
+    "new": "pictureCache",
+    "kind": "FIELD",
+    "reason": "Describes the existing pictureCache role; no behavior change.",
+    "key": "com.alensw.a.ao#o"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 16,
+    "old": "p",
+    "new": "retainedPicture",
+    "kind": "FIELD",
+    "reason": "Describes the existing retainedPicture role; no behavior change.",
+    "key": "com.alensw.a.ao#p"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 17,
+    "old": "q",
+    "new": "reserveBitmapLock",
+    "kind": "FIELD",
+    "reason": "Describes the existing reserveBitmapLock role; no behavior change.",
+    "key": "com.alensw.a.ao#q"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 18,
+    "old": "r",
+    "new": "reserveBitmap",
+    "kind": "FIELD",
+    "reason": "Describes the existing reserveBitmap role; no behavior change.",
+    "key": "com.alensw.a.ao#r"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 19,
+    "old": "s",
+    "new": "pendingPreviewWrites",
+    "kind": "FIELD",
+    "reason": "Describes the existing pendingPreviewWrites role; no behavior change.",
+    "key": "com.alensw.a.ao#s"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 20,
+    "old": "a",
+    "new": "previewDiskCacheEnabled",
+    "kind": "FIELD",
+    "reason": "Describes the existing previewDiskCacheEnabled role; no behavior change.",
+    "key": "com.alensw.a.ao#a"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 21,
+    "old": "k",
+    "new": "fallbackDecodePool",
+    "kind": "FIELD",
+    "reason": "Describes the existing fallbackDecodePool role; no behavior change.",
+    "key": "com.alensw.a.ao#k"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 23,
+    "old": "l",
+    "new": "fallbackPreviewWritePool",
+    "kind": "FIELD",
+    "reason": "Describes the existing fallbackPreviewWritePool role; no behavior change.",
+    "key": "com.alensw.a.ao#l"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 25,
+    "old": "m",
+    "new": "activePreviewTasks",
+    "kind": "FIELD",
+    "reason": "Describes the existing activePreviewTasks role; no behavior change.",
+    "key": "com.alensw.a.ao#m"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 49,
+    "old": "a",
+    "new": "resizeToAreaLimit",
+    "kind": "METHOD",
+    "reason": "Describes the existing resizeToAreaLimit role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.graphics.Bitmap,int,int)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 73,
+    "old": "a",
+    "new": "decodeCachedPreview",
+    "kind": "METHOD",
+    "reason": "Describes the existing decodeCachedPreview role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long,com.alensw.b.h.a,int)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 89,
+    "old": "a",
+    "new": "decodePreviewFile",
+    "kind": "METHOD",
+    "reason": "Describes the existing decodePreviewFile role; no behavior change.",
+    "key": "com.alensw.a.ao#a(java.lang.String,com.alensw.b.h.a,int)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 113,
+    "old": "a",
+    "new": "schedulePreviewWrite",
+    "kind": "METHOD",
+    "reason": "Describes the existing schedulePreviewWrite role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 136,
+    "old": "a",
+    "new": "supportsRegionDecoding",
+    "kind": "METHOD",
+    "reason": "Describes the existing supportsRegionDecoding role; no behavior change.",
+    "key": "com.alensw.a.ao#a(com.alensw.b.h.k)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 158,
+    "old": "b",
+    "new": "encodePreviewFile",
+    "kind": "METHOD",
+    "reason": "Describes the existing encodePreviewFile role; no behavior change.",
+    "key": "com.alensw.a.ao#b(java.lang.String,com.alensw.b.h.j)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 181,
+    "old": "d",
+    "new": "isPreviewWriteActive",
+    "kind": "METHOD",
+    "reason": "Describes the existing isPreviewWriteActive role; no behavior change.",
+    "key": "com.alensw.a.ao#d(android.net.Uri)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 190,
+    "old": "e",
+    "new": "openPreviewDiskCache",
+    "kind": "METHOD",
+    "reason": "Describes the existing openPreviewDiskCache role; no behavior change.",
+    "key": "com.alensw.a.ao#e()"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 202,
+    "old": "f",
+    "new": "allocateReserveBitmap",
+    "kind": "METHOD",
+    "reason": "Describes the existing allocateReserveBitmap role; no behavior change.",
+    "key": "com.alensw.a.ao#f()"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 210,
+    "old": "g",
+    "new": "releaseReserveBitmap",
+    "kind": "METHOD",
+    "reason": "Describes the existing releaseReserveBitmap role; no behavior change.",
+    "key": "com.alensw.a.ao#g()"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 251,
+    "old": "a",
+    "new": "requestPicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing requestPicture role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,char,int,android.os.Handler)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 255,
+    "old": "a",
+    "new": "requestPicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing requestPicture role; no behavior change.",
+    "key": "com.alensw.a.ao#a(com.alensw.bean.CommonFile,int,android.os.Handler)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 266,
+    "old": "a",
+    "new": "acquireCachedPicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing acquireCachedPicture role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 274,
+    "old": "a",
+    "new": "trimPreviewDiskCacheAsync",
+    "kind": "METHOD",
+    "reason": "Describes the existing trimPreviewDiskCacheAsync role; no behavior change.",
+    "key": "com.alensw.a.ao#a()"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 285,
+    "old": "a",
+    "new": "invalidatePicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing invalidatePicture role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,boolean)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 293,
+    "old": "a",
+    "new": "cachePicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing cachePicture role; no behavior change.",
+    "key": "com.alensw.a.ao#a(com.alensw.b.h.j)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 297,
+    "old": "a",
+    "new": "executeDecode",
+    "kind": "METHOD",
+    "reason": "Describes the existing executeDecode role; no behavior change.",
+    "key": "com.alensw.a.ao#a(java.lang.Runnable)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 306,
+    "old": "b",
+    "new": "getCachedMetadata",
+    "kind": "METHOD",
+    "reason": "Describes the existing getCachedMetadata role; no behavior change.",
+    "key": "com.alensw.a.ao#b(android.net.Uri)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 310,
+    "old": "b",
+    "new": "clearMemoryCaches",
+    "kind": "METHOD",
+    "reason": "Describes the existing clearMemoryCaches role; no behavior change.",
+    "key": "com.alensw.a.ao#b()"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 315,
+    "old": "b",
+    "new": "retainPicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing retainPicture role; no behavior change.",
+    "key": "com.alensw.a.ao#b(com.alensw.b.h.j)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 325,
+    "old": "c",
+    "new": "clearDiskCaches",
+    "kind": "METHOD",
+    "reason": "Describes the existing clearDiskCaches role; no behavior change.",
+    "key": "com.alensw.a.ao#c()"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 332,
+    "old": "c",
+    "new": "containsCachedPicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing containsCachedPicture role; no behavior change.",
+    "key": "com.alensw.a.ao#c(android.net.Uri)"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 336,
+    "old": "d",
+    "new": "takeRetainedPicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing takeRetainedPicture role; no behavior change.",
+    "key": "com.alensw.a.ao#d()"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 28,
+    "old": "aVar",
+    "new": "metadataStorage",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing metadataStorage role; no behavior change.",
+    "key": "com.alensw.a.ao#<init>(android.content.Context)@1249:aVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 31,
+    "old": "apVar",
+    "new": "pictureStorage",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing pictureStorage role; no behavior change.",
+    "key": "com.alensw.a.ao#<init>(android.content.Context)@1373:apVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 41,
+    "old": "i",
+    "new": "screenWidth",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing screenWidth role; no behavior change.",
+    "key": "com.alensw.a.ao#<init>(android.content.Context)@1827:i"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 59,
+    "old": "fSqrt",
+    "new": "areaScale",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing areaScale role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.graphics.Bitmap,int,int)@2544:fSqrt"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 60,
+    "old": "fRound",
+    "new": "widthLimitScale",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing widthLimitScale role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.graphics.Bitmap,int,int)@2603:fRound"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 61,
+    "old": "fRound2",
+    "new": "heightLimitScale",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing heightLimitScale role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.graphics.Bitmap,int,int)@2663:fRound2"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 65,
+    "old": "bitmapA",
+    "new": "resizedBitmap",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing resizedBitmap role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.graphics.Bitmap,int,int)@2848:bitmapA"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 74,
+    "old": "fileA",
+    "new": "previewFile",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing previewFile role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long,com.alensw.b.h.a,int)@3150:fileA"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 114,
+    "old": "auVar",
+    "new": "writeState",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing writeState role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long)@4741:auVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 119,
+    "old": "arVar",
+    "new": "writeTask",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing writeTask role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long)@4967:arVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 120,
+    "old": "rustImageScheduler",
+    "new": "previewScheduler",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing previewScheduler role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long)@5064:rustImageScheduler"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 140,
+    "old": "i",
+    "new": "pixelArea",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing pixelArea role; no behavior change.",
+    "key": "com.alensw.a.ao#a(com.alensw.b.h.k)@5664:i"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 182,
+    "old": "auVar",
+    "new": "writeState",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing writeState role; no behavior change.",
+    "key": "com.alensw.a.ao#d(android.net.Uri)@7121:auVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 191,
+    "old": "zA",
+    "new": "opened",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing opened role; no behavior change.",
+    "key": "com.alensw.a.ao#e()@7353:zA"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 256,
+    "old": "asVar",
+    "new": "request",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing request role; no behavior change.",
+    "key": "com.alensw.a.ao#a(com.alensw.bean.CommonFile,int,android.os.Handler)@8949:asVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 257,
+    "old": "rustImageScheduler",
+    "new": "decodeScheduler",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing decodeScheduler role; no behavior change.",
+    "key": "com.alensw.a.ao#a(com.alensw.bean.CommonFile,int,android.os.Handler)@9077:rustImageScheduler"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 267,
+    "old": "jVar",
+    "new": "cachedPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedPicture role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri)@9395:jVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 276,
+    "old": "rustImageScheduler",
+    "new": "previewScheduler",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing previewScheduler role; no behavior change.",
+    "key": "com.alensw.a.ao#a()@9625:rustImageScheduler"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 298,
+    "old": "rustImageScheduler",
+    "new": "decodeScheduler",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing decodeScheduler role; no behavior change.",
+    "key": "com.alensw.a.ao#a(java.lang.Runnable)@10248:rustImageScheduler"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 337,
+    "old": "jVar",
+    "new": "picture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing picture role; no behavior change.",
+    "key": "com.alensw.a.ao#d()@11113:jVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 49,
+    "old": "i",
+    "new": "targetArea",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing targetArea role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.graphics.Bitmap,int,int)@2274:i"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 49,
+    "old": "i2",
+    "new": "maximumArea",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing maximumArea role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.graphics.Bitmap,int,int)@2281:i2"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 73,
+    "old": "str",
+    "new": "sourcePath",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing sourcePath role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long,com.alensw.b.h.a,int)@3084:str"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 73,
+    "old": "j",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long,com.alensw.b.h.a,int)@3094:j"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 73,
+    "old": "aVar",
+    "new": "options",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing options role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long,com.alensw.b.h.a,int)@3114:aVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 73,
+    "old": "i",
+    "new": "minimumArea",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing minimumArea role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long,com.alensw.b.h.a,int)@3124:i"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 113,
+    "old": "str",
+    "new": "sourcePath",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing sourcePath role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long)@4702:str"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 113,
+    "old": "j",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,java.lang.String,long)@4712:j"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 136,
+    "old": "kVar",
+    "new": "metadata",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing metadata role; no behavior change.",
+    "key": "com.alensw.a.ao#a(com.alensw.b.h.k)@5557:kVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 251,
+    "old": "c",
+    "new": "mediaKind",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing mediaKind role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,char,int,android.os.Handler)@8702:c"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 251,
+    "old": "i",
+    "new": "requestKind",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing requestKind role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,char,int,android.os.Handler)@8709:i"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 255,
+    "old": "i",
+    "new": "requestKind",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing requestKind role; no behavior change.",
+    "key": "com.alensw.a.ao#a(com.alensw.bean.CommonFile,int,android.os.Handler)@8892:i"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 285,
+    "old": "z",
+    "new": "includeDiskCache",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing includeDiskCache role; no behavior change.",
+    "key": "com.alensw.a.ao#a(android.net.Uri,boolean)@9951:z"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 293,
+    "old": "jVar",
+    "new": "picture",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing picture role; no behavior change.",
+    "key": "com.alensw.a.ao#a(com.alensw.b.h.j)@10116:jVar"
+  },
+  {
+    "file": "com/alensw/a/ao.java",
+    "line": 315,
+    "old": "jVar",
+    "new": "picture",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing picture role; no behavior change.",
+    "key": "com.alensw.a.ao#b(com.alensw.b.h.j)@10666:jVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 4,
+    "old": "at",
+    "new": "PictureDecodeTask",
+    "kind": "CLASS",
+    "reason": "Describes the existing PictureDecodeTask role; no behavior change.",
+    "key": "com.alensw.a.at"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 5,
+    "old": "a",
+    "new": "sourceFile",
+    "kind": "FIELD",
+    "reason": "Describes the existing sourceFile role; no behavior change.",
+    "key": "com.alensw.a.at#a"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 6,
+    "old": "b",
+    "new": "requestKind",
+    "kind": "FIELD",
+    "reason": "Describes the existing requestKind role; no behavior change.",
+    "key": "com.alensw.a.at#b"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 7,
+    "old": "c",
+    "new": "loader",
+    "kind": "FIELD",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.at#c"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 8,
+    "old": "d",
+    "new": "resultHandler",
+    "kind": "FIELD",
+    "reason": "Describes the existing resultHandler role; no behavior change.",
+    "key": "com.alensw.a.at#d"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 9,
+    "old": "e",
+    "new": "sourceUri",
+    "kind": "FIELD",
+    "reason": "Describes the existing sourceUri role; no behavior change.",
+    "key": "com.alensw.a.at#e"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 10,
+    "old": "f",
+    "new": "sourcePath",
+    "kind": "FIELD",
+    "reason": "Describes the existing sourcePath role; no behavior change.",
+    "key": "com.alensw.a.at#f"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 11,
+    "old": "g",
+    "new": "useRegionTiles",
+    "kind": "FIELD",
+    "reason": "Describes the existing useRegionTiles role; no behavior change.",
+    "key": "com.alensw.a.at#g"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 12,
+    "old": "h",
+    "new": "modifiedSeconds",
+    "kind": "FIELD",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.at#h"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 13,
+    "old": "i",
+    "new": "decodeOptions",
+    "kind": "FIELD",
+    "reason": "Describes the existing decodeOptions role; no behavior change.",
+    "key": "com.alensw.a.at#i"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 14,
+    "old": "j",
+    "new": "exifSession",
+    "kind": "FIELD",
+    "reason": "Describes the existing exifSession role; no behavior change.",
+    "key": "com.alensw.a.at#j"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 15,
+    "old": "k",
+    "new": "previewReference",
+    "kind": "FIELD",
+    "reason": "Describes the existing previewReference role; no behavior change.",
+    "key": "com.alensw.a.at#k"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 16,
+    "old": "l",
+    "new": "referenceCount",
+    "kind": "FIELD",
+    "reason": "Describes the existing referenceCount role; no behavior change.",
+    "key": "com.alensw.a.at#l"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 17,
+    "old": "m",
+    "new": "decodedSuccessfully",
+    "kind": "FIELD",
+    "reason": "Describes the existing decodedSuccessfully role; no behavior change.",
+    "key": "com.alensw.a.at#m"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 29,
+    "old": "a",
+    "new": "decodePreview",
+    "kind": "METHOD",
+    "reason": "Describes the existing decodePreview role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 107,
+    "old": "a",
+    "new": "dispatchPicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing dispatchPicture role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.h.j)"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 114,
+    "old": "a",
+    "new": "replaceMetadataPreview",
+    "kind": "METHOD",
+    "reason": "Describes the existing replaceMetadataPreview role; no behavior change.",
+    "key": "com.alensw.a.at#a(boolean)"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 121,
+    "old": "b",
+    "new": "decodeDisplayPreview",
+    "kind": "METHOD",
+    "reason": "Describes the existing decodeDisplayPreview role; no behavior change.",
+    "key": "com.alensw.a.at#b(com.alensw.b.c.f,android.net.Uri)"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 146,
+    "old": "c",
+    "new": "decodeFullPicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing decodeFullPicture role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 206,
+    "old": "g",
+    "new": "openSource",
+    "kind": "METHOD",
+    "reason": "Describes the existing openSource role; no behavior change.",
+    "key": "com.alensw.a.at#g()"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 232,
+    "old": "h",
+    "new": "prepareSourceMetadata",
+    "kind": "METHOD",
+    "reason": "Describes the existing prepareSourceMetadata role; no behavior change.",
+    "key": "com.alensw.a.at#h()"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 306,
+    "old": "a",
+    "new": "onTaskCancelled",
+    "kind": "METHOD",
+    "reason": "Describes the existing onTaskCancelled role; no behavior change.",
+    "key": "com.alensw.a.at#a()"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 321,
+    "old": "b",
+    "new": "onTaskDone",
+    "kind": "METHOD",
+    "reason": "Describes the existing onTaskDone role; no behavior change.",
+    "key": "com.alensw.a.at#b()"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 325,
+    "old": "c",
+    "new": "releaseMetadataPreview",
+    "kind": "METHOD",
+    "reason": "Describes the existing releaseMetadataPreview role; no behavior change.",
+    "key": "com.alensw.a.at#c()"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 336,
+    "old": "d",
+    "new": "retainTask",
+    "kind": "METHOD",
+    "reason": "Describes the existing retainTask role; no behavior change.",
+    "key": "com.alensw.a.at#d()"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 340,
+    "old": "e",
+    "new": "releaseTask",
+    "kind": "METHOD",
+    "reason": "Describes the existing releaseTask role; no behavior change.",
+    "key": "com.alensw.a.at#e()"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 359,
+    "old": "f",
+    "new": "decode",
+    "kind": "METHOD",
+    "reason": "Describes the existing decode role; no behavior change.",
+    "key": "com.alensw.a.at#f()"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 19,
+    "old": "aoVar",
+    "new": "loader",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.at#<init>(com.alensw.a.ao,com.alensw.bean.CommonFile,int,android.os.Handler)@782:aoVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 19,
+    "old": "i",
+    "new": "requestKind",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing requestKind role; no behavior change.",
+    "key": "com.alensw.a.at#<init>(com.alensw.a.ao,com.alensw.bean.CommonFile,int,android.os.Handler)@832:i"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 29,
+    "old": "fVar",
+    "new": "source",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing source role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1175:fVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 107,
+    "old": "jVar",
+    "new": "picture",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing picture role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.h.j)@4149:jVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 114,
+    "old": "z",
+    "new": "retainMetadataPreview",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing retainMetadataPreview role; no behavior change.",
+    "key": "com.alensw.a.at#a(boolean)@4332:z"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 121,
+    "old": "fVar",
+    "new": "source",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing source role; no behavior change.",
+    "key": "com.alensw.a.at#b(com.alensw.b.c.f,android.net.Uri)@4626:fVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 146,
+    "old": "fVar",
+    "new": "source",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing source role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)@5593:fVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 348,
+    "old": "obj",
+    "new": "other",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing other role; no behavior change.",
+    "key": "com.alensw.a.at#equals(java.lang.Object)@12317:obj"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 24,
+    "old": "strJ",
+    "new": "resolvedPath",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing resolvedPath role; no behavior change.",
+    "key": "com.alensw.a.at#<init>(com.alensw.a.ao,com.alensw.bean.CommonFile,int,android.os.Handler)@979:strJ"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 30,
+    "old": "bitmapA",
+    "new": "cachedBitmap",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedBitmap role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1236:bitmapA"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 31,
+    "old": "z",
+    "new": "decodedFromSource",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing decodedFromSource role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1261:z"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 32,
+    "old": "bitmapA2",
+    "new": "decodedBitmap",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing decodedBitmap role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1296:bitmapA2"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 33,
+    "old": "z2",
+    "new": "sampledOrAnimated",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing sampledOrAnimated role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1322:z2"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 34,
+    "old": "jVar",
+    "new": "cachedPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedPicture role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1351:jVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 41,
+    "old": "cH",
+    "new": "mediaKind",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing mediaKind role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1601:cH"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 42,
+    "old": "z3",
+    "new": "video",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing video role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1634:z3"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 43,
+    "old": "str",
+    "new": "sourcePath",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing sourcePath role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1665:str"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 44,
+    "old": "aVar",
+    "new": "options",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing options role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1704:aVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 45,
+    "old": "str2",
+    "new": "mimeType",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing mimeType role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1734:str2"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 46,
+    "old": "i",
+    "new": "orientation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing orientation role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1771:i"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 47,
+    "old": "i2",
+    "new": "sourceWidth",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing sourceWidth role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1795:i2"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 48,
+    "old": "i3",
+    "new": "sourceHeight",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing sourceHeight role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1827:i3"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 49,
+    "old": "iMin",
+    "new": "minimumPreviewArea",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing minimumPreviewArea role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1860:iMin"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 50,
+    "old": "bitmapA3",
+    "new": "embeddedPreview",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing embeddedPreview role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1964:bitmapA3"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 51,
+    "old": "z4",
+    "new": "previewWriteActive",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing previewWriteActive role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@1997:z4"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 56,
+    "old": "zA",
+    "new": "existingPreviewWrite",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing existingPreviewWrite role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@2256:zA"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 92,
+    "old": "bitmapA4",
+    "new": "resizedBitmap",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing resizedBitmap role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@3562:bitmapA4"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 93,
+    "old": "z5",
+    "new": "transformedPreview",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing transformedPreview role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@3680:z5"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 94,
+    "old": "jVar2",
+    "new": "previewPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing previewPicture role; no behavior change.",
+    "key": "com.alensw.a.at#a(com.alensw.b.c.f,android.net.Uri)@3739:jVar2"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 115,
+    "old": "jVar",
+    "new": "previousPreview",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing previousPreview role; no behavior change.",
+    "key": "com.alensw.a.at#a(boolean)@4362:jVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 122,
+    "old": "aVar",
+    "new": "options",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing options role; no behavior change.",
+    "key": "com.alensw.a.at#b(com.alensw.b.c.f,android.net.Uri)@4680:aVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 123,
+    "old": "dVarA",
+    "new": "animation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing animation role; no behavior change.",
+    "key": "com.alensw.a.at#b(com.alensw.b.c.f,android.net.Uri)@4720:dVarA"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 136,
+    "old": "bitmapA",
+    "new": "decodedBitmap",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing decodedBitmap role; no behavior change.",
+    "key": "com.alensw.a.at#b(com.alensw.b.c.f,android.net.Uri)@5182:bitmapA"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 141,
+    "old": "jVar",
+    "new": "displayPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing displayPicture role; no behavior change.",
+    "key": "com.alensw.a.at#b(com.alensw.b.c.f,android.net.Uri)@5384:jVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 147,
+    "old": "bitmapA",
+    "new": "decodedBitmap",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing decodedBitmap role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)@5654:bitmapA"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 150,
+    "old": "aVar",
+    "new": "options",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing options role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)@5813:aVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 151,
+    "old": "jVarA",
+    "new": "animationOrTiles",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing animationOrTiles role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)@5853:jVarA"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 157,
+    "old": "jVar",
+    "new": "picture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing picture role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)@6242:jVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 159,
+    "old": "z",
+    "new": "animated",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing animated role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)@6311:z"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 162,
+    "old": "dVar",
+    "new": "animation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing animation role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)@6442:dVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 163,
+    "old": "z2",
+    "new": "readerPrimed",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing readerPrimed role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)@6503:z2"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 201,
+    "old": "jVar2",
+    "new": "fullPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing fullPicture role; no behavior change.",
+    "key": "com.alensw.a.at#c(com.alensw.b.c.f,android.net.Uri)@7705:jVar2"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 207,
+    "old": "fVar",
+    "new": "source",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing source role; no behavior change.",
+    "key": "com.alensw.a.at#g()@7864:fVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 223,
+    "old": "aVar2",
+    "new": "options",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing options role; no behavior change.",
+    "key": "com.alensw.a.at#g()@8740:aVar2"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 234,
+    "old": "aVar",
+    "new": "options",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing options role; no behavior change.",
+    "key": "com.alensw.a.at#h()@9108:aVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 235,
+    "old": "kVar",
+    "new": "metadata",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing metadata role; no behavior change.",
+    "key": "com.alensw.a.at#h()@9148:kVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 236,
+    "old": "z",
+    "new": "metadataCached",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing metadataCached role; no behavior change.",
+    "key": "com.alensw.a.at#h()@9227:z"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 249,
+    "old": "fVarG",
+    "new": "source",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing source role; no behavior change.",
+    "key": "com.alensw.a.at#h()@9614:fVarG"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 341,
+    "old": "iDecrementAndGet",
+    "new": "remainingReferences",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing remainingReferences role; no behavior change.",
+    "key": "com.alensw.a.at#e()@12135:iDecrementAndGet"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 355,
+    "old": "atVar",
+    "new": "otherTask",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing otherTask role; no behavior change.",
+    "key": "com.alensw.a.at#equals(java.lang.Object)@12495:atVar"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 360,
+    "old": "z",
+    "new": "previewRequest",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing previewRequest role; no behavior change.",
+    "key": "com.alensw.a.at#f()@12652:z"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 370,
+    "old": "fVarH",
+    "new": "source",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing source role; no behavior change.",
+    "key": "com.alensw.a.at#f()@13002:fVarH"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 376,
+    "old": "jVarA",
+    "new": "decodedPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing decodedPicture role; no behavior change.",
+    "key": "com.alensw.a.at#f()@13236:jVarA"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 222,
+    "old": "th2",
+    "new": "openFailure",
+    "kind": "EXCEPTION_PARAMETER",
+    "reason": "Describes the existing openFailure role; no behavior change.",
+    "key": "com.alensw.a.at#g()@8704:th2"
+  },
+  {
+    "file": "com/alensw/a/at.java",
+    "line": 310,
+    "old": "th",
+    "new": "ignoredFailure",
+    "kind": "EXCEPTION_PARAMETER",
+    "reason": "Describes the existing ignoredFailure role; no behavior change.",
+    "key": "com.alensw.a.at#a()@11655:th"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 4,
+    "old": "bc",
+    "new": "ThumbnailDiskCache",
+    "kind": "CLASS",
+    "reason": "Describes the existing ThumbnailDiskCache role; no behavior change.",
+    "key": "com.alensw.a.bc"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 5,
+    "old": "a",
+    "new": "THUMBNAIL_CONFIG",
+    "kind": "FIELD",
+    "reason": "Describes the existing THUMBNAIL_CONFIG role; no behavior change.",
+    "key": "com.alensw.a.bc#a"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 6,
+    "old": "h",
+    "new": "THUMBNAIL_COLUMNS",
+    "kind": "FIELD",
+    "reason": "Describes the existing THUMBNAIL_COLUMNS role; no behavior change.",
+    "key": "com.alensw.a.bc#h"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 7,
+    "old": "p",
+    "new": "PENDING_CACHE_MISS",
+    "kind": "FIELD",
+    "reason": "Describes the existing PENDING_CACHE_MISS role; no behavior change.",
+    "key": "com.alensw.a.bc#p"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 8,
+    "old": "b",
+    "new": "cropThumbnails",
+    "kind": "FIELD",
+    "reason": "Describes the existing cropThumbnails role; no behavior change.",
+    "key": "com.alensw.a.bc#b"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 9,
+    "old": "c",
+    "new": "memoryThumbnailLimit",
+    "kind": "FIELD",
+    "reason": "Describes the existing memoryThumbnailLimit role; no behavior change.",
+    "key": "com.alensw.a.bc#c"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 10,
+    "old": "d",
+    "new": "thumbnailWidth",
+    "kind": "FIELD",
+    "reason": "Describes the existing thumbnailWidth role; no behavior change.",
+    "key": "com.alensw.a.bc#d"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 11,
+    "old": "e",
+    "new": "thumbnailHeight",
+    "kind": "FIELD",
+    "reason": "Describes the existing thumbnailHeight role; no behavior change.",
+    "key": "com.alensw.a.bc#e"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 12,
+    "old": "f",
+    "new": "albumCoverWidth",
+    "kind": "FIELD",
+    "reason": "Describes the existing albumCoverWidth role; no behavior change.",
+    "key": "com.alensw.a.bc#f"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 13,
+    "old": "g",
+    "new": "albumCoverHeight",
+    "kind": "FIELD",
+    "reason": "Describes the existing albumCoverHeight role; no behavior change.",
+    "key": "com.alensw.a.bc#g"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 14,
+    "old": "i",
+    "new": "context",
+    "kind": "FIELD",
+    "reason": "Describes the existing context role; no behavior change.",
+    "key": "com.alensw.a.bc#i"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 15,
+    "old": "j",
+    "new": "decodeMinimumWidth",
+    "kind": "FIELD",
+    "reason": "Describes the existing decodeMinimumWidth role; no behavior change.",
+    "key": "com.alensw.a.bc#j"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 16,
+    "old": "k",
+    "new": "legacyDatabaseName",
+    "kind": "FIELD",
+    "reason": "Describes the existing legacyDatabaseName role; no behavior change.",
+    "key": "com.alensw.a.bc#k"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 17,
+    "old": "l",
+    "new": "databaseOpened",
+    "kind": "FIELD",
+    "reason": "Describes the existing databaseOpened role; no behavior change.",
+    "key": "com.alensw.a.bc#l"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 18,
+    "old": "m",
+    "new": "writeAheadLoggingEnabled",
+    "kind": "FIELD",
+    "reason": "Describes the existing writeAheadLoggingEnabled role; no behavior change.",
+    "key": "com.alensw.a.bc#m"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 19,
+    "old": "n",
+    "new": "database",
+    "kind": "FIELD",
+    "reason": "Describes the existing database role; no behavior change.",
+    "key": "com.alensw.a.bc#n"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 20,
+    "old": "o",
+    "new": "writer",
+    "kind": "FIELD",
+    "reason": "Describes the existing writer role; no behavior change.",
+    "key": "com.alensw.a.bc#o"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 21,
+    "old": "q",
+    "new": "pendingOperations",
+    "kind": "FIELD",
+    "reason": "Describes the existing pendingOperations role; no behavior change.",
+    "key": "com.alensw.a.bc#q"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 66,
+    "old": "a",
+    "new": "createSchema",
+    "kind": "METHOD",
+    "reason": "Describes the existing createSchema role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.database.sqlite.SQLiteDatabase)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 70,
+    "old": "a",
+    "new": "recreateSchema",
+    "kind": "METHOD",
+    "reason": "Describes the existing recreateSchema role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.database.sqlite.SQLiteDatabase,int,int)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 76,
+    "old": "a",
+    "new": "openDatabase",
+    "kind": "METHOD",
+    "reason": "Describes the existing openDatabase role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.content.Context,boolean)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 133,
+    "old": "a",
+    "new": "ensureDatabaseOpen",
+    "kind": "METHOD",
+    "reason": "Describes the existing ensureDatabaseOpen role; no behavior change.",
+    "key": "com.alensw.a.bc#a(boolean)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 163,
+    "old": "a",
+    "new": "decodeThumbnailBitmap",
+    "kind": "METHOD",
+    "reason": "Describes the existing decodeThumbnailBitmap role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,com.alensw.b.h.a)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 188,
+    "old": "a",
+    "new": "acquireThumbnail",
+    "kind": "METHOD",
+    "reason": "Describes the existing acquireThumbnail role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.net.Uri,long,com.alensw.b.h.a)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 192,
+    "old": "a",
+    "new": "decodeThumbnail",
+    "kind": "METHOD",
+    "reason": "Describes the existing decodeThumbnail role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 240,
+    "old": "a",
+    "new": "acquireThumbnail",
+    "kind": "METHOD",
+    "reason": "Describes the existing acquireThumbnail role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String,long,com.alensw.b.h.a)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 259,
+    "old": "a",
+    "new": "closeDatabase",
+    "kind": "METHOD",
+    "reason": "Describes the existing closeDatabase role; no behavior change.",
+    "key": "com.alensw.a.bc#a()"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 266,
+    "old": "a",
+    "new": "invalidatePath",
+    "kind": "METHOD",
+    "reason": "Describes the existing invalidatePath role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 270,
+    "old": "a",
+    "new": "updateModifiedTime",
+    "kind": "METHOD",
+    "reason": "Describes the existing updateModifiedTime role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String,long)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 274,
+    "old": "a",
+    "new": "enqueueThumbnail",
+    "kind": "METHOD",
+    "reason": "Describes the existing enqueueThumbnail role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String,long,com.alensw.b.h.h)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 281,
+    "old": "b",
+    "new": "invalidateAll",
+    "kind": "METHOD",
+    "reason": "Describes the existing invalidateAll role; no behavior change.",
+    "key": "com.alensw.a.bc#b()"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 285,
+    "old": "b",
+    "new": "invalidateDirectory",
+    "kind": "METHOD",
+    "reason": "Describes the existing invalidateDirectory role; no behavior change.",
+    "key": "com.alensw.a.bc#b(java.lang.String)"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 289,
+    "old": "c",
+    "new": "startWriter",
+    "kind": "METHOD",
+    "reason": "Describes the existing startWriter role; no behavior change.",
+    "key": "com.alensw.a.bc#c()"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 296,
+    "old": "d",
+    "new": "stopWriterWhenIdle",
+    "kind": "METHOD",
+    "reason": "Describes the existing stopWriterWhenIdle role; no behavior change.",
+    "key": "com.alensw.a.bc#d()"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 66,
+    "old": "sQLiteDatabase",
+    "new": "database",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing database role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.database.sqlite.SQLiteDatabase)@3002:sQLiteDatabase"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 70,
+    "old": "sQLiteDatabase",
+    "new": "database",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing database role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.database.sqlite.SQLiteDatabase,int,int)@3230:sQLiteDatabase"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 70,
+    "old": "i",
+    "new": "oldVersion",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing oldVersion role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.database.sqlite.SQLiteDatabase,int,int)@3250:i"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 70,
+    "old": "i2",
+    "new": "newVersion",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing newVersion role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.database.sqlite.SQLiteDatabase,int,int)@3257:i2"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 76,
+    "old": "z",
+    "new": "readOnly",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing readOnly role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.content.Context,boolean)@3498:z"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 133,
+    "old": "z",
+    "new": "readOnly",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing readOnly role; no behavior change.",
+    "key": "com.alensw.a.bc#a(boolean)@5912:z"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 163,
+    "old": "fVar",
+    "new": "source",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing source role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,com.alensw.b.h.a)@6702:fVar"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 163,
+    "old": "aVar",
+    "new": "options",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing options role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,com.alensw.b.h.a)@6725:aVar"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 188,
+    "old": "j",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.net.Uri,long,com.alensw.b.h.a)@7665:j"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 188,
+    "old": "aVar",
+    "new": "options",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing options role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.net.Uri,long,com.alensw.b.h.a)@7685:aVar"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 192,
+    "old": "fVar",
+    "new": "source",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing source role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@7832:fVar"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 192,
+    "old": "c",
+    "new": "mediaKind",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing mediaKind role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@7843:c"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 192,
+    "old": "i",
+    "new": "targetWidth",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing targetWidth role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@7850:i"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 192,
+    "old": "i2",
+    "new": "targetHeight",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing targetHeight role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@7857:i2"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 192,
+    "old": "j",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@7866:j"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 192,
+    "old": "aVar",
+    "new": "options",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing options role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@7886:aVar"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 266,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String)@10644:str"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 270,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String,long)@10719:str"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 270,
+    "old": "j",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String,long)@10729:j"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 274,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String,long,com.alensw.b.h.h)@10801:str"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 274,
+    "old": "j",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String,long,com.alensw.b.h.h)@10811:j"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 274,
+    "old": "hVar",
+    "new": "thumbnail",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing thumbnail role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String,long,com.alensw.b.h.h)@10831:hVar"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 285,
+    "old": "str",
+    "new": "directory",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing directory role; no behavior change.",
+    "key": "com.alensw.a.bc#b(java.lang.String)@11095:str"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 304,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.bc#quickpicTimedForget(java.lang.String)@11486:str"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 27,
+    "old": "f",
+    "new": "density",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing density role; no behavior change.",
+    "key": "com.alensw.a.bc#<init>(android.content.Context)@1108:f"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 28,
+    "old": "fMax",
+    "new": "layoutWidth",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing layoutWidth role; no behavior change.",
+    "key": "com.alensw.a.bc#<init>(android.content.Context)@1143:fMax"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 29,
+    "old": "i",
+    "new": "preferredThumbnailWidth",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing preferredThumbnailWidth role; no behavior change.",
+    "key": "com.alensw.a.bc#<init>(android.content.Context)@1272:i"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 30,
+    "old": "iMax",
+    "new": "columns",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing columns role; no behavior change.",
+    "key": "com.alensw.a.bc#<init>(android.content.Context)@1308:iMax"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 31,
+    "old": "iRound",
+    "new": "spacing",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing spacing role; no behavior change.",
+    "key": "com.alensw.a.bc#<init>(android.content.Context)@1358:iRound"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 35,
+    "old": "i2",
+    "new": "cellHeight",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cellHeight role; no behavior change.",
+    "key": "com.alensw.a.bc#<init>(android.content.Context)@1577:i2"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 36,
+    "old": "i3",
+    "new": "cellWidth",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cellWidth role; no behavior change.",
+    "key": "com.alensw.a.bc#<init>(android.content.Context)@1637:i3"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 54,
+    "old": "iRound2",
+    "new": "coverCellHeight",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing coverCellHeight role; no behavior change.",
+    "key": "com.alensw.a.bc#<init>(android.content.Context)@2343:iRound2"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 55,
+    "old": "i4",
+    "new": "coverCellWidth",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing coverCellWidth role; no behavior change.",
+    "key": "com.alensw.a.bc#<init>(android.content.Context)@2436:i4"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 77,
+    "old": "str",
+    "new": "databaseName",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing databaseName role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.content.Context,boolean)@3518:str"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 78,
+    "old": "fileB",
+    "new": "databaseFile",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing databaseFile role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.content.Context,boolean)@3599:fileB"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 80,
+    "old": "fileB2",
+    "new": "legacyDatabaseFile",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing legacyDatabaseFile role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.content.Context,boolean)@3720:fileB2"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 85,
+    "old": "i",
+    "new": "openFlags",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing openFlags role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.content.Context,boolean)@3877:i"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 90,
+    "old": "sQLiteDatabaseOpenDatabase",
+    "new": "openedDatabase",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing openedDatabase role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.content.Context,boolean)@4069:sQLiteDatabaseOpenDatabase"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 134,
+    "old": "zA",
+    "new": "opened",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing opened role; no behavior change.",
+    "key": "com.alensw.a.bc#a(boolean)@5933:zA"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 138,
+    "old": "sQLiteDatabase",
+    "new": "currentDatabase",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing currentDatabase role; no behavior change.",
+    "key": "com.alensw.a.bc#a(boolean)@6085:sQLiteDatabase"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 164,
+    "old": "cVarA",
+    "new": "exifSession",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing exifSession role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,com.alensw.b.h.a)@6758:cVarA"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 166,
+    "old": "bitmapA",
+    "new": "embeddedThumbnail",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing embeddedThumbnail role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,com.alensw.b.h.a)@6863:bitmapA"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 171,
+    "old": "jE",
+    "new": "packedDimensions",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing packedDimensions role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,com.alensw.b.h.a)@7039:jE"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 193,
+    "old": "bitmapA",
+    "new": "decodedBitmap",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing decodedBitmap role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@7926:bitmapA"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 195,
+    "old": "z",
+    "new": "placeholder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing placeholder role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@7991:z"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 196,
+    "old": "hVarA",
+    "new": "resizedThumbnail",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing resizedThumbnail role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@8019:hVarA"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 197,
+    "old": "bitmapA2",
+    "new": "placeholderBitmap",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing placeholderBitmap role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@8058:bitmapA2"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 216,
+    "old": "z2",
+    "new": "resizeRequested",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing resizeRequested role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@8700:z2"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 217,
+    "old": "uriG",
+    "new": "sourceUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing sourceUri role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@8746:uriG"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 219,
+    "old": "hVar",
+    "new": "decodedThumbnail",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing decodedThumbnail role; no behavior change.",
+    "key": "com.alensw.a.bc#a(com.alensw.b.c.f,char,int,int,long,com.alensw.b.h.a)@8855:hVar"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 260,
+    "old": "sQLiteDatabase",
+    "new": "currentDatabase",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing currentDatabase role; no behavior change.",
+    "key": "com.alensw.a.bc#a()@10496:sQLiteDatabase"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 275,
+    "old": "bArrA",
+    "new": "encodedThumbnail",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing encodedThumbnail role; no behavior change.",
+    "key": "com.alensw.a.bc#a(java.lang.String,long,com.alensw.b.h.h)@10854:bArrA"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 113,
+    "old": "e",
+    "new": "corruption",
+    "kind": "EXCEPTION_PARAMETER",
+    "reason": "Describes the existing corruption role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.content.Context,boolean)@5304:e"
+  },
+  {
+    "file": "com/alensw/a/bc.java",
+    "line": 120,
+    "old": "th",
+    "new": "openFailure",
+    "kind": "EXCEPTION_PARAMETER",
+    "reason": "Describes the existing openFailure role; no behavior change.",
+    "key": "com.alensw.a.bc#a(android.content.Context,boolean)@5606:th"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 4,
+    "old": "v",
+    "new": "FolderScanRequest",
+    "kind": "CLASS",
+    "reason": "Describes the existing FolderScanRequest role; no behavior change.",
+    "key": "com.alensw.a.v"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 5,
+    "old": "a",
+    "new": "requestKind",
+    "kind": "FIELD",
+    "reason": "Describes the existing requestKind role; no behavior change.",
+    "key": "com.alensw.a.v#a"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 6,
+    "old": "b",
+    "new": "requestData",
+    "kind": "FIELD",
+    "reason": "Describes the existing requestData role; no behavior change.",
+    "key": "com.alensw.a.v#b"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 7,
+    "old": "c",
+    "new": "resultHandler",
+    "kind": "FIELD",
+    "reason": "Describes the existing resultHandler role; no behavior change.",
+    "key": "com.alensw.a.v#c"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 8,
+    "old": "d",
+    "new": "includeHiddenAlbums",
+    "kind": "FIELD",
+    "reason": "Describes the existing includeHiddenAlbums role; no behavior change.",
+    "key": "com.alensw.a.v#d"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 9,
+    "old": "e",
+    "new": "cancelled",
+    "kind": "FIELD",
+    "reason": "Describes the existing cancelled role; no behavior change.",
+    "key": "com.alensw.a.v#e"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 10,
+    "old": "f",
+    "new": "worker",
+    "kind": "FIELD",
+    "reason": "Describes the existing worker role; no behavior change.",
+    "key": "com.alensw.a.v#f"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 11,
+    "old": "h",
+    "new": "nativeScanner",
+    "kind": "FIELD",
+    "reason": "Describes the existing nativeScanner role; no behavior change.",
+    "key": "com.alensw.a.v#h"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 12,
+    "old": "i",
+    "new": "cacheDirectorySuffix",
+    "kind": "FIELD",
+    "reason": "Describes the existing cacheDirectorySuffix role; no behavior change.",
+    "key": "com.alensw.a.v#i"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 24,
+    "old": "a",
+    "new": "scanSubtree",
+    "kind": "METHOD",
+    "reason": "Describes the existing scanSubtree role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e)"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 56,
+    "old": "a",
+    "new": "scanFolder",
+    "kind": "METHOD",
+    "reason": "Describes the existing scanFolder role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e,boolean)"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 89,
+    "old": "a",
+    "new": "scanBatch",
+    "kind": "METHOD",
+    "reason": "Describes the existing scanBatch role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList,boolean,boolean,java.util.Stack)"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 119,
+    "old": "a",
+    "new": "appendHiddenCachedFolders",
+    "kind": "METHOD",
+    "reason": "Describes the existing appendHiddenCachedFolders role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList)"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 138,
+    "old": "a",
+    "new": "cacheNeedsScan",
+    "kind": "METHOD",
+    "reason": "Describes the existing cacheNeedsScan role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,int)"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 148,
+    "old": "a",
+    "new": "isIncludedPath",
+    "kind": "METHOD",
+    "reason": "Describes the existing isIncludedPath role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean)"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 163,
+    "old": "a",
+    "new": "isExcludedPath",
+    "kind": "METHOD",
+    "reason": "Describes the existing isExcludedPath role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean,boolean)"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 178,
+    "old": "b",
+    "new": "scanRequestedFolder",
+    "kind": "METHOD",
+    "reason": "Describes the existing scanRequestedFolder role; no behavior change.",
+    "key": "com.alensw.a.v#b(com.alensw.a.e)"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 203,
+    "old": "b",
+    "new": "refreshCachedFolders",
+    "kind": "METHOD",
+    "reason": "Describes the existing refreshCachedFolders role; no behavior change.",
+    "key": "com.alensw.a.v#b()"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 237,
+    "old": "b",
+    "new": "appendCachedAndMountedFolders",
+    "kind": "METHOD",
+    "reason": "Describes the existing appendCachedAndMountedFolders role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 270,
+    "old": "c",
+    "new": "scanRoots",
+    "kind": "METHOD",
+    "reason": "Describes the existing scanRoots role; no behavior change.",
+    "key": "com.alensw.a.v#c()"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 15,
+    "old": "uVar",
+    "new": "worker",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing worker role; no behavior change.",
+    "key": "com.alensw.a.v#<init>(com.alensw.a.u)@499:uVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 20,
+    "old": "uVar",
+    "new": "worker",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing worker role; no behavior change.",
+    "key": "com.alensw.a.v#<init>(com.alensw.a.u,com.alensw.a.t)@609:uVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 20,
+    "old": "tVar",
+    "new": "unusedConstructorMarker",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing unusedConstructorMarker role; no behavior change.",
+    "key": "com.alensw.a.v#<init>(com.alensw.a.u,com.alensw.a.t)@630:tVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 24,
+    "old": "eVar",
+    "new": "rootFolder",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing rootFolder role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e)@698:eVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 56,
+    "old": "eVar",
+    "new": "folder",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing folder role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e,boolean)@1992:eVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 56,
+    "old": "z",
+    "new": "updateCache",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing updateCache role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e,boolean)@2006:z"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 89,
+    "old": "arrayList",
+    "new": "folders",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing folders role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList,boolean,boolean,java.util.Stack)@3019:arrayList"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 89,
+    "old": "z",
+    "new": "refreshExisting",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing refreshExisting role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList,boolean,boolean,java.util.Stack)@3038:z"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 89,
+    "old": "z2",
+    "new": "retainChildren",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing retainChildren role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList,boolean,boolean,java.util.Stack)@3049:z2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 89,
+    "old": "stack",
+    "new": "pendingFolders",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing pendingFolders role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList,boolean,boolean,java.util.Stack)@3069:stack"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 119,
+    "old": "arrayList",
+    "new": "folders",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing folders role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList)@4075:arrayList"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 138,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,int)@5005:str"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 138,
+    "old": "i",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,int)@5014:i"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 148,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean)@5254:str"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 148,
+    "old": "z",
+    "new": "includeAncestors",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing includeAncestors role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean)@5267:z"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 163,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean,boolean)@5707:str"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 163,
+    "old": "z",
+    "new": "includeImplicitExclusions",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing includeImplicitExclusions role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean,boolean)@5720:z"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 163,
+    "old": "z2",
+    "new": "exactPathOnly",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing exactPathOnly role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean,boolean)@5731:z2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 178,
+    "old": "eVar",
+    "new": "folder",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing folder role; no behavior change.",
+    "key": "com.alensw.a.v#b(com.alensw.a.e)@6233:eVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 237,
+    "old": "arrayList",
+    "new": "folders",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing folders role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@8547:arrayList"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 25,
+    "old": "arrayList",
+    "new": "batch",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing batch role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e)@734:arrayList"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 26,
+    "old": "stackPending",
+    "new": "pendingFolders",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing pendingFolders role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e)@814:stackPending"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 29,
+    "old": "i",
+    "new": "scannedCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing scannedCount role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e)@939:i"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 32,
+    "old": "eVar2",
+    "new": "folder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing folder role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e)@1061:eVar2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 46,
+    "old": "iA",
+    "new": "totalScanned",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing totalScanned role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e)@1691:iA"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 57,
+    "old": "iA",
+    "new": "scannedCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing scannedCount role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e,boolean)@2023:iA"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 59,
+    "old": "zA",
+    "new": "storageRoot",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing storageRoot role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e,boolean)@2085:zA"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 60,
+    "old": "z2",
+    "new": "scanHidden",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing scanHidden role; no behavior change.",
+    "key": "com.alensw.a.v#a(com.alensw.a.e,boolean)@2157:z2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 93,
+    "old": "atomicInteger",
+    "new": "scannedCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing scannedCount role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList,boolean,boolean,java.util.Stack)@3229:atomicInteger"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 94,
+    "old": "arrayList2",
+    "new": "tasks",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing tasks role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList,boolean,boolean,java.util.Stack)@3322:arrayList2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 95,
+    "old": "it",
+    "new": "foldersIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing foldersIterator role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList,boolean,boolean,java.util.Stack)@3405:it"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 120,
+    "old": "zD",
+    "new": "sortByDate",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing sortByDate role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList)@4104:zD"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 121,
+    "old": "dVar",
+    "new": "cachedFolders",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedFolders role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList)@4181:dVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 124,
+    "old": "it",
+    "new": "cacheIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cacheIterator role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList)@4399:it"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 126,
+    "old": "str",
+    "new": "path",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList)@4483:str"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 128,
+    "old": "eVar",
+    "new": "folder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing folder role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList)@4638:eVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 152,
+    "old": "str2",
+    "new": "includedPath",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing includedPath role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean)@5415:str2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 165,
+    "old": "bool",
+    "new": "excluded",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing excluded role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean,boolean)@5811:bool"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 169,
+    "old": "str2",
+    "new": "excludedPath",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing excludedPath role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.lang.String,boolean,boolean)@6008:str2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 180,
+    "old": "iA",
+    "new": "scannedCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing scannedCount role; no behavior change.",
+    "key": "com.alensw.a.v#b(com.alensw.a.e)@6307:iA"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 181,
+    "old": "arrayList",
+    "new": "childFolders",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing childFolders role; no behavior change.",
+    "key": "com.alensw.a.v#b(com.alensw.a.e)@6356:arrayList"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 186,
+    "old": "zD",
+    "new": "sortByDate",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing sortByDate role; no behavior change.",
+    "key": "com.alensw.a.v#b(com.alensw.a.e)@6512:zD"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 187,
+    "old": "size",
+    "new": "childIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing childIndex role; no behavior change.",
+    "key": "com.alensw.a.v#b(com.alensw.a.e)@6581:size"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 188,
+    "old": "eVar2",
+    "new": "childFolder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing childFolder role; no behavior change.",
+    "key": "com.alensw.a.v#b(com.alensw.a.e)@6658:eVar2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 204,
+    "old": "arrayList",
+    "new": "folders",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing folders role; no behavior change.",
+    "key": "com.alensw.a.v#b()@7207:arrayList"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 205,
+    "old": "mapG",
+    "new": "visibleCache",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing visibleCache role; no behavior change.",
+    "key": "com.alensw.a.v#b()@7275:mapG"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 206,
+    "old": "mapG2",
+    "new": "hiddenCache",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing hiddenCache role; no behavior change.",
+    "key": "com.alensw.a.v#b()@7340:mapG2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 209,
+    "old": "it",
+    "new": "foldersIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing foldersIterator role; no behavior change.",
+    "key": "com.alensw.a.v#b()@7487:it"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 211,
+    "old": "eVar",
+    "new": "folder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing folder role; no behavior change.",
+    "key": "com.alensw.a.v#b()@7572:eVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 214,
+    "old": "aVar",
+    "new": "hiddenEntry",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing hiddenEntry role; no behavior change.",
+    "key": "com.alensw.a.v#b()@7713:aVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 216,
+    "old": "aVar2",
+    "new": "visibleEntry",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing visibleEntry role; no behavior change.",
+    "key": "com.alensw.a.v#b()@7825:aVar2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 238,
+    "old": "eVar",
+    "new": "mountedFolder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing mountedFolder role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@8583:eVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 239,
+    "old": "iA",
+    "new": "mountedInsertIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing mountedInsertIndex role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@8601:iA"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 240,
+    "old": "eVar2",
+    "new": "cachedFolder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedFolder role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@8628:eVar2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 241,
+    "old": "iA2",
+    "new": "cachedInsertIndex",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedInsertIndex role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@8647:iA2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 242,
+    "old": "dVar",
+    "new": "cachedFolders",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedFolders role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@8677:dVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 245,
+    "old": "it",
+    "new": "cacheIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cacheIterator role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@8895:it"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 247,
+    "old": "str",
+    "new": "cachedPath",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedPath role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@8979:str"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 254,
+    "old": "it2",
+    "new": "mountsIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing mountsIterator role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@9408:it2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 256,
+    "old": "str2",
+    "new": "mountedPath",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing mountedPath role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@9497:str2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 262,
+    "old": "it3",
+    "new": "foldersIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing foldersIterator role; no behavior change.",
+    "key": "com.alensw.a.v#b(java.util.ArrayList)@9848:it3"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 271,
+    "old": "iB",
+    "new": "scannedCount",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing scannedCount role; no behavior change.",
+    "key": "com.alensw.a.v#c()@10112:iB"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 272,
+    "old": "bhVar",
+    "new": "storageRoots",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing storageRoots role; no behavior change.",
+    "key": "com.alensw.a.v#c()@10140:bhVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 273,
+    "old": "z",
+    "new": "fullScan",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing fullScan role; no behavior change.",
+    "key": "com.alensw.a.v#c()@10207:z"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 274,
+    "old": "arrayListA",
+    "new": "excludedFolders",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing excludedFolders role; no behavior change.",
+    "key": "com.alensw.a.v#c()@10252:arrayListA"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 275,
+    "old": "arrayListA2",
+    "new": "includedFolders",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing includedFolders role; no behavior change.",
+    "key": "com.alensw.a.v#c()@10327:arrayListA2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 278,
+    "old": "it",
+    "new": "implicitExclusionsIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing implicitExclusionsIterator role; no behavior change.",
+    "key": "com.alensw.a.v#c()@10534:it"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 283,
+    "old": "it2",
+    "new": "explicitExclusionsIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing explicitExclusionsIterator role; no behavior change.",
+    "key": "com.alensw.a.v#c()@10735:it2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 300,
+    "old": "arrayList",
+    "new": "cachedFolders",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedFolders role; no behavior change.",
+    "key": "com.alensw.a.v#c()@11466:arrayList"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 301,
+    "old": "arrayList2",
+    "new": "roots",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing roots role; no behavior change.",
+    "key": "com.alensw.a.v#c()@11540:arrayList2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 302,
+    "old": "it3",
+    "new": "includedFoldersIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing includedFoldersIterator role; no behavior change.",
+    "key": "com.alensw.a.v#c()@11614:it3"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 304,
+    "old": "str",
+    "new": "path",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.v#c()@11703:str"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 305,
+    "old": "eVar",
+    "new": "root",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing root role; no behavior change.",
+    "key": "com.alensw.a.v#c()@11761:eVar"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 314,
+    "old": "str2",
+    "new": "rootPath",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing rootPath role; no behavior change.",
+    "key": "com.alensw.a.v#c()@12073:str2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 315,
+    "old": "eVar2",
+    "new": "storageRoot",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing storageRoot role; no behavior change.",
+    "key": "com.alensw.a.v#c()@12128:eVar2"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 322,
+    "old": "jCurrentTimeMillis",
+    "new": "startedAtMillis",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing startedAtMillis role; no behavior change.",
+    "key": "com.alensw.a.v#c()@12362:jCurrentTimeMillis"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 329,
+    "old": "arrayList3",
+    "new": "warmSeedFolders",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing warmSeedFolders role; no behavior change.",
+    "key": "com.alensw.a.v#c()@12594:arrayList3"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 334,
+    "old": "it4",
+    "new": "rootsIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing rootsIterator role; no behavior change.",
+    "key": "com.alensw.a.v#c()@12824:it4"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 337,
+    "old": "eVar3",
+    "new": "root",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing root role; no behavior change.",
+    "key": "com.alensw.a.v#c()@12940:eVar3"
+  },
+  {
+    "file": "com/alensw/a/v.java",
+    "line": 104,
+    "old": "th",
+    "new": "scanFailure",
+    "kind": "EXCEPTION_PARAMETER",
+    "reason": "Describes the existing scanFailure role; no behavior change.",
+    "key": "com.alensw.a.v#a(java.util.ArrayList,boolean,boolean,java.util.Stack)@3733:th"
+  },
+  {
+    "file": "com/alensw/a/ap.java",
+    "line": 3,
+    "old": "ap",
+    "new": "ReleasingPictureCache",
+    "kind": "CLASS",
+    "reason": "Describes the existing ReleasingPictureCache role; no behavior change.",
+    "key": "com.alensw.a.ap"
+  },
+  {
+    "file": "com/alensw/a/ap.java",
+    "line": 4,
+    "old": "a",
+    "new": "loader",
+    "kind": "FIELD",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.ap#a"
+  },
+  {
+    "file": "com/alensw/a/ap.java",
+    "line": 12,
+    "old": "a",
+    "new": "releaseEntry",
+    "kind": "METHOD",
+    "reason": "Describes the existing releaseEntry role; no behavior change.",
+    "key": "com.alensw.a.ap#a(com.alensw.b.a.c)"
+  },
+  {
+    "file": "com/alensw/a/ap.java",
+    "line": 16,
+    "old": "a",
+    "new": "releasePicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing releasePicture role; no behavior change.",
+    "key": "com.alensw.a.ap#a(com.alensw.b.h.j)"
+  },
+  {
+    "file": "com/alensw/a/ap.java",
+    "line": 6,
+    "old": "aoVar",
+    "new": "loader",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.ap#<init>(com.alensw.a.ao,int)@112:aoVar"
+  },
+  {
+    "file": "com/alensw/a/ap.java",
+    "line": 6,
+    "old": "i",
+    "new": "capacity",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing capacity role; no behavior change.",
+    "key": "com.alensw.a.ap#<init>(com.alensw.a.ao,int)@123:i"
+  },
+  {
+    "file": "com/alensw/a/ap.java",
+    "line": 12,
+    "old": "cVar",
+    "new": "removed",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing removed role; no behavior change.",
+    "key": "com.alensw.a.ap#a(com.alensw.b.a.c)@229:cVar"
+  },
+  {
+    "file": "com/alensw/a/ap.java",
+    "line": 16,
+    "old": "jVar",
+    "new": "picture",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing picture role; no behavior change.",
+    "key": "com.alensw.a.ap#a(com.alensw.b.h.j)@318:jVar"
+  },
+  {
+    "file": "com/alensw/a/aq.java",
+    "line": 3,
+    "old": "aq",
+    "new": "PreviewCacheTrimTask",
+    "kind": "CLASS",
+    "reason": "Describes the existing PreviewCacheTrimTask role; no behavior change.",
+    "key": "com.alensw.a.aq"
+  },
+  {
+    "file": "com/alensw/a/aq.java",
+    "line": 4,
+    "old": "a",
+    "new": "loader",
+    "kind": "FIELD",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.aq#a"
+  },
+  {
+    "file": "com/alensw/a/aq.java",
+    "line": 6,
+    "old": "aoVar",
+    "new": "loader",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.aq#<init>(com.alensw.a.ao)@107:aoVar"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 3,
+    "old": "ar",
+    "new": "PreviewWriteTask",
+    "kind": "CLASS",
+    "reason": "Describes the existing PreviewWriteTask role; no behavior change.",
+    "key": "com.alensw.a.ar"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 4,
+    "old": "a",
+    "new": "sourceUri",
+    "kind": "FIELD",
+    "reason": "Describes the existing sourceUri role; no behavior change.",
+    "key": "com.alensw.a.ar#a"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 5,
+    "old": "b",
+    "new": "writeState",
+    "kind": "FIELD",
+    "reason": "Describes the existing writeState role; no behavior change.",
+    "key": "com.alensw.a.ar#b"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 6,
+    "old": "c",
+    "new": "sourcePath",
+    "kind": "FIELD",
+    "reason": "Describes the existing sourcePath role; no behavior change.",
+    "key": "com.alensw.a.ar#c"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 7,
+    "old": "d",
+    "new": "modifiedSeconds",
+    "kind": "FIELD",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.ar#d"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 8,
+    "old": "e",
+    "new": "loader",
+    "kind": "FIELD",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.ar#e"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 19,
+    "old": "a",
+    "new": "onTaskCancelled",
+    "kind": "METHOD",
+    "reason": "Describes the existing onTaskCancelled role; no behavior change.",
+    "key": "com.alensw.a.ar#a()"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 24,
+    "old": "b",
+    "new": "onTaskDone",
+    "kind": "METHOD",
+    "reason": "Describes the existing onTaskDone role; no behavior change.",
+    "key": "com.alensw.a.ar#b()"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 28,
+    "old": "c",
+    "new": "writePreview",
+    "kind": "METHOD",
+    "reason": "Describes the existing writePreview role; no behavior change.",
+    "key": "com.alensw.a.ar#c()"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 10,
+    "old": "aoVar",
+    "new": "loader",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.ar#<init>(com.alensw.a.ao,android.net.Uri,com.alensw.a.au,java.lang.String,long)@211:aoVar"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 10,
+    "old": "auVar",
+    "new": "writeState",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing writeState role; no behavior change.",
+    "key": "com.alensw.a.ar#<init>(com.alensw.a.ao,android.net.Uri,com.alensw.a.au,java.lang.String,long)@255:auVar"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 10,
+    "old": "str",
+    "new": "sourcePath",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing sourcePath role; no behavior change.",
+    "key": "com.alensw.a.ar#<init>(com.alensw.a.ao,android.net.Uri,com.alensw.a.au,java.lang.String,long)@269:str"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 10,
+    "old": "j",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.ar#<init>(com.alensw.a.ao,android.net.Uri,com.alensw.a.au,java.lang.String,long)@279:j"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 29,
+    "old": "jVarA",
+    "new": "picture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing picture role; no behavior change.",
+    "key": "com.alensw.a.ar#c()@636:jVarA"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 33,
+    "old": "zJ",
+    "new": "encodable",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing encodable role; no behavior change.",
+    "key": "com.alensw.a.ar#c()@742:zJ"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 36,
+    "old": "fileF",
+    "new": "previewFile",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing previewFile role; no behavior change.",
+    "key": "com.alensw.a.ar#c()@868:fileF"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 43,
+    "old": "bcVar",
+    "new": "thumbnailCache",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing thumbnailCache role; no behavior change.",
+    "key": "com.alensw.a.ar#c()@1203:bcVar"
+  },
+  {
+    "file": "com/alensw/a/ar.java",
+    "line": 44,
+    "old": "hVarA",
+    "new": "thumbnail",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing thumbnail role; no behavior change.",
+    "key": "com.alensw.a.ar#c()@1283:hVarA"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 3,
+    "old": "as",
+    "new": "PictureRequest",
+    "kind": "CLASS",
+    "reason": "Describes the existing PictureRequest role; no behavior change.",
+    "key": "com.alensw.a.as"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 4,
+    "old": "a",
+    "new": "loader",
+    "kind": "FIELD",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.as#a"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 5,
+    "old": "b",
+    "new": "decodeTask",
+    "kind": "FIELD",
+    "reason": "Describes the existing decodeTask role; no behavior change.",
+    "key": "com.alensw.a.as#b"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 13,
+    "old": "a",
+    "new": "acquirePicture",
+    "kind": "METHOD",
+    "reason": "Describes the existing acquirePicture role; no behavior change.",
+    "key": "com.alensw.a.as#a()"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 25,
+    "old": "a",
+    "new": "matchesUri",
+    "kind": "METHOD",
+    "reason": "Describes the existing matchesUri role; no behavior change.",
+    "key": "com.alensw.a.as#a(android.net.Uri)"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 30,
+    "old": "b",
+    "new": "isActiveForUri",
+    "kind": "METHOD",
+    "reason": "Describes the existing isActiveForUri role; no behavior change.",
+    "key": "com.alensw.a.as#b(android.net.Uri)"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 7,
+    "old": "aoVar",
+    "new": "loader",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.as#<init>(com.alensw.a.ao,com.alensw.a.at)@157:aoVar"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 7,
+    "old": "atVar",
+    "new": "decodeTask",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing decodeTask role; no behavior change.",
+    "key": "com.alensw.a.as#<init>(com.alensw.a.ao,com.alensw.a.at)@180:atVar"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 14,
+    "old": "jVarA",
+    "new": "cachedPicture",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cachedPicture role; no behavior change.",
+    "key": "com.alensw.a.as#a()@325:jVarA"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 18,
+    "old": "jVar",
+    "new": "preview",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing preview role; no behavior change.",
+    "key": "com.alensw.a.as#a()@465:jVar"
+  },
+  {
+    "file": "com/alensw/a/as.java",
+    "line": 26,
+    "old": "uriI",
+    "new": "sourceUri",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing sourceUri role; no behavior change.",
+    "key": "com.alensw.a.as#a(android.net.Uri)@693:uriI"
+  },
+  {
+    "file": "com/alensw/a/au.java",
+    "line": 3,
+    "old": "au",
+    "new": "PreviewWriteState",
+    "kind": "CLASS",
+    "reason": "Describes the existing PreviewWriteState role; no behavior change.",
+    "key": "com.alensw.a.au"
+  },
+  {
+    "file": "com/alensw/a/au.java",
+    "line": 4,
+    "old": "a",
+    "new": "writing",
+    "kind": "FIELD",
+    "reason": "Describes the existing writing role; no behavior change.",
+    "key": "com.alensw.a.au#a"
+  },
+  {
+    "file": "com/alensw/a/au.java",
+    "line": 5,
+    "old": "b",
+    "new": "loader",
+    "kind": "FIELD",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.au#b"
+  },
+  {
+    "file": "com/alensw/a/au.java",
+    "line": 7,
+    "old": "aoVar",
+    "new": "loader",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.au#<init>(com.alensw.a.ao)@110:aoVar"
+  },
+  {
+    "file": "com/alensw/a/au.java",
+    "line": 11,
+    "old": "aoVar",
+    "new": "loader",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing loader role; no behavior change.",
+    "key": "com.alensw.a.au#<init>(com.alensw.a.ao,com.alensw.a.ap)@173:aoVar"
+  },
+  {
+    "file": "com/alensw/a/au.java",
+    "line": 11,
+    "old": "apVar",
+    "new": "unusedConstructorMarker",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing unusedConstructorMarker role; no behavior change.",
+    "key": "com.alensw.a.au#<init>(com.alensw.a.ao,com.alensw.a.ap)@196:apVar"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 4,
+    "old": "be",
+    "new": "ThumbnailOperationQueue",
+    "kind": "CLASS",
+    "reason": "Describes the existing ThumbnailOperationQueue role; no behavior change.",
+    "key": "com.alensw.a.be"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 5,
+    "old": "a",
+    "new": "operations",
+    "kind": "FIELD",
+    "reason": "Describes the existing operations role; no behavior change.",
+    "key": "com.alensw.a.be#a"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 11,
+    "old": "a",
+    "new": "size",
+    "kind": "METHOD",
+    "reason": "Describes the existing size role; no behavior change.",
+    "key": "com.alensw.a.be#a()"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 15,
+    "old": "a",
+    "new": "enqueue",
+    "kind": "METHOD",
+    "reason": "Describes the existing enqueue role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String,int,long,byte[])"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 48,
+    "old": "a",
+    "new": "getPendingThumbnail",
+    "kind": "METHOD",
+    "reason": "Describes the existing getPendingThumbnail role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String)"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 56,
+    "old": "b",
+    "new": "takeOldest",
+    "kind": "METHOD",
+    "reason": "Describes the existing takeOldest role; no behavior change.",
+    "key": "com.alensw.a.be#b()"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 15,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String,int,long,byte[])@264:str"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 15,
+    "old": "i",
+    "new": "operationKind",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing operationKind role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String,int,long,byte[])@273:i"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 15,
+    "old": "j",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String,int,long,byte[])@281:j"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 15,
+    "old": "bArr",
+    "new": "thumbnailBytes",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing thumbnailBytes role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String,int,long,byte[])@291:bArr"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 48,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String)@1236:str"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 18,
+    "old": "bfVar",
+    "new": "pendingWrite",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing pendingWrite role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String,int,long,byte[])@372:bfVar"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 26,
+    "old": "bfVar2",
+    "new": "pendingUpdate",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing pendingUpdate role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String,int,long,byte[])@640:bfVar2"
+  },
+  {
+    "file": "com/alensw/a/be.java",
+    "line": 49,
+    "old": "bfVar",
+    "new": "operation",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing operation role; no behavior change.",
+    "key": "com.alensw.a.be#a(java.lang.String)@1267:bfVar"
+  },
+  {
+    "file": "com/alensw/a/bf.java",
+    "line": 4,
+    "old": "bf",
+    "new": "ThumbnailOperation",
+    "kind": "CLASS",
+    "reason": "Describes the existing ThumbnailOperation role; no behavior change.",
+    "key": "com.alensw.a.bf"
+  },
+  {
+    "file": "com/alensw/a/bf.java",
+    "line": 5,
+    "old": "a",
+    "new": "operationKind",
+    "kind": "FIELD",
+    "reason": "Describes the existing operationKind role; no behavior change.",
+    "key": "com.alensw.a.bf#a"
+  },
+  {
+    "file": "com/alensw/a/bf.java",
+    "line": 6,
+    "old": "b",
+    "new": "modifiedSeconds",
+    "kind": "FIELD",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.bf#b"
+  },
+  {
+    "file": "com/alensw/a/bf.java",
+    "line": 7,
+    "old": "c",
+    "new": "thumbnailBytes",
+    "kind": "FIELD",
+    "reason": "Describes the existing thumbnailBytes role; no behavior change.",
+    "key": "com.alensw.a.bf#c"
+  },
+  {
+    "file": "com/alensw/a/bf.java",
+    "line": 8,
+    "old": "d",
+    "new": "path",
+    "kind": "FIELD",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.bf#d"
+  },
+  {
+    "file": "com/alensw/a/bf.java",
+    "line": 10,
+    "old": "str",
+    "new": "path",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.bf#<init>(java.lang.String,int,long,byte[])@203:str"
+  },
+  {
+    "file": "com/alensw/a/bf.java",
+    "line": 10,
+    "old": "i",
+    "new": "operationKind",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing operationKind role; no behavior change.",
+    "key": "com.alensw.a.bf#<init>(java.lang.String,int,long,byte[])@212:i"
+  },
+  {
+    "file": "com/alensw/a/bf.java",
+    "line": 10,
+    "old": "j",
+    "new": "modifiedSeconds",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing modifiedSeconds role; no behavior change.",
+    "key": "com.alensw.a.bf#<init>(java.lang.String,int,long,byte[])@220:j"
+  },
+  {
+    "file": "com/alensw/a/bf.java",
+    "line": 10,
+    "old": "bArr",
+    "new": "thumbnailBytes",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing thumbnailBytes role; no behavior change.",
+    "key": "com.alensw.a.bf#<init>(java.lang.String,int,long,byte[])@230:bArr"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 4,
+    "old": "bg",
+    "new": "ThumbnailDatabaseWriter",
+    "kind": "CLASS",
+    "reason": "Describes the existing ThumbnailDatabaseWriter role; no behavior change.",
+    "key": "com.alensw.a.bg"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 5,
+    "old": "a",
+    "new": "cache",
+    "kind": "FIELD",
+    "reason": "Describes the existing cache role; no behavior change.",
+    "key": "com.alensw.a.bg#a"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 6,
+    "old": "b",
+    "new": "values",
+    "kind": "FIELD",
+    "reason": "Describes the existing values role; no behavior change.",
+    "key": "com.alensw.a.bg#b"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 7,
+    "old": "c",
+    "new": "selectionArgs",
+    "kind": "FIELD",
+    "reason": "Describes the existing selectionArgs role; no behavior change.",
+    "key": "com.alensw.a.bg#c"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 15,
+    "old": "a",
+    "new": "deleteRows",
+    "kind": "METHOD",
+    "reason": "Describes the existing deleteRows role; no behavior change.",
+    "key": "com.alensw.a.bg#a(java.lang.String,java.lang.String[])"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 23,
+    "old": "a",
+    "new": "applyOperation",
+    "kind": "METHOD",
+    "reason": "Describes the existing applyOperation role; no behavior change.",
+    "key": "com.alensw.a.bg#a(com.alensw.a.bf)"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 42,
+    "old": "b",
+    "new": "writeThumbnail",
+    "kind": "METHOD",
+    "reason": "Describes the existing writeThumbnail role; no behavior change.",
+    "key": "com.alensw.a.bg#b(com.alensw.a.bf)"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 60,
+    "old": "c",
+    "new": "updateModifiedTime",
+    "kind": "METHOD",
+    "reason": "Describes the existing updateModifiedTime role; no behavior change.",
+    "key": "com.alensw.a.bg#c(com.alensw.a.bf)"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 9,
+    "old": "bcVar",
+    "new": "cache",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing cache role; no behavior change.",
+    "key": "com.alensw.a.bg#<init>(com.alensw.a.bc)@233:bcVar"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 15,
+    "old": "str",
+    "new": "selection",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing selection role; no behavior change.",
+    "key": "com.alensw.a.bg#a(java.lang.String,java.lang.String[])@384:str"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 15,
+    "old": "strArr",
+    "new": "selectionArgs",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing selectionArgs role; no behavior change.",
+    "key": "com.alensw.a.bg#a(java.lang.String,java.lang.String[])@398:strArr"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 23,
+    "old": "bfVar",
+    "new": "operation",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing operation role; no behavior change.",
+    "key": "com.alensw.a.bg#a(com.alensw.a.bf)@609:bfVar"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 42,
+    "old": "bfVar",
+    "new": "operation",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing operation role; no behavior change.",
+    "key": "com.alensw.a.bg#b(com.alensw.a.bf)@1160:bfVar"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 60,
+    "old": "bfVar",
+    "new": "operation",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing operation role; no behavior change.",
+    "key": "com.alensw.a.bg#c(com.alensw.a.bf)@1744:bfVar"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 18,
+    "old": "th",
+    "new": "deleteFailure",
+    "kind": "EXCEPTION_PARAMETER",
+    "reason": "Describes the existing deleteFailure role; no behavior change.",
+    "key": "com.alensw.a.bg#a(java.lang.String,java.lang.String[])@525:th"
+  },
+  {
+    "file": "com/alensw/a/bg.java",
+    "line": 67,
+    "old": "th",
+    "new": "updateFailure",
+    "kind": "EXCEPTION_PARAMETER",
+    "reason": "Describes the existing updateFailure role; no behavior change.",
+    "key": "com.alensw.a.bg#c(com.alensw.a.bf)@2210:th"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 4,
+    "old": "w",
+    "new": "FolderScanTask",
+    "kind": "CLASS",
+    "reason": "Describes the existing FolderScanTask role; no behavior change.",
+    "key": "com.alensw.a.w"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 5,
+    "old": "a",
+    "new": "refreshExisting",
+    "kind": "FIELD",
+    "reason": "Describes the existing refreshExisting role; no behavior change.",
+    "key": "com.alensw.a.w#a"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 6,
+    "old": "b",
+    "new": "folder",
+    "kind": "FIELD",
+    "reason": "Describes the existing folder role; no behavior change.",
+    "key": "com.alensw.a.w#b"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 7,
+    "old": "c",
+    "new": "scannedCount",
+    "kind": "FIELD",
+    "reason": "Describes the existing scannedCount role; no behavior change.",
+    "key": "com.alensw.a.w#c"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 8,
+    "old": "d",
+    "new": "pendingFolders",
+    "kind": "FIELD",
+    "reason": "Describes the existing pendingFolders role; no behavior change.",
+    "key": "com.alensw.a.w#d"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 9,
+    "old": "e",
+    "new": "retainChildren",
+    "kind": "FIELD",
+    "reason": "Describes the existing retainChildren role; no behavior change.",
+    "key": "com.alensw.a.w#e"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 10,
+    "old": "f",
+    "new": "request",
+    "kind": "FIELD",
+    "reason": "Describes the existing request role; no behavior change.",
+    "key": "com.alensw.a.w#f"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 21,
+    "old": "a",
+    "new": "scanAndDispatch",
+    "kind": "METHOD",
+    "reason": "Describes the existing scanAndDispatch role; no behavior change.",
+    "key": "com.alensw.a.w#a()"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 12,
+    "old": "vVar",
+    "new": "request",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing request role; no behavior change.",
+    "key": "com.alensw.a.w#<init>(com.alensw.a.v,boolean,com.alensw.a.e,java.util.concurrent.atomic.AtomicInteger,java.util.Stack,boolean)@340:vVar"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 12,
+    "old": "z",
+    "new": "refreshExisting",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing refreshExisting role; no behavior change.",
+    "key": "com.alensw.a.w#<init>(com.alensw.a.v,boolean,com.alensw.a.e,java.util.concurrent.atomic.AtomicInteger,java.util.Stack,boolean)@354:z"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 12,
+    "old": "eVar",
+    "new": "folder",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing folder role; no behavior change.",
+    "key": "com.alensw.a.w#<init>(com.alensw.a.v,boolean,com.alensw.a.e,java.util.concurrent.atomic.AtomicInteger,java.util.Stack,boolean)@372:eVar"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 12,
+    "old": "atomicInteger",
+    "new": "scannedCount",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing scannedCount role; no behavior change.",
+    "key": "com.alensw.a.w#<init>(com.alensw.a.v,boolean,com.alensw.a.e,java.util.concurrent.atomic.AtomicInteger,java.util.Stack,boolean)@420:atomicInteger"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 12,
+    "old": "stack",
+    "new": "pendingFolders",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing pendingFolders role; no behavior change.",
+    "key": "com.alensw.a.w#<init>(com.alensw.a.v,boolean,com.alensw.a.e,java.util.concurrent.atomic.AtomicInteger,java.util.Stack,boolean)@451:stack"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 12,
+    "old": "z2",
+    "new": "retainChildren",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing retainChildren role; no behavior change.",
+    "key": "com.alensw.a.w#<init>(com.alensw.a.v,boolean,com.alensw.a.e,java.util.concurrent.atomic.AtomicInteger,java.util.Stack,boolean)@466:z2"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 23,
+    "old": "iA",
+    "new": "scannedPictures",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing scannedPictures role; no behavior change.",
+    "key": "com.alensw.a.w#a()@683:iA"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 38,
+    "old": "eVar",
+    "new": "refreshedFolder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing refreshedFolder role; no behavior change.",
+    "key": "com.alensw.a.w#a()@1351:eVar"
+  },
+  {
+    "file": "com/alensw/a/w.java",
+    "line": 39,
+    "old": "iA2",
+    "new": "refreshedPictures",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing refreshedPictures role; no behavior change.",
+    "key": "com.alensw.a.w#a()@1403:iA2"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 4,
+    "old": "u",
+    "new": "FolderScanWorker",
+    "kind": "CLASS",
+    "reason": "Describes the existing FolderScanWorker role; no behavior change.",
+    "key": "com.alensw.a.u"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 5,
+    "old": "a",
+    "new": "scannerService",
+    "kind": "FIELD",
+    "reason": "Describes the existing scannerService role; no behavior change.",
+    "key": "com.alensw.a.u#a"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 6,
+    "old": "b",
+    "new": "resultHandler",
+    "kind": "FIELD",
+    "reason": "Describes the existing resultHandler role; no behavior change.",
+    "key": "com.alensw.a.u#b"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 7,
+    "old": "c",
+    "new": "folderPreferences",
+    "kind": "FIELD",
+    "reason": "Describes the existing folderPreferences role; no behavior change.",
+    "key": "com.alensw.a.u#c"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 8,
+    "old": "d",
+    "new": "folderModes",
+    "kind": "FIELD",
+    "reason": "Persisted per-folder sort and view modes (com.alensw.a.q).",
+    "key": "com.alensw.a.u#d"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 9,
+    "old": "e",
+    "new": "exclusionRules",
+    "kind": "FIELD",
+    "reason": "Describes the existing exclusionRules role; no behavior change.",
+    "key": "com.alensw.a.u#e"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 10,
+    "old": "f",
+    "new": "excludedPaths",
+    "kind": "FIELD",
+    "reason": "Describes the existing excludedPaths role; no behavior change.",
+    "key": "com.alensw.a.u#f"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 11,
+    "old": "g",
+    "new": "includedPaths",
+    "kind": "FIELD",
+    "reason": "Describes the existing includedPaths role; no behavior change.",
+    "key": "com.alensw.a.u#g"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 12,
+    "old": "h",
+    "new": "implicitExcludedPaths",
+    "kind": "FIELD",
+    "reason": "Describes the existing implicitExcludedPaths role; no behavior change.",
+    "key": "com.alensw.a.u#h"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 63,
+    "old": "a",
+    "new": "createRequest",
+    "kind": "METHOD",
+    "reason": "Describes the existing createRequest role; no behavior change.",
+    "key": "com.alensw.a.u#a(int,int,int,java.lang.Object[])"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 77,
+    "old": "a",
+    "new": "initializeWorker",
+    "kind": "METHOD",
+    "reason": "Describes the existing initializeWorker role; no behavior change.",
+    "key": "com.alensw.a.u#a()"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 105,
+    "old": "a",
+    "new": "cancelRequest",
+    "kind": "METHOD",
+    "reason": "Describes the existing cancelRequest role; no behavior change.",
+    "key": "com.alensw.a.u#a(com.alensw.b.k.e)"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 114,
+    "old": "b",
+    "new": "processRequest",
+    "kind": "METHOD",
+    "reason": "Describes the existing processRequest role; no behavior change.",
+    "key": "com.alensw.a.u#b(com.alensw.b.k.e)"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 14,
+    "old": "sVar",
+    "new": "scannerService",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing scannerService role; no behavior change.",
+    "key": "com.alensw.a.u#<init>(com.alensw.a.s)@407:sVar"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 19,
+    "old": "sVar",
+    "new": "scannerService",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing scannerService role; no behavior change.",
+    "key": "com.alensw.a.u#<init>(com.alensw.a.s,com.alensw.a.t)@541:sVar"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 19,
+    "old": "tVar",
+    "new": "unusedConstructorMarker",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing unusedConstructorMarker role; no behavior change.",
+    "key": "com.alensw.a.u#<init>(com.alensw.a.s,com.alensw.a.t)@562:tVar"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 63,
+    "old": "i",
+    "new": "requestKind",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing requestKind role; no behavior change.",
+    "key": "com.alensw.a.u#a(int,int,int,java.lang.Object[])@1490:i"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 63,
+    "old": "i2",
+    "new": "firstArgument",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing firstArgument role; no behavior change.",
+    "key": "com.alensw.a.u#a(int,int,int,java.lang.Object[])@1497:i2"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 63,
+    "old": "i3",
+    "new": "secondArgument",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing secondArgument role; no behavior change.",
+    "key": "com.alensw.a.u#a(int,int,int,java.lang.Object[])@1505:i3"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 63,
+    "old": "objArr",
+    "new": "arguments",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing arguments role; no behavior change.",
+    "key": "com.alensw.a.u#a(int,int,int,java.lang.Object[])@1519:objArr"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 105,
+    "old": "eVar",
+    "new": "activeRequest",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing activeRequest role; no behavior change.",
+    "key": "com.alensw.a.u#a(com.alensw.b.k.e)@3151:eVar"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 114,
+    "old": "eVar",
+    "new": "queuedRequest",
+    "kind": "PARAMETER",
+    "reason": "Describes the existing queuedRequest role; no behavior change.",
+    "key": "com.alensw.a.u#b(com.alensw.b.k.e)@3393:eVar"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 64,
+    "old": "vVar",
+    "new": "request",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing request role; no behavior change.",
+    "key": "com.alensw.a.u#a(int,int,int,java.lang.Object[])@1552:vVar"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 82,
+    "old": "str",
+    "new": "storageRoot",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing storageRoot role; no behavior change.",
+    "key": "com.alensw.a.u#a()@2253:str"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 83,
+    "old": "str2",
+    "new": "relativePath",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing relativePath role; no behavior change.",
+    "key": "com.alensw.a.u#a()@2332:str2"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 84,
+    "old": "str3",
+    "new": "excludedPath",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing excludedPath role; no behavior change.",
+    "key": "com.alensw.a.u#a()@2382:str3"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 90,
+    "old": "eVar",
+    "new": "messagingRoot",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing messagingRoot role; no behavior change.",
+    "key": "com.alensw.a.u#a()@2588:eVar"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 92,
+    "old": "it",
+    "new": "messagingFoldersIterator",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing messagingFoldersIterator role; no behavior change.",
+    "key": "com.alensw.a.u#a()@2730:it"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 94,
+    "old": "eVar2",
+    "new": "messagingFolder",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing messagingFolder role; no behavior change.",
+    "key": "com.alensw.a.u#a()@2820:eVar2"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 106,
+    "old": "vVar",
+    "new": "request",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing request role; no behavior change.",
+    "key": "com.alensw.a.u#a(com.alensw.b.k.e)@3182:vVar"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 115,
+    "old": "vVar",
+    "new": "request",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing request role; no behavior change.",
+    "key": "com.alensw.a.u#b(com.alensw.b.k.e)@3424:vVar"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 121,
+    "old": "z",
+    "new": "refreshCompleted",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing refreshCompleted role; no behavior change.",
+    "key": "com.alensw.a.u#b(com.alensw.b.k.e)@3657:z"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 129,
+    "old": "z2",
+    "new": "fullScan",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing fullScan role; no behavior change.",
+    "key": "com.alensw.a.u#b(com.alensw.b.k.e)@3924:z2"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 135,
+    "old": "z3",
+    "new": "scanCompleted",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing scanCompleted role; no behavior change.",
+    "key": "com.alensw.a.u#b(com.alensw.b.k.e)@4256:z3"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 146,
+    "old": "str",
+    "new": "path",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing path role; no behavior change.",
+    "key": "com.alensw.a.u#b(com.alensw.b.k.e)@4664:str"
+  },
+  {
+    "file": "com/alensw/a/u.java",
+    "line": 157,
+    "old": "i",
+    "new": "cacheVariant",
+    "kind": "LOCAL_VARIABLE",
+    "reason": "Describes the existing cacheVariant role; no behavior change.",
+    "key": "com.alensw.a.u#b(com.alensw.b.k.e)@5217:i"
+  }
+]

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Blue" parent="@style/Theme.Monet.Base.Dark">
+        <item name="android:colorAccent">@color/monet_accent_black</item>
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/monet_bar_dark_color</item>
+        <item name="colorBackground">@color/monet_background_dark_color</item>
+        <item name="colorMask">@color/monet_foreground_dark_color</item>
+        <item name="colorNavigateBar">@color/monet_bar_dark_color</item>
+        <item name="colorStatusBar">@color/monet_bar_dark_color</item>
+    </style>
+    <style name="Theme.DarkColor" parent="@style/Theme.Base.Dark">
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/theme_material_black</item>
+        <item name="colorBackground">@color/theme_material_black</item>
+        <item name="colorMask">@color/dialog_black_color</item>
+        <item name="icoInterface">?android:textColorSecondary</item>
+        <item name="icoAlbum">?android:textColorSecondary</item>
+        <item name="icoView">?android:textColorSecondary</item>
+        <item name="icoSecurity">?android:textColorSecondary</item>
+        <item name="icoSlideshow">?android:textColorSecondary</item>
+        <item name="icoUpdate">?android:textColorSecondary</item>
+        <item name="icoCache">?android:textColorSecondary</item>
+        <item name="icoAbout">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:textColorPrimary</item>
+    </style>
+    <style name="Theme.LightColor" parent="@style/Theme.Base.Dark">
+        <item name="android:switchStyle">@style/QuickPicSwitch</item>
+        <item name="colorActionBar">@color/theme_material_dark_color</item>
+        <item name="colorBackground">@color/theme_material_dark_color</item>
+        <item name="colorMask">@color/dialog_dark_color</item>
+        <item name="icoInterface">?android:textColorSecondary</item>
+        <item name="icoAlbum">?android:textColorSecondary</item>
+        <item name="icoView">?android:textColorSecondary</item>
+        <item name="icoSecurity">?android:textColorSecondary</item>
+        <item name="icoSlideshow">?android:textColorSecondary</item>
+        <item name="icoUpdate">?android:textColorSecondary</item>
+        <item name="icoCache">?android:textColorSecondary</item>
+        <item name="icoAbout">?android:textColorSecondary</item>
+        <item name="themeIconColor">?android:textColorPrimary</item>
+    </style>
+    <style name="LaunchScreen" parent="@style/Theme.Monet.Base.Color">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground">@color/monet_background_dark</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowSplashScreenAnimationDuration">1000</item>
+    </style>
+</resources>
