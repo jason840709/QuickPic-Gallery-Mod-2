@@ -11,30 +11,30 @@
 <p align="center"><strong>An Android gallery tuned for e-readers, E-Ink screens and modern Android</strong></p>
 
 <p align="center">
-  Stable <strong>11.0.29</strong> · Development <strong>12.2.7 (fully Rust-based)</strong> · Jason Chen
+  Stable <strong>11.0.29</strong> · Development <strong>12.3.7</strong> · Jason Chen
 </p>
 
 <table align="center">
   <tr>
     <td align="center">
-      <strong>Version 12 is the fully Rust-based version</strong><br><br>
-      Starting with version 12, QuickPic's reading core (album scanning, image caching, prefetching, decoding and page turns) is rewritten in <strong>Rust</strong>, and the <strong>source code is public</strong> in <a href="source-12/"><code>source-12/</code></a>.<br><br>
-      <sub>Version 12 is currently an <strong>unstable development build</strong>: not perfect yet, but it basically works, and anyone interested is welcome to try it. For stable use, stay on 11.0.29.</sub>
+      <strong>Version 12 uses Rust and Java</strong><br><br>
+      The reading core uses Rust and the Android interface uses Java. The default branch omits the full version 12 source while redistribution rights are reviewed. See <a href="LICENSING.md">licensing scope</a>.<br><br>
+      <sub>Version 12 is a development build. For stable use, choose 11.0.29.</sub>
     </td>
   </tr>
 </table>
 
 ## Which version should I download?
 
-| | 11.0.29 (stable) | 12.2.7 (development) |
+| | 11.0.29 (stable) | 12.3.7 (development) |
 | --- | --- | --- |
 | Status | Stable; recommended for everyday use | Unstable; feedback welcome |
-| Core | Historical app code plus this repository's patches | Reading core rewritten in Rust, source public |
+| Core | Historical app code plus this repository's patches | Reading core rewritten in Rust |
 | App name | 快圖 | 快圖Eink |
 | App icon | Original icon | New icon |
 | Package name | `io.github.jason840709.quickpic` | `io.quickpic.eink` |
 | Installing | Updates 11.x in place | **Cannot be installed over 11.x**; installs as a separate app, settings are not carried over |
-| Download | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.2.7](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7) |
+| Download | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.3.7](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.3.7) |
 
 > The feature descriptions below mostly cover 11.x. For the detailed differences between 12.2.7 and 11.0.29, see the [release notes](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7).
 
@@ -96,7 +96,7 @@ The app supports devices that run only 64-bit apps. Animated WebP and GIF play a
 
 ## Installation and use
 
-Download the stable APK from [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) (choose 11.0.29 for stable; 12.2.7 is a development build) and open it in your phone or tablet’s file manager. Grant image or file access when Android requests it, then choose a folder to browse.
+Download the stable APK from [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) (choose 11.0.29 for stable; 12.3.7 is a development build) and open it in your phone or tablet’s file manager. Grant image or file access when Android requests it, then choose a folder to browse.
 
 Updates to the same app package keep preferences. Older clones use separate packages and need their own setup. Leave off the trailing `/` when editing a folder path.
 
