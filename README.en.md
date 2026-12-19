@@ -24,7 +24,7 @@
   </tr>
 </table>
 
-[12.4.3 album loading update](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.3) shows available albums while slower storage is still being scanned. Newly discovered albums keep priority.
+[12.4.3 Super Fast Version](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.3) Rewrite the codebase completely and aim for the fastest possible version.
 
 ## Which version should I download?
 
