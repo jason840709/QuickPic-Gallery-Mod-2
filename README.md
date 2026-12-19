@@ -24,7 +24,7 @@
   </tr>
 </table>
 
-[12.4.3 相簿載入更新](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.3) 讓可讀取的相簿先顯示，減少等待慢速記憶卡的時間，並保留新相簿優先。
+[12.4.3 Super Fast Version](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.3) Rewrite the codebase completely and aim for the fastest possible version.
 
 ## 該下載哪一版？
 
