@@ -1,5 +1,10 @@
 # 版本記錄
 
+## [12.4.3 相簿載入更新](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.3)（開發版）
+
+- 重開快圖時，可讀取的相簿先顯示。已發現的新相簿仍優先載入。
+- 在模擬慢速目錄的 Linux 主機測試中，第一個相簿的送達速度為 12.4.2 的 2.77 倍。
+
 ## [12.4.2 超級速度更新](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.2)（開發版）
 
 - 重開時優先送出新相簿，多個掃描目錄共用佇列，分批更新日期索引。
