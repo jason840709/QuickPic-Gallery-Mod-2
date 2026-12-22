@@ -14,6 +14,8 @@
   穩定版 <strong>11.0.29</strong> · 開發版 <strong>12.4.39</strong> · Jason Chen
 </p>
 
+[下載 APK](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) · [常見問題](FAQ.md) · [比較縮圖與參與開發](CONTRIBUTING.md)
+
 <table align="center">
   <tr>
     <td align="center">
@@ -104,7 +106,9 @@
 
 ## 來源與開發者
 
-開發者：**Jason Chen**。
+本專案由 **Jason Chen** 獨立維護，屬於非官方社群版本。
+
+想試試兩種縮圖算法的差別？[開發指南](CONTRIBUTING.md)提供一條指令，用自己的圖片比較面積取樣與 Lanczos3。也能在電腦上測試資料夾排序和日期快取。只需 Python 3 和 JDK，無須舊版 APK。
 
 上游來源為 [WSTxda／QP-Gallery-Releases](https://github.com/WSTxda/QP-Gallery-Releases)。本倉庫公開新增程式、補丁、建置腳本與測試；完整歷史 App 原始碼目前無法取得。授權與歷史署名見 [LICENSING](LICENSING.md) 和 [CONTRIBUTORS](CONTRIBUTORS.md)。
 

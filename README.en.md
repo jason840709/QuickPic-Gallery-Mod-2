@@ -14,6 +14,8 @@
   Stable <strong>11.0.29</strong> · Development <strong>12.4.39</strong> · Jason Chen
 </p>
 
+[Download APKs](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) · [FAQ](FAQ.md) · [Compare image scaling and contribute](CONTRIBUTING.md#english)
+
 <table align="center">
   <tr>
     <td align="center">
@@ -104,7 +106,9 @@ Updates to the same app package keep preferences. Older clones use separate pack
 
 ## Developer and sources
 
-Developer: **Jason Chen**.
+This is an unofficial community project independently maintained by **Jason Chen**.
+
+Follow the [developer guide](CONTRIBUTING.md#english) to compare area and Lanczos3 scaling on your own images, or test folder ordering and date caching. All you need is Python 3 and a JDK.
 
 The upstream project is [WSTxda / QP-Gallery-Releases](https://github.com/WSTxda/QP-Gallery-Releases). This repository provides newly written code, patches, build scripts and tests. The complete historical app source is unavailable. See [LICENSING](LICENSING.md) and [CONTRIBUTORS](CONTRIBUTORS.md) for licensing and credits.
 
