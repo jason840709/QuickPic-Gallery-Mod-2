@@ -1,5 +1,10 @@
 # 版本記錄
 
+## [12.4.37 問題修復](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.37)（開發版）
+
+- 修正選擇「不顯示隱藏項目」後，重新開啟 App 時隱藏資料夾及 `.nomedia` 內容再次顯示的問題。
+- 改善長時間未使用後重新開啟 App 時，相簿封面短暫閃爍及排列跳動的問題，保留快速啟動體驗。
+
 ## [12.4.35 全面加速版](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.35)（開發版）
 
 ### 升級注意事項

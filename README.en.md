@@ -11,7 +11,7 @@
 <p align="center"><strong>An Android gallery tuned for e-readers, E-Ink screens and modern Android</strong></p>
 
 <p align="center">
-  Stable <strong>11.0.29</strong> · Development <strong>12.4.35</strong> · Jason Chen
+  Stable <strong>11.0.29</strong> · Development <strong>12.4.37</strong> · Jason Chen
 </p>
 
 <table align="center">
@@ -24,11 +24,11 @@
   </tr>
 </table>
 
-[12.4.35 performance update](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.35) restores fast single and batch photo deletion and adds album source selection, settings backup and drag-to-reorder shortcuts. Review your preferences after upgrading and export a backup.
+[12.4.37 bug fixes](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.37) keep hidden items hidden after restart and reduce album cover flicker and reordering during cold starts.
 
 ## Which version should I download?
 
-| | 11.0.29 (stable) | 12.4.35 (development) |
+| | 11.0.29 (stable) | 12.4.37 (development) |
 | --- | --- | --- |
 | Status | Stable; recommended for everyday use | Unstable; feedback welcome |
 | Core | Historical app code plus this repository's patches | Reading core rewritten in Rust |
@@ -36,7 +36,7 @@
 | App icon | Original icon | New icon |
 | Package name | `io.github.jason840709.quickpic` | `io.quickpic.eink` |
 | Installing | Updates 11.x in place | **Cannot be installed over 11.x**; installs as a separate app, settings are not carried over |
-| Download | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.4.35](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.35) |
+| Download | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.4.37](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.37) |
 
 > The feature descriptions below mostly cover 11.x. For the detailed differences between 12.2.7 and 11.0.29, see the [release notes](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7).
 
@@ -98,7 +98,7 @@ The app supports devices that run only 64-bit apps. Animated WebP and GIF play a
 
 ## Installation and use
 
-Download the stable APK from [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) (choose 11.0.29 for stable; 12.4.35 is a development build) and open it in your phone or tablet’s file manager. Grant image or file access when Android requests it, then choose a folder to browse.
+Download the stable APK from [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) (choose 11.0.29 for stable; 12.4.37 is a development build) and open it in your phone or tablet’s file manager. Grant image or file access when Android requests it, then choose a folder to browse.
 
 Updates to the same app package keep preferences. Older clones use separate packages and need their own setup. Leave off the trailing `/` when editing a folder path.
 
