@@ -11,7 +11,7 @@
 <p align="center"><strong>為閱讀器、電子墨水螢幕與新版 Android 調整的圖片瀏覽器</strong></p>
 
 <p align="center">
-  穩定版 <strong>11.0.29</strong> · 開發版 <strong>12.4.37</strong> · Jason Chen
+  穩定版 <strong>11.0.29</strong> · 開發版 <strong>12.4.39</strong> · Jason Chen
 </p>
 
 <table align="center">
@@ -24,11 +24,11 @@
   </tr>
 </table>
 
-[12.4.37 問題修復](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.37) 修正重開後隱藏項目再次顯示的問題，並減少相簿封面閃爍與排列跳動。
+[12.4.39 相簿來源記憶與啟動加速](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.39) 重開後自動回到上次選擇的相簿來源，選定單一來源時只掃描該來源。
 
 ## 該下載哪一版？
 
-| | 11.0.29（穩定版） | 12.4.37（開發版） |
+| | 11.0.29（穩定版） | 12.4.39（開發版） |
 | --- | --- | --- |
 | 狀態 | 穩定，建議一般使用 | 非穩定版，歡迎試用與回報 |
 | 核心 | 歷史 App 程式加本倉庫的補丁 | 閱讀核心以 Rust 重寫 |
@@ -36,7 +36,7 @@
 | 應用程式圖示 | 原圖示 | 新圖示 |
 | 套件名稱 | `io.github.jason840709.quickpic` | `io.quickpic.eink` |
 | 安裝方式 | 可覆蓋更新 11.x | **無法覆蓋安裝**，會與 11.x 並存為另一個 App，設定不會自動帶過來 |
-| 下載 | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.4.37](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.37) |
+| 下載 | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.4.39](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.39) |
 
 > 下方的功能說明以 11.x 為主；12.2.7 與 11.0.29 的詳細差別見 [Release 說明](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7)。
 
@@ -98,7 +98,7 @@
 
 ## 安裝與使用
 
-到 [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases)（穩定版請選 11.0.29，12.4.37 為開發版） 下載正式 APK，用手機或平板的檔案管理員點選安裝。首次開啟時，依 Android 提示授予圖片或檔案存取權限，再選擇資料夾開始看圖。
+到 [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases)（穩定版請選 11.0.29，12.4.39 為開發版） 下載正式 APK，用手機或平板的檔案管理員點選安裝。首次開啟時，依 Android 提示授予圖片或檔案存取權限，再選擇資料夾開始看圖。
 
 更新本專案的同套件 App 可保留設定。更早的分身使用不同套件，需各自設定。編輯資料夾路徑時，末尾不要加 `/`。
 
