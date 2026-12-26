@@ -1,5 +1,13 @@
 # 版本記錄
 
+## [12.4.47 自訂屏保儲存位置](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.47)（開發版）
+
+現在可以自己選擇屏保圖片要存在哪個資料夾，手機內部儲存空間和記憶卡都可以。
+
+開啟 **設定 → 閱讀與電子紙 → 屏保設定 → 屏保儲存位置**，選好資料夾後，文石、大我和第三方屏保新產生的圖片都會存到這裡。原本的圖片會留在原處。
+
+隨時可以按「恢復預設」，改回 `Pictures/QuickPic-Screensaver`。
+
 ## [12.4.46 啟動時優先載入新資料夾](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.46)（開發版）
 
 修正 12.4.43 啟動時未優先載入新增資料夾的問題。

@@ -11,7 +11,7 @@
 <p align="center"><strong>An Android gallery tuned for e-readers, E-Ink screens and modern Android</strong></p>
 
 <p align="center">
-  Stable <strong>11.0.29</strong> · Development <strong>12.4.46</strong> · Jason Chen
+  Stable <strong>11.0.29</strong> · Development <strong>12.4.47</strong> · Jason Chen
 </p>
 
 [Download APKs](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) · [FAQ](FAQ.md) · [Compare image scaling and contribute](CONTRIBUTING.md#english)
@@ -26,11 +26,11 @@
   </tr>
 </table>
 
-[12.4.46 restores priority for new folders at startup](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.46) so you can open newly added photos and comics sooner.
+[12.4.47 lets you choose a screensaver folder](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.47) on internal storage or an SD card.
 
 ## Which version should I download?
 
-| | 11.0.29 (stable) | 12.4.46 (development) |
+| | 11.0.29 (stable) | 12.4.47 (development) |
 | --- | --- | --- |
 | Status | Stable; recommended for everyday use | Unstable; feedback welcome |
 | Core | Historical app code plus this repository's patches | Reading core rewritten in Rust |
@@ -38,7 +38,7 @@
 | App icon | Original icon | New icon |
 | Package name | `io.github.jason840709.quickpic` | `io.quickpic.eink` |
 | Installing | Updates 11.x in place | **Cannot be installed over 11.x**; installs as a separate app, settings are not carried over |
-| Download | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.4.46](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.46) |
+| Download | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.4.47](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.47) |
 
 > The feature descriptions below mostly cover 11.x. For the detailed differences between 12.2.7 and 11.0.29, see the [release notes](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7).
 
@@ -90,7 +90,9 @@ Under **Settings → View → Screensaver settings → Show screensaver options*
 
 A clean first installation detects the device once to choose an initial screensaver action. Reopening or updating the app does not repeat detection or overwrite manual choices. Updates from older versions preserve existing choices; the new BOOX action is hidden until enabled manually.
 
-The general PNG action saves files in `QuickPic-Screensaver`. Under **Settings → View → Screensaver settings → Screensaver image size** (設定屏保圖尺寸), enter a width and height or detect the current screen pixels, then save. QuickPic crops the largest centered area matching the target aspect ratio and resizes it to the exact output dimensions. The default is 1860 × 2480 pixels. Restore defaults (恢復預設) fills in that size; Save applies it.
+**12.4.47** · Go to **Settings → Reading and e-paper → Screensaver settings → Screensaver folder** to choose where new images are saved. Existing files stay in their original folder.
+
+**11.x** · The general PNG action saves files in `QuickPic-Screensaver`. Under **Settings → View → Screensaver settings → Screensaver image size** (設定屏保圖尺寸), enter a width and height or detect the current screen pixels, then save. QuickPic crops the largest centered area matching the target aspect ratio and resizes it to the exact output dimensions. The default is 1860 × 2480 pixels. Restore defaults (恢復預設) fills in that size; Save applies it.
 
 Direct actions prepare a separate image copy and keep the original. You can cancel before confirming. B1051C firmware 4.8.8 and 4.9.0 use different original components, whose identity and version are checked before use. The BOOX action also requires a supported original service; compatibility does not extend automatically to every BOOX model or firmware. See [VALIDATION](VALIDATION.md) for tested scope.
 
@@ -100,7 +102,7 @@ The app supports devices that run only 64-bit apps. Animated WebP and GIF play a
 
 ## Installation and use
 
-Download the stable APK from [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) (choose 11.0.29 for stable; 12.4.46 is a development build) and open it in your phone or tablet’s file manager. Grant image or file access when Android requests it, then choose a folder to browse.
+Download the stable APK from [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) (choose 11.0.29 for stable; 12.4.47 is a development build) and open it in your phone or tablet’s file manager. Grant image or file access when Android requests it, then choose a folder to browse.
 
 Updates to the same app package keep preferences. Older clones use separate packages and need their own setup. Leave off the trailing `/` when editing a folder path.
 

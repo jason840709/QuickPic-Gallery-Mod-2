@@ -11,7 +11,7 @@
 <p align="center"><strong>為閱讀器、電子墨水螢幕與新版 Android 調整的圖片瀏覽器</strong></p>
 
 <p align="center">
-  穩定版 <strong>11.0.29</strong> · 開發版 <strong>12.4.46</strong> · Jason Chen
+  穩定版 <strong>11.0.29</strong> · 開發版 <strong>12.4.47</strong> · Jason Chen
 </p>
 
 [下載 APK](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) · [常見問題](FAQ.md) · [比較縮圖與參與開發](CONTRIBUTING.md)
@@ -26,11 +26,11 @@
   </tr>
 </table>
 
-[12.4.46 啟動時優先載入新資料夾](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.46) 重新開啟快圖時，掃描到新資料夾就會優先載入。
+[12.4.47 自訂屏保儲存位置](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.47) 現在可以把屏保圖片存到內部儲存空間或記憶卡上的指定資料夾。
 
 ## 該下載哪一版？
 
-| | 11.0.29（穩定版） | 12.4.46（開發版） |
+| | 11.0.29（穩定版） | 12.4.47（開發版） |
 | --- | --- | --- |
 | 狀態 | 穩定，建議一般使用 | 非穩定版，歡迎試用與回報 |
 | 核心 | 歷史 App 程式加本倉庫的補丁 | 閱讀核心以 Rust 重寫 |
@@ -38,7 +38,7 @@
 | 應用程式圖示 | 原圖示 | 新圖示 |
 | 套件名稱 | `io.github.jason840709.quickpic` | `io.quickpic.eink` |
 | 安裝方式 | 可覆蓋更新 11.x | **無法覆蓋安裝**，會與 11.x 並存為另一個 App，設定不會自動帶過來 |
-| 下載 | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.4.46](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.46) |
+| 下載 | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.4.47](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.47) |
 
 > 下方的功能說明以 11.x 為主；12.2.7 與 11.0.29 的詳細差別見 [Release 說明](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7)。
 
@@ -90,7 +90,9 @@
 
 乾淨首次安裝時，快圖只辨識一次裝置，選擇適合的預設選項；之後重開或更新不會重新辨識，也不會覆寫手動選擇。從舊版更新會保留原有選項，新增的文石選項預設隱藏，仍可手動開啟。
 
-三種入口裁切後的 PNG 都會保存在 `Pictures/QuickPic-Screensaver`，方便日後重新使用；Bigme 匯入時使用另外的副本。在「設定 → 檢視 → 屏保設定 → 設定屏保圖尺寸」可自訂寬高，或偵測目前螢幕的像素尺寸，再按「儲存」。選擇「預設範圍」會從中央裁出符合目標比例的最大範圍；選擇「自訂範圍」可拖曳方框移動，或拖曳四角、雙指縮放。比例固定，輸出依指定尺寸產生，不使用低解析度預覽放大。未設定時為 1860 × 2480；「恢復預設」可填回這組尺寸，儲存後生效。
+**12.4.47** 可到「設定 → 閱讀與電子紙 → 屏保設定 → 屏保儲存位置」選擇資料夾。新產生的圖片會存到指定位置，舊圖留在原處。
+
+**11.x** 三種入口裁切後的 PNG 都會保存在 `Pictures/QuickPic-Screensaver`，方便日後重新使用；Bigme 匯入時使用另外的副本。在「設定 → 檢視 → 屏保設定 → 設定屏保圖尺寸」可自訂寬高，或偵測目前螢幕的像素尺寸，再按「儲存」。選擇「預設範圍」會從中央裁出符合目標比例的最大範圍；選擇「自訂範圍」可拖曳方框移動，或拖曳四角、雙指縮放。比例固定，輸出依指定尺寸產生，不使用低解析度預覽放大。未設定時為 1860 × 2480；「恢復預設」可填回這組尺寸，儲存後生效。
 
 直接設定入口會先準備獨立的圖片副本，原圖保留；確認前可取消。B1051C 的兩個韌體版本使用不同原廠元件，快圖會先檢查版本及元件身份。文石入口同樣需要已支援的原廠服務，不能推論適用於所有 BOOX 機型與韌體。已測範圍見 [VALIDATION](VALIDATION.md)。
 
@@ -100,7 +102,7 @@
 
 ## 安裝與使用
 
-到 [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases)（穩定版請選 11.0.29，12.4.46 為開發版） 下載正式 APK，用手機或平板的檔案管理員點選安裝。首次開啟時，依 Android 提示授予圖片或檔案存取權限，再選擇資料夾開始看圖。
+到 [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases)（穩定版請選 11.0.29，12.4.47 為開發版） 下載正式 APK，用手機或平板的檔案管理員點選安裝。首次開啟時，依 Android 提示授予圖片或檔案存取權限，再選擇資料夾開始看圖。
 
 更新本專案的同套件 App 可保留設定。更早的分身使用不同套件，需各自設定。編輯資料夾路徑時，末尾不要加 `/`。
 
