@@ -1,5 +1,10 @@
 # 版本記錄
 
+## [12.4.48 隱藏資料夾與編輯圖示修正](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.48)（開發版）
+
+- [#6](https://github.com/jason840709/QuickPic-Gallery-Mod-2/issues/6) 開啟「顯示隱藏項目」後，相簿和檔案總管現在都能顯示 `.testHidden` 這類名稱以點號開頭、內含照片的資料夾。
+- [#7](https://github.com/jason840709/QuickPic-Gallery-Mod-2/issues/7) 看圖工具列的編輯圖示（鉛筆）現在會跟著主題配色，和刪除、分享圖示一致，在深色背景上也看得清楚。
+
 ## [12.4.47 自訂屏保儲存位置](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.47)（開發版）
 
 現在可以自己選擇屏保圖片要存在哪個資料夾，手機內部儲存空間和記憶卡都可以。
