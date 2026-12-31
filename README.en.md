@@ -11,104 +11,99 @@
 <table align="center">
   <tr>
     <td align="center">
-      <strong>My goal is to build the fastest image viewer in the world.</strong><br><br>
-      QuickPic is an image viewer for Android phones, tablets and e-readers. I kept the familiar controls of classic QuickPic and rewrote the core in Rust. I want photos to appear as soon as you open the app and thumbnails to keep up as you scroll, even with millions of images spread across thousands of folders.
+      <strong>The goal of this project is to build the fastest image viewer in the world.</strong><br><br>
+      QuickPic is an image viewer for Android phones, tablets, and e-paper readers. I rewrote the core in Rust while preserving the classic QuickPic experience. Even with tens of thousands to millions of images spread across thousands or tens of thousands of folders, I want photos to appear the moment you open QuickPic and thumbnails to keep up with your finger as you scroll.
     </td>
   </tr>
 </table>
 
-## Why I rewrote QuickPic
+## Why Rewrite QuickPic
 
-The original QuickPic was known for being fast and lightweight. My favorites were **4.5.2 and earlier**. After the acquisition, the app that carried the QuickPic name on Google Play changed substantially.
+The classic Android image viewer QuickPic 4.5.2 has long been known for being lightweight and fast. [WSTxda's QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases) continued that classic lineage by modifying v4.5.2 all the way up to v10, but it eventually accumulated compatibility issues and bugs and went without updates for a long time, so I followed up with v11 and v12.
 
-[WSTxda’s QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases) carried the classic design forward, building on 4.5.2 and continuing through version 10. I picked up that work with versions 11 and 12.
+- **v11 | Continuing with Patches** — At the time, QuickPic hadn't been updated in a while and still had many issues to fix. I patched them one by one on top of the existing architecture, only to find that as more patches piled up, some operations actually became slower. Relying on patches alone made it hard to break past the speed ceiling of the old 4.5.2 architecture, so I ended this branch at v11.0.29.
+- **v12 | Rewriting from the Core** — I first went through the decompiled core logic of the older version piece by piece and rewrote it in Rust, aiming to preserve the original behavior 1:1. Once the entire app could be compiled and modified directly from source, I began heavily improving album scanning, thumbnail caching, and image preloading starting in v12.4, allowing today's QuickPic to truly surpass the classic—yet aging—v4.5.2.
 
-- **Version 11 · Patching the APK** — The app had gone some time without an update, and several bugs remained. I fixed them one by one, but as the patches accumulated, some operations actually got slower. Patches could only take the 4.5.2 architecture so far. I stopped patching after v11.0.29.
-- **Version 12 · Rewriting the core** — I worked through the decompiled core one operation at a time, aiming for a 1:1 match with the original behavior in Rust. The first port ran at about the same speed as the old app. Once I could build and maintain the entire app from source, I could change how it scans folders, caches thumbnails and preloads images. That’s where the bigger speed gains came from.
+## Choosing a Version
 
-## Download and choose an edition
-
-| Edition | What you get |
+| Version | Description |
 | --- | --- |
-| **[Rust edition](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/latest) (recommended)** | v12.5.3. Rebuilt around the original QuickPic logic, then optimized for startup, scrolling and large libraries. Runs natively on 64-bit ARM and 32-bit ARMv7. |
-| [Classic patched edition](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | v11.0.29. The last version made by decompiling and patching the original APK. |
+| **[Rust Rewrite](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/latest) (Recommended)** | v12.5.3. Rewritten from the classic QuickPic core logic, then accelerated for startup, scrolling, and loading large image libraries. Native support for 64-bit ARM and 32-bit ARMv7. |
+| [Classic Patched Edition](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | v11.0.29. The final release built by decompiling and patching the original APK. |
 
-Both editions run on Android 5.0 or later and can be installed side by side. Settings don’t transfer automatically between editions. Within the same edition, install updates over the existing app.
+Both versions support Android 5.0 and above and can be installed side by side; settings do not transfer automatically. Releases within the same series can be updated directly in place.
 
-## Faster startup and scrolling
+## Performance Improvements
 
-- **Opening the gallery.** QuickPic prioritizes enough album covers to fill the screen. When resources allow, it loads several albums in parallel.
-- **Adding folders.** Newly discovered folders get priority during scanning, so recent photos and comics can appear sooner.
-- **Scrolling and turning pages.** Visible thumbnails load first during fast scrolling. When you flip through several pages, QuickPic decodes the page you stop on before preloading adjacent pages.
+### Large Library Benchmarks
 
-### How fast is QuickPic with a large library?
+Below is a summary of 20 speedups in the v12.4 series, measured before and after optimizing each feature. [View v12.4.3 release notes](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.3)
 
-On a Bigme B1051C with 3,681 albums already indexed, **12.5.3 drew the first 20 album covers in 1.7 seconds** and listed 50 albums in 3.1 seconds, measured from the start of the scan.
+| Opening QuickPic & Scanning Albums | Speedup (approx.) |
+| :--- | ---: |
+| First full scan of 5,000 folders and 500,000 photos | **5×** |
+| Re-scanning 500,000 photos after relaunch | **4×** |
+| Loading the first 20 albums after relaunch | **2×** |
+| Newly added albums appearing in the list after relaunch | **3×** |
+| Displaying the first readable album under simulated SD card read latency | **3×** |
+| Checking 5,000 unchanged folders | **2×** |
 
-The tables below highlight 20 improvements measured during the 12.4 series. Each row compares the same task before and after optimization. [See the 12.4.3 release notes](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.3).
+| Searching Across 12,000 Filenames | Speedup (approx.) |
+| :--- | ---: |
+| Searching Chinese "漫畫" | **16×** |
+| Searching numbers "812" | **13×** |
+| Searching English "page" | **2×** |
+| Searching mixed Chinese/English "漫畫p" | **2×** |
+| Finding the last photo by filename, 25 consecutive times | **2×** |
 
-| Opening the gallery and scanning albums | Approx. speedup |
-|:--|--:|
-| First full scan of 500,000 photos in 5,000 folders | **5×** |
-| Rescan 500,000 photos after reopening | **4×** |
-| Load the first 20 albums after reopening | **2×** |
-| Show a newly added album after reopening | **3×** |
-| Show the first available album with a simulated SD card delay | **3×** |
-| Check 5,000 unchanged folders | **2×** |
+| Organizing Photos & Albums | Speedup (approx.) |
+| :--- | ---: |
+| Sorting by creation time | **44×** |
+| Sorting by modification time | **27×** |
+| Enabling numeric filename sorting (initialization) | **19×** |
+| Reading file list and sorting by modification time | **11×** |
+| Sorting by file size | **2×** |
+| Inserting albums by creation time (newest first) | **3×** |
+| Inserting albums by modification time (oldest first) | **3×** |
+| Reading JPEG headers 5,000 times | **6×** |
+| Verifying 5,000 file paths after deleting a folder | **13×** |
 
-| Searching 12,000 filenames | Approx. speedup |
-|:--|--:|
-| Search for “漫畫” | **16×** |
-| Search for “812” | **13×** |
-| Search for “page” | **2×** |
-| Search for “漫畫p” | **2×** |
-| Find the last photo by filename 25 times | **2×** |
+## New Reading & E-Paper Features
 
-| Organizing photos and albums | Approx. speedup |
-|:--|--:|
-| Sort by creation date | **44×** |
-| Sort by modification date | **27×** |
-| Initialize numeric filename sorting | **19×** |
-| Read the file list and sort by modification date | **11×** |
-| Sort by file size | **2×** |
-| Insert albums in descending order of creation date | **3×** |
-| Insert albums in ascending order of modification date | **3×** |
-| Read a JPEG header 5,000 times | **6×** |
-| Check 5,000 file paths after folder deletion | **13×** |
+Starting from v12, the installer filename has been changed to QuickPic Eink—both to clearly distinguish it from other editions and because this app was designed from the start to perform well even on underpowered devices like e-book readers, while also adding dedicated e-reader features.
 
-## Reading & E-Paper Features
+- **Disable Page-Turn Transition Animation (Keep Animated Images)** — Select "None" under `Settings → Slideshow → Animation → Transition animation` to avoid ghosting or flickering caused by page-turn animations on e-readers, while keeping normal playback for GIF and animated WebP files.
+- **Settings → Reading and e-paper — all of the following features can be toggled freely**
+  - **Tap to Turn Pages** — Designed for comfortable reading, offering six tap-zone layouts with zone reversal support for easy left-handed, right-handed, or one-handed use.
+  - **Page Number Display** — Keep track of your current page at any time when reading manga or browsing large image collections.
+  - **Reader Mode** — Waits until each page is fully loaded before switching the screen, skipping the quick low-resolution preview to reduce flickering from mid-load e-paper refreshes (adds a slight delay when switching pages; see [READER_MODE.md](READER_MODE.md) for details).
+  - **E-ink Rendering Optimization** — Uses original rendering by default; when you want cleaner fine manga lines and grayscale screentones, you can select area-sampling or Lanczos3 scaling algorithms (see [EINK-RENDERING.md](EINK-RENDERING.md) for details).
+- **E-Reader Screensaver Cropping** — From an image's "Set as" menu, you can crop an image directly for an e-reader standby screensaver, with customizable dimensions and save location. Supports compatible ONYX BOOX devices and Bigme B1051C, or saving as PNG (see [SCREENSAVER.md](SCREENSAVER.md) for details).
 
-- **Zero-animation page turns (animations kept for GIF/WebP)** Under slideshow animation settings, you can set page transitions to **None** to cut out flicker while keeping animated GIF and WebP playback intact.
-- **Reading and e-paper settings** (`Settings → Reading and e-paper`):
-  - **Tap-to-turn zones** Six tap-zone layouts with reversible directions for comfortable one-handed reading.
-  - **Page counter** Track your place cleanly across long comics or image sets.
-  - **Reader Mode** Waits until the next page is ready before swapping frames to reduce mid-load flicker on e-paper screens, at the cost of a slight pause between pages (see [READER_MODE.md](READER_MODE.md)).
-  - **E-ink rendering optimization** Defaults to original display. Optionally switch to Area Averaging or Lanczos3 downscaling for sharper line art and halftones (see [EINK-RENDERING.md](EINK-RENDERING.md)).
-- **E-reader screensaver cropping** Crop standby screensaver images directly from an image's **Set as** menu, with customizable dimensions and output folder. Supports compatible BOOX devices, the Bigme B1051C, and PNG export (see [SCREENSAVER.md](SCREENSAVER.md)).
+## Everyday Gallery Management
 
-## Everyday Gallery Tools
+- **Album Source Switching & Memory** — Switch between different album sources while remembering your last selection.
+- **Drag-and-Drop Quick Action Reordering** — Drag to reorder frequently used action buttons.
+- **Export & Import Settings** — Easily back up personal preferences or apply them quickly on a new device.
+- **Complete Folder Deletion** — Deleting an entire folder also removes non-image files, hidden files, and subfolders inside it (older versions only deleted image files, leaving useless clutter behind). Please double-check before confirming.
 
-- **Album source switching & memory** Switch between album sources and remember your last selection.
-- **Reorderable action buttons** Drag and drop quick-action buttons to fit your workflow.
-- **Settings export & import** Save your preferences and load them on another device or fresh install.
-- **Hidden albums & slideshow intervals** Keep private folders out of sight and tune slideshow timing.
-- **Complete folder deletion** Deleting an entire folder also removes non-image files, hidden files, and subfolders inside it—double-check before confirming.
+...etc
 
 ## Documentation
 
 | Document | Description |
 | --- | --- |
 | [FAQ.md](FAQ.md) | Frequently asked questions and troubleshooting |
-| [CHANGELOG.md](CHANGELOG.md) | Release history and version notes |
-| [READER_MODE.md](READER_MODE.md) | How Reader Mode reduces e-paper flicker and its trade-offs |
-| [EINK-RENDERING.md](EINK-RENDERING.md) | E-ink rendering and scaling algorithm options |
-| [SCREENSAVER.md](SCREENSAVER.md) | Guide to cropping e-reader screensavers |
-| [VALIDATION.md](VALIDATION.md) | Test procedures and coverage |
-| [BUILDING.md](BUILDING.md) | Build notes |
+| [CHANGELOG.md](CHANGELOG.md) | Release notes for each version |
+| [READER_MODE.md](READER_MODE.md) | Design and trade-offs of Reader Mode |
+| [EINK-RENDERING.md](EINK-RENDERING.md) | E-ink rendering optimization and scaling algorithms |
+| [SCREENSAVER.md](SCREENSAVER.md) | Guide to cropping e-paper reader screensaver images |
+| [VALIDATION.md](VALIDATION.md) | Testing and verification methods |
+| [BUILDING.md](BUILDING.md) | Build instructions |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Bug reports and how to contribute |
 
-## Author & Licensing
+## Author & License
 
-Maintained independently by **Jason Chen** as an unofficial continuation of [WSTxda's QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases). See [CONTRIBUTORS.md](CONTRIBUTORS.md) for contributors.
+This project is independently maintained by **Jason Chen**, continuing from [WSTxda's QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases), and is not an official release. See [CONTRIBUTORS.md](CONTRIBUTORS.md) for past contributors.
 
-Version 12 uses Rust for the rewritten core and Java for the Android interface and some of the app logic. I’ll publish the full source once I’ve confirmed that I have the rights to do so. See [LICENSING.md](LICENSING.md) for details.
+The v12 core is rewritten in Rust, while the Android UI and parts of the logic are written in Java. The source code is not public at this time; if open-sourcing is confirmed to be feasible in the future, I will release the full source code. For more licensing information, see [LICENSING.md](LICENSING.md).
