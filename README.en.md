@@ -41,16 +41,40 @@ Both editions run on Android 5.0 or later and can be installed side by side. Set
 - **Adding folders.** Newly discovered folders get priority during scanning, so recent photos and comics can appear sooner.
 - **Scrolling and turning pages.** Visible thumbnails load first during fast scrolling. When you flip through several pages, QuickPic decodes the page you stop on before preloading adjacent pages.
 
-### Large library benchmarks
+### How fast is QuickPic with a large library?
 
-| Task | Result |
-| --- | ---: |
-| Draw the first 20 album covers on an e-reader, timed from the start of scanning | **~1.7 seconds** |
-| Scan 500,000 photos across 5,000 folders for the first time | **~5×** |
-| Rescan the same photos after reopening the app | **~4×** |
-| Search 12,000 filenames for “漫畫” | **~16×** |
+On a Bigme B1051C with 3,681 albums already indexed, **12.5.3 drew the first 20 album covers in 1.7 seconds** and listed 50 albums in 3.1 seconds, measured from the start of the scan.
 
-The first row records one run of 12.5.3 on a Bigme B1051C with 3,681 albums already indexed. The speed ratios compare 12.4.2 with 12.3.7 on Linux. No matching benchmark is available for 4.5.2.
+The tables below highlight 20 improvements measured during the 12.4 series. Each row compares the same task before and after optimization. [See the 12.4.3 release notes](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.4.3).
+
+| Opening the gallery and scanning albums | Approx. speedup |
+|:--|--:|
+| First full scan of 500,000 photos in 5,000 folders | **5×** |
+| Rescan 500,000 photos after reopening | **4×** |
+| Load the first 20 albums after reopening | **2×** |
+| Show a newly added album after reopening | **3×** |
+| Show the first available album with a simulated SD card delay | **3×** |
+| Check 5,000 unchanged folders | **2×** |
+
+| Searching 12,000 filenames | Approx. speedup |
+|:--|--:|
+| Search for “漫畫” | **16×** |
+| Search for “812” | **13×** |
+| Search for “page” | **2×** |
+| Search for “漫畫p” | **2×** |
+| Find the last photo by filename 25 times | **2×** |
+
+| Organizing photos and albums | Approx. speedup |
+|:--|--:|
+| Sort by creation date | **44×** |
+| Sort by modification date | **27×** |
+| Initialize numeric filename sorting | **19×** |
+| Read the file list and sort by modification date | **11×** |
+| Sort by file size | **2×** |
+| Insert albums in descending order of creation date | **3×** |
+| Insert albums in ascending order of modification date | **3×** |
+| Read a JPEG header 5,000 times | **6×** |
+| Check 5,000 file paths after folder deletion | **13×** |
 
 ## Reading & E-Paper Features
 
