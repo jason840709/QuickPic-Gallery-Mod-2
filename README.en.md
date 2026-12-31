@@ -1,117 +1,94 @@
-<p align="right">
-  <strong>English</strong> · <a href="README.md">繁體中文</a>
+<p align="center">
+  <img src="assets/QuickPic-icon.png" alt="QuickPic" width="88">
 </p>
+
+<h1 align="center">QuickPic Gallery Mod II</h1>
 
 <p align="center">
-  <img src="assets/QuickPic-icon.png" width="132" alt="QuickPic app icon">
+  <a href="README.md">繁體中文</a> · <strong>English</strong>
 </p>
 
-<h1 align="center">快圖 · QuickPic Gallery Mod II</h1>
-
-<p align="center"><strong>An Android gallery tuned for e-readers, E-Ink screens and modern Android</strong></p>
+<p align="center"><strong>A faster gallery for Android phones, tablets and e-readers, with a core rebuilt in Rust</strong></p>
 
 <p align="center">
-  Stable <strong>11.0.29</strong> · Development <strong>12.5.3</strong> · Jason Chen
+  <a href="https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/download/v12.5.3/QuickPic-Eink-12.5.3.apk"><strong>Download QuickPic Eink 12.5.3 · Rust edition</strong></a>
+  <br>
+  <a href="https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/download/v11.0.29/QuickPic-Gallery-Mod-2-11.0.29.apk">Download QuickPic 11.0.29 · Final classic patch</a>
 </p>
 
-[Download APKs](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) · [FAQ](FAQ.md) · [Compare image scaling and contribute](CONTRIBUTING.md#english)
+When you copy a manga series to your SD card, you want to open the first volume right away. Waiting for thousands of older albums to load first gets in the way.
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <strong>Version 12 uses Rust and Java</strong><br><br>
-      The reading core uses Rust and the Android interface uses Java. The default branch omits the full version 12 source while redistribution rights are reviewed. See <a href="LICENSING.md">licensing scope</a>.<br><br>
-      <sub>Version 12 is a development build. For stable use, choose 11.0.29.</sub>
-    </td>
-  </tr>
-</table>
+I want to keep the familiar feel of the original and build **the fastest QuickPic in the world**. I started rewriting the core in Rust with version 12. In a test resizing full-page images, area resampling ran at **about 4× the speed of 11.0.29**.
 
-[12.5.3 speeds up the first page of albums](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.5.3) by loading albums in parallel when resources allow, while reserving capacity for newly added folders.
+## What loads first in 12.5.3?
 
-## Which version should I download?
+- **Albums you can see.** QuickPic counts how many covers fit on screen. When the device has resources to spare, it checks several albums at once so the first page fills in sooner.
+- **New folders.** QuickPic gives newly discovered folders priority as the scan progresses. If you add several volumes at once, they can appear before the rest of the library finishes scanning.
+- **The page you stop on.** When you flip through several images, QuickPic prioritizes decoding the current page, then preloads nearby pages.
 
-| | 11.0.29 (stable) | 12.5.3 (development) |
-| --- | --- | --- |
-| Status | Stable; recommended for everyday use | Unstable; feedback welcome |
-| Core | Historical app code plus this repository's patches | Reading core rewritten in Rust |
-| App name | 快圖 | 快圖Eink |
-| App icon | Original icon | New icon |
-| Package name | `io.github.jason840709.quickpic` | `io.quickpic.eink` |
-| Installing | Updates 11.x in place | **Cannot be installed over 11.x**; installs as a separate app, settings are not carried over |
-| Download | [v11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | [v12.5.3](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.5.3) |
+On a Bigme B1051C with 3,681 albums already indexed, 12.5.3 took **about 1.7 seconds to display all 20 covers on the first screen** from the start of the scan. That’s one run on one device. SD card speed and cache state affect the result.
 
-> The feature descriptions below mostly cover 11.x. For the detailed differences between 12.2.7 and 11.0.29, see the [release notes](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.2.7).
+## From patching an APK to rebuilding the core
 
-QuickPic Gallery Mod II is an Android gallery maintained by Jason Chen. It builds on [WSTxda’s QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases), adding viewing controls for e-readers, E-Ink screens and modern Android devices. It works on phones and tablets.
+**11.0.29** was the last version I made by decompiling and patching an earlier QuickPic APK. That let me add reading features but left little room to change how the app loaded images.
 
-## Project features
+**Version 12** keeps the controls and design principles of the original. Rust handles core work such as scanning albums, caching thumbnails, preloading pages and resizing images. The Android interface and some of the app logic still use Java. I can now change each stage directly to fix long-standing bugs and cut down on waiting.
 
-### E-readers and E-Ink screens
+### How much faster is image scaling than in 11.0.29?
 
-- Enable **Settings → View → Behavior → Show page numbers** to display a small current/total count at the bottom center, such as 07/50. It is off by default.
-- View → Image → E-ink rendering optimization offers area or scale-aware Lanczos3 resampling for reduced static images. Original is the default; reopen the image after changing this setting. Optional modes can increase loading and resampling time and limit zoom detail; see [E-ink sampling notes](EINK-RENDERING.md).
-- Choose None for image transitions. New installations also default to no slideshow transition, reducing visual changes between images.
-- Enable **Reader mode** in Settings → View → Image to keep the current page until the next complete image is ready, without a blurry preview or loading text. It reduces flicker but increases page-turn delay. Off by default.
-- Settings → View → Controls → Tap to turn pages offers six layouts with portrait 3:4 diagrams, including an L-shaped layout. Enable and Reverse checkboxes share the top row. Reverse swaps previous/next actions and updates every diagram. Tap navigation is off by default. Enabled page zones respond on release; repeated taps turn successive pages. Double-tap zoom remains available outside those zones, and swipe, pinch and menu controls keep their native handling.
-- Settings switches use distinct on/off backgrounds and a small check mark in the thumb when enabled.
-- Screensaver size and menu visibility are grouped under Settings → View → Screensaver settings.
-- Edit included and excluded folder paths directly to choose where the gallery looks for images.
-- Choose whether to show hidden items at startup under Settings → Security, on by default. Manual visibility controls and existing password protection remain available.
+Both versions produced pixel-identical output on both test images. The timings cover scaling alone and exclude file access, decoding and screen refresh.
 
-### Slideshows and display intervals
+| E-ink scaling test on a Mac | 12.5.3 speed relative to 11.0.29 |
+|:--|--:|
+| Area resampling, both images | **~4×** |
+| Lanczos3, fine detail throughout | **~2×** |
+| Lanczos3, large areas of solid white | **~3×** |
 
-Start a slideshow directly from the viewer. Both phone and tablet toolbars provide slideshow playback and a Slideshow interval button. Delete, edit and share are in the three-dot menu.
+<details>
+<summary>How we measured scaling, plus earlier scan and search results</summary>
 
-New installations display each image for 3 seconds by default. The interval control opens a dialog with 3, 5, 10, 30 and 60 seconds, plus a custom value from 1 to 86400 seconds. The input remembers the last custom value even after switching to a preset. Tap Custom to apply that saved value immediately, or enter a new value and tap Apply custom to save and use it. It sets how long each image stays on screen. Slideshows use the current image list and offer sequential or shuffled playback.
+On an Apple M3 Mac, I used the Java implementation from 11.0.29 and the Rust core from 12.5.3 to resize two synthetic images from 2400 × 3200 to 1200 × 1600. After warm-up, I alternated the two versions for 10 runs each per image and algorithm, then compared median times.
 
-### Folder scanning and date sorting
+A separate Linux benchmark compared **12.4.2 with 12.3.7**. The initial full scan of 500,000 JPEGs ran at about **5×** the earlier speed. Searching 12,000 filenames for “漫畫” ran at about **16×** the earlier speed. The scan result for 12.4.2 came from a single run.
 
-Scanning explores new or recently changed folders before revisiting known paths, so newly downloaded comics can be found sooner. Creation/added-time and modification sorting are separate choices. Existing files without a reliable creation time initially use modification time; later additions retain their first observed time.
+</details>
 
-### Deleting images and folders
+## Reading on phones and e-ink displays
 
-Local folders in search results support long-press selection, multi-select and select all. When folders are selected, the action menu keeps deletion and select all; image sharing and editing actions are hidden.
+QuickPic Eink runs natively on **64-bit ARM** devices, including phones that only run 64-bit apps. It also supports 32-bit ARMv7.
 
-Deleting a folder removes the whole directory, including non-image files, hidden files and subfolders. Access to the selected SD-card location must be granted first. Failed or cancelled items remain in the list; after a successful parent deletion, its child albums are removed too.
+Find the main reading controls under **Settings → Reading and e-paper**.
 
-Individual and selected-image deletion use the available storage permissions and media records to reduce redundant cleanup. Per-image progress remains; no diagnostic report appears after deletion.
+- **Tap to turn pages.** Choose from six tap layouts, reverse the direction and show page numbers. The page turns as soon as you lift your finger.
+- **Reader mode.** Keep the current page visible until the next one is ready. Skipping blurry previews and loading messages reduces flicker, though a large page may take a moment longer to appear. [How reader mode works](READER_MODE.md)
+- **Choose how to scale images.** Static images use the original display mode by default. If manga halftones turn into stripes, try area resampling under **E-ink rendering optimization**. Try Lanczos3 for sharper lettering and line art. [Compare the algorithms](EINK-RENDERING.md)
+- **Make a screensaver.** Open an image and choose **Set as**. Center the crop or adjust it by hand. QuickPic supports compatible BOOX readers and the Bigme B1051C, and can save a PNG for other apps. Choose the dimensions and destination folder in **Screensaver settings**. [Screensaver guide](SCREENSAVER.md)
 
-### Screensaver images
+**Page transitions.** To turn off the animation, choose **Settings → Slideshow → Animation → Transition animation → None**. GIFs and animated WebP images still play.
 
-Open an image, then choose **Set as** from the three-dot menu. The screensaver actions are:
+<details>
+<summary>Album sources, shortcuts, settings backup and other changes</summary>
 
-| Action | Purpose |
-| --- | --- |
-| Set as screensaver (設置為屏保) | Creates a PNG and opens Android’s app chooser directly. Choose an image app, then finish assigning the screensaver in that app or the device settings. |
-| Set as B1051C screensaver (設置為 B1051C 屏保) | Uses the corresponding original screensaver component on B1051C firmware 4.8.8 or 4.9.0. The current image becomes a separate 1860 × 2480 PNG before being handed to the system. |
-| Set as BOOX screensaver (設置為文石屏保) | Hands the current image to the original BOOX screensaver service. It requires a compatible BOOX system and original components; it is not available on ordinary Android phones. |
+- Set up included folders and tap **Albums ▾** to switch sources. QuickPic remembers your last choice. If you choose one source, only that location is scanned.
+- Drag actions into your preferred order under **Settings → View → Controls → Viewer quick buttons**. Checked actions get toolbar space first. The rest follow the same order in the ⋮ menu.
+- Export your settings and preview changes before importing a backup. You can also adjust the slideshow interval while viewing a photo.
+- **Show hidden** reveals photo folders with names that start with a dot. Password protection still applies. The Edit icon now matches the toolbar theme.
+- **Deleting a folder also deletes its subfolders, hidden files and non-image files.** Check the contents before confirming.
 
-Under **Settings → View → Screensaver settings → Show screensaver options** (顯示屏保選項), select the actions to keep and tap Save. Each of the three actions can be shown or hidden, including hiding all three. Wallpaper remains available. Cancel keeps the saved settings.
+</details>
 
-A clean first installation detects the device once to choose an initial screensaver action. Reopening or updating the app does not repeat detection or overwrite manual choices. Updates from older versions preserve existing choices; the new BOOX action is hidden until enabled manually.
+## Installation and updates
 
-**12.4.47** · Go to **Settings → Reading and e-paper → Screensaver settings → Screensaver folder** to choose where new images are saved. Existing files stay in their original folder.
+[QuickPic Eink 12.5.3](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.5.3) is the Rust edition I actively maintain. [QuickPic 11.0.29](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) is the final release of the classic patched app. Both require Android 5.0 or later.
 
-**11.x** · The general PNG action saves files in `QuickPic-Screensaver`. Under **Settings → View → Screensaver settings → Screensaver image size** (設定屏保圖尺寸), enter a width and height or detect the current screen pixels, then save. QuickPic crops the largest centered area matching the target aspect ratio and resizes it to the exact output dimensions. The default is 1860 × 2480 pixels. Restore defaults (恢復預設) fills in that size; Save applies it.
+You can install both editions side by side. Settings don’t transfer automatically from v11 to v12. Within the same series, install updates over the existing app. On first launch, grant access to your photos and choose which folders to browse.
 
-Direct actions prepare a separate image copy and keep the original. You can cancel before confirming. B1051C firmware 4.8.8 and 4.9.0 use different original components, whose identity and version are checked before use. The BOOX action also requires a supported original service; compatibility does not extend automatically to every BOOX model or firmware. See [VALIDATION](VALIDATION.md) for tested scope.
+## Source code
 
-### Modern Android and animated images
+I rebuilt QuickPic from the ground up and rewrote the core in Rust. I can now build and maintain the app directly from the new codebase. I’m still working through the copyright and licensing questions. Once I’ve confirmed that I can publish the full source, I will.
 
-The app supports devices that run only 64-bit apps. Animated WebP and GIF play automatically, while static WebP remains a still image. Turning off image transitions keeps animated-image playback available.
+---
 
-## Installation and use
+Maintained independently by Jason Chen, this unofficial community edition builds on [WSTxda’s QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases).
 
-Download the stable APK from [GitHub Releases](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases) (choose 11.0.29 for stable; 12.5.3 is a development build) and open it in your phone or tablet’s file manager. Grant image or file access when Android requests it, then choose a folder to browse.
-
-Updates to the same app package keep preferences. Older clones use separate packages and need their own setup. Leave off the trailing `/` when editing a folder path.
-
-## Developer and sources
-
-This is an unofficial community project independently maintained by **Jason Chen**.
-
-Follow the [developer guide](CONTRIBUTING.md#english) to compare area and Lanczos3 scaling on your own images, or test folder ordering and date caching. All you need is Python 3 and a JDK.
-
-The upstream project is [WSTxda / QP-Gallery-Releases](https://github.com/WSTxda/QP-Gallery-Releases). This repository provides newly written code, patches, build scripts and tests. The complete historical app source is unavailable. See [LICENSING](LICENSING.md) and [CONTRIBUTORS](CONTRIBUTORS.md) for licensing and credits.
-
-See [FAQ](FAQ.md) for usage, [CHANGELOG](CHANGELOG.md) for releases, and [BUILDING](BUILDING.md) and [VALIDATION](VALIDATION.md) for development and testing.
+[FAQ](FAQ.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Build guide](BUILDING.md) · [Validation](VALIDATION.md) · [Contributors](CONTRIBUTORS.md) · [Licensing](LICENSING.md)
