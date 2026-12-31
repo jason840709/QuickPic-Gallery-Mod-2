@@ -8,78 +8,51 @@
 
 <h1 align="center">QuickPic Gallery Mod II</h1>
 
-<p align="center"><strong>An Android image viewer rewritten at its core—built toward becoming the fastest image viewer in the world.</strong></p>
-
-<p align="center">
-  For Android phones, tablets, and e-paper readers, focused on instant browsing across large photo and comic libraries.<br>
-  <strong>v12.5.3 (Rust Rewrite) · Android 5.0+ (ARM64 / ARMv7) · Jason Chen</strong>
-</p>
-
 <table align="center">
   <tr>
     <td align="center">
-      <strong>About this project</strong><br><br>
-      Independently maintained by Jason Chen as an unofficial continuation of <a href="https://github.com/WSTxda/QP-Gallery-Releases">WSTxda's QuickPic Gallery Mod</a>.<br>
-      It keeps the lightweight feel of classic QuickPic while refactoring the app and rewriting its core in Rust starting with v12—so large libraries open faster and scroll smoothly.<br><br>
-      <a href="https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/download/v12.5.3/QuickPic-Eink-12.5.3.apk"><strong>Download v12.5.3 (Rust Rewrite APK)</strong></a> · <a href="https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/download/v11.0.29/QuickPic-Gallery-Mod-2-11.0.29.apk">Download v11.0.29 (Classic Patched Final APK)</a><br>
-      <sub><a href="CHANGELOG.md">Changelog</a> · <a href="FAQ.md">FAQ</a> · <a href="VALIDATION.md">Testing</a></sub>
+      <strong>My goal is to build the fastest image viewer in the world.</strong><br><br>
+      QuickPic is an image viewer for Android phones, tablets and e-readers. I kept the familiar controls of classic QuickPic and rewrote the core in Rust. I want photos to appear as soon as you open the app and thumbnails to keep up as you scroll, even with millions of images spread across thousands of folders.
     </td>
   </tr>
 </table>
 
-## Why Rewrite QuickPic
+## Why I rewrote QuickPic
 
-Classic QuickPic earned its reputation by being fast and lightweight, but the original app is years out of date, carries long-standing bugs, and struggles with modern devices and massive libraries.
+The original QuickPic was known for being fast and lightweight. My favorites were **4.5.2 and earlier**. After the acquisition, the app that carried the QuickPic name on Google Play changed substantially.
 
-Up through v11.0.29, this project maintained the app by decompiling and patching the original APK. That made it hard to change how the app scans folders, caches images and preloads pages. Starting with v12, the entire project was refactored into a maintainable source-built app with its core rewritten in Rust (while keeping the Android UI and parts of the app logic in Java), preserving the familiar QuickPic workflow and principles.
+[WSTxda’s QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases) carried the classic design forward, building on 4.5.2 and continuing through version 10. I picked up that work with versions 11 and 12.
 
-My goal is to build **the fastest image viewer in the world**. I want photos to appear as soon as you open the app and thumbnails to keep up as you scroll, even in libraries with tens of thousands of folders and millions of images.
+- **Version 11 · Patching the APK** — The app had gone some time without an update, and several bugs remained. I fixed them one by one, but as the patches accumulated, some operations actually got slower. Patches could only take the 4.5.2 architecture so far. I stopped patching after v11.0.29.
+- **Version 12 · Rewriting the core** — I worked through the decompiled core one operation at a time, aiming for a 1:1 match with the original behavior in Rust. The first port ran at about the same speed as the old app. Once I could build and maintain the entire app from source, I could change how it scans folders, caches thumbnails and preloads images. That’s where the bigger speed gains came from.
 
-## Download & Editions
+## Download and choose an edition
 
-Both editions support **Android 5.0 and above**. Most users should install the latest **Rust Rewrite**.
+| Edition | What you get |
+| --- | --- |
+| **[Rust edition](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/latest) (recommended)** | v12.5.3. Rebuilt around the original QuickPic logic, then optimized for startup, scrolling and large libraries. Runs natively on 64-bit ARM and 32-bit ARMv7. |
+| [Classic patched edition](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) | v11.0.29. The last version made by decompiling and patching the original APK. |
 
-| Edition | Latest Version | Overview | Download |
-| --- | --- | --- | --- |
-| **Rust Rewrite** (Recommended) | v12.5.3 | New v12+ architecture with a Rust core, enabling direct improvements to scanning, caching, preloading, scaling, and bug fixes. Native ARM64 and ARMv7 support, including 64-bit-only devices. | [Direct APK](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/download/v12.5.3/QuickPic-Eink-12.5.3.apk) · [Release Page](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v12.5.3) |
-| **Classic Patched Final** | v11.0.29 | The final release built by patching the decompiled original APK, kept available for users who prefer the legacy base. | [Direct APK](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/download/v11.0.29/QuickPic-Gallery-Mod-2-11.0.29.apk) · [Release Page](https://github.com/jason840709/QuickPic-Gallery-Mod-2/releases/tag/v11.0.29) |
-
-- **Side-by-side install** Both editions can be installed at the same time on the same device.
-- **Updates & settings** Updates within the same edition install directly over previous versions. Settings do not transfer automatically between v11 and v12. Version 12 can export a backup of its settings.
+Both editions run on Android 5.0 or later and can be installed side by side. Settings don’t transfer automatically between editions. Within the same edition, install updates over the existing app.
 
 ## Faster startup and scrolling
 
-With the Rust core in place, v12 puts work where you actually see it first—opening the home screen quickly and staying responsive while you browse:
+- **Opening the gallery.** QuickPic prioritizes enough album covers to fill the screen. When resources allow, it loads several albums in parallel.
+- **Adding folders.** Newly discovered folders get priority during scanning, so recent photos and comics can appear sooner.
+- **Scrolling and turning pages.** Visible thumbnails load first during fast scrolling. When you flip through several pages, QuickPic decodes the page you stop on before preloading adjacent pages.
 
-- **Home screen first** On launch, albums visible on the first screen are prioritized so covers appear right away. When device resources allow, remaining albums load in parallel.
-- **New folders checked early** Newly added folders are prioritized for verification as soon as they are discovered, instead of waiting behind every older album.
-- **Smart scrolling and page turns** While scrolling, visible thumbnails take priority and off-screen preloading is deferred during fast drags. When you stop on an image, the current page decodes first before adjacent pages are preloaded.
+### Large library benchmarks
 
-### Measured Performance So Far
-
-The scale mentioned above (tens of thousands of folders and up to millions of images) reflects the target the design aims for, not a benchmark claim. The numbers below reflect actual recorded runs under their stated baselines:
-
-- **On-device first screen (v12.5.3)** In a real-device log on a Bigme B1051C e-paper reader (single source, 3,681 existing album records), drawing the first 20 home-screen covers took **1.66 seconds** from the scan request. This measures how long the app took to draw the first screen. It excludes the panel refresh and does not measure a full library scan.
-- **Large-library scan & search (Linux host, v12.4.2 vs. earlier Rust release v12.3.7)** Across 5,000 folders and 500,000 JPEGs, a full initial scan ran about **5× faster**, and a full reopen scan ran about **4× faster** (single run for v12.4.2). Searching for `漫畫` across 12,000 filenames ran about **16× faster**.
-
-<details>
-<summary>Additional test · E-ink image scaling in 12.5.3 vs. 11.0.29</summary>
-
-On an Apple M3 Mac, both versions resized the same two synthetic images from 2400 × 3200 to 1200 × 1600. After warm-up, we alternated versions for 10 runs each per image and algorithm and compared median times. Both versions produced pixel-identical output.
-
-| Scaling algorithm | Speed of 12.5.3 relative to 11.0.29 |
+| Task | Result |
 | --- | ---: |
-| Area resampling | ~4× on both images |
-| Lanczos3 (high-detail image) | ~2× |
-| Lanczos3 (large areas of solid color) | ~3× |
+| Draw the first 20 album covers on an e-reader, timed from the start of scanning | **~1.7 seconds** |
+| Scan 500,000 photos across 5,000 folders for the first time | **~5×** |
+| Rescan the same photos after reopening the app | **~4×** |
+| Search 12,000 filenames for “漫畫” | **~16×** |
 
-The timings cover scaling alone and exclude decoding, file access and screen refresh.
-
-</details>
+The first row records one run of 12.5.3 on a Bigme B1051C with 3,681 albums already indexed. The speed ratios compare 12.4.2 with 12.3.7 on Linux. No matching benchmark is available for 4.5.2.
 
 ## Reading & E-Paper Features
-
-Beyond everyday gallery browsing on phones and tablets, QuickPic Gallery Mod II includes dedicated tools for comic reading and e-ink devices (some of these features were already available in v11):
 
 - **Zero-animation page turns (animations kept for GIF/WebP)** Under slideshow animation settings, you can set page transitions to **None** to cut out flicker while keeping animated GIF and WebP playback intact.
 - **Reading and e-paper settings** (`Settings → Reading and e-paper`):
@@ -114,4 +87,4 @@ Beyond everyday gallery browsing on phones and tablets, QuickPic Gallery Mod II 
 
 Maintained independently by **Jason Chen** as an unofficial continuation of [WSTxda's QuickPic Gallery Mod](https://github.com/WSTxda/QP-Gallery-Releases). See [CONTRIBUTORS.md](CONTRIBUTORS.md) for contributors.
 
-I rebuilt QuickPic for v12 and rewrote the core in Rust. I can now build and maintain the app directly from the new codebase. I’ll publish the full source once I’ve confirmed that I have the rights to do so. See [LICENSING.md](LICENSING.md) for details.
+Version 12 uses Rust for the rewritten core and Java for the Android interface and some of the app logic. I’ll publish the full source once I’ve confirmed that I have the rights to do so. See [LICENSING.md](LICENSING.md) for details.
